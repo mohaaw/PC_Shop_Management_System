@@ -1,0 +1,86 @@
+{
+  "title": "Layaway & Payment Plans",
+  "subtitle": "Manage customer payment plans and layaways",
+  "stats": {
+    "activePlans": "Active Plans",
+    "totalOutstanding": "Total Outstanding",
+    "overdue": "Overdue",
+    "completed": "Completed"
+  },
+  "filters": {
+    "type": "Type",
+    "allTypes": "All Types",
+    "status": "Status",
+    "allStatus": "All Status"
+  },
+  "types": {
+    "layaway": "Layaway",
+    "installment": "Installment"
+  },
+  "statuses": {
+    "active": "Active",
+    "completed": "Completed",
+    "defaulted": "Defaulted",
+    "cancelled": "Cancelled"
+  },
+  "table": {
+    "planNumber": "Plan #",
+    "customer": "Customer",
+    "type": "Type",
+    "total": "Total",
+    "balance": "Balance",
+    "nextDue": "Next Due",
+    "status": "Status",
+    "created": "Created",
+    "actions": "Actions"
+  },
+  "actions": {
+    "newPlan": "+ New Payment Plan",
+    "view": "View",
+    "edit": "Edit",
+    "makePayment": "Make Payment",
+    "complete": "Complete",
+    "cancel": "Cancel"
+  },
+  "form": {
+    "newPlan": "New Payment Plan",
+    "editPlan": "Edit Payment Plan",
+    "customer": "Customer",
+    "selectCustomer": "Select Customer",
+    "type": "Plan Type",
+    "totalAmount": "Total Amount",
+    "downPayment": "Down Payment",
+    "installments": "Number of Installments",
+    "frequency": "Payment Frequency",
+    "weekly": "Weekly",
+    "biweekly": "Bi-weekly",
+    "monthly": "Monthly",
+    "firstPaymentDate": "First Payment Date",
+    "notes": "Notes",
+    "save": "Save Plan",
+    "cancel": "Cancel"
+  },
+  "paymentDialog": {
+    "title": "Make Payment",
+    "planNumber": "Plan #",
+    "customer": "Customer",
+    "balance": "Current Balance",
+    "amount": "Payment Amount",
+    "paymentMethod": "Payment Method",
+    "notes": "Notes",
+    "submit": "Submit Payment",
+    "cancel": "Cancel"
+  },
+  "messages": {
+    "planCreated": "Payment plan created successfully",
+    "planUpdated": "Payment plan updated successfully",
+    "paymentReceived": "Payment received successfully",
+    "planCompleted": "Payment plan completed",
+    "planCancelled": "Payment plan cancelled",
+    "failedToCreate": "Failed to create payment plan",
+    "failedToUpdate": "Failed to update payment plan",
+    "failedToReceivePayment": "Failed to receive payment",
+    "noPlans": "No payment plans found",
+    "overdueWarning": "This plan is overdue for payment"
+  }
+}

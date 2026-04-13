@@ -1,0 +1,85 @@
+{
+  "title": "إدارة المبادلات",
+  "subtitle": "تقييم ومعالجة مبادلات العملاء",
+  "stats": {
+    "total": "الإجمالي",
+    "evaluated": "مقيّمة",
+    "offerMade": "تم تقديم العرض",
+    "accepted": "مقبولة",
+    "completed": "مكتملة",
+    "rejected": "مرفوضة"
+  },
+  "filters": {
+    "all": "الكل",
+    "evaluated": "مقيّمة",
+    "offerMade": "تم تقديم العرض",
+    "accepted": "مقبولة",
+    "completed": "مكتملة",
+    "rejected": "مرفوضة"
+  },
+  "table": {
+    "tradeInNumber": "رقم المبادلة",
+    "customer": "العميل",
+    "device": "الجهاز",
+    "deviceType": "النوع",
+    "condition": "الحالة",
+    "appraisal": "التقييم",
+    "offered": "العرض",
+    "status": "الحالة",
+    "date": "التاريخ",
+    "actions": "الإجراءات"
+  },
+  "conditions": {
+    "excellent": "ممتازة",
+    "good": "جيدة",
+    "fair": "متوسطة",
+    "poor": "ضعيفة",
+    "parts_only": "للقطع فقط"
+  },
+  "statuses": {
+    "pending": "قيد الانتظار",
+    "evaluated": "مقيّمة",
+    "offer_made": "تم تقديم العرض",
+    "accepted": "مقبولة",
+    "rejected": "مرفوضة",
+    "completed": "مكتملة"
+  },
+  "actions": {
+    "newTradeIn": "+ تقييم مبادلة جديد",
+    "view": "عرض",
+    "edit": "تعديل",
+    "evaluate": "تقييم",
+    "makeOffer": "تقديم عرض",
+    "accept": "قبول",
+    "reject": "رفض",
+    "complete": "إكمال"
+  },
+  "form": {
+    "newTradeIn": "تقييم مبادلة جديد",
+    "customer": "العميل",
+    "walkIn": "عميل عابر",
+    "deviceType": "نوع الجهاز",
+    "brand": "العلامة التجارية",
+    "model": "الموديل",
+    "serialNumber": "الرقم التسلسلي",
+    "condition": "الحالة",
+    "age": "العمر (أشهر)",
+    "issues": "المشاكل/العيوب",
+    "appraisalValue": "قيمة التقييم",
+    "offeredValue": "قيمة العرض",
+    "notes": "ملاحظات",
+    "save": "حفظ",
+    "cancel": "إلغاء"
+  },
+  "messages": {
+    "tradeInCreated": "تم إنشاء تقييم المبادلة بنجاح",
+    "tradeInUpdated": "تم تحديث تقييم المبادلة بنجاح",
+    "offerMade": "تم تقديم العرض بنجاح",
+    "tradeInAccepted": "تم قبول المبادلة",
+    "tradeInRejected": "تم رفض المبادلة",
+    "tradeInCompleted": "تم إكمال المبادلة بنجاح",
+    "failedToCreate": "فشل إنشاء تقييم المبادلة",
+    "failedToUpdate": "فشل تحديث تقييم المبادلة",
+    "noTradeIns": "لم يتم العثور على مبادلات"
+  }
+}

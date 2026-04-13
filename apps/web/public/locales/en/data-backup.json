@@ -1,0 +1,73 @@
+{
+  "title": "Data Backup & Restore",
+  "subtitle": "Manage system backups and data recovery",
+  "stats": {
+    "totalBackups": "Total Backups",
+    "lastBackup": "Last Backup",
+    "latestSize": "Latest Size",
+    "successful": "Successful"
+  },
+  "table": {
+    "backupNumber": "Backup #",
+    "type": "Type",
+    "status": "Status",
+    "size": "Size",
+    "created": "Created",
+    "completed": "Completed",
+    "actions": "Actions"
+  },
+  "types": {
+    "manual": "Manual",
+    "automatic": "Automatic",
+    "scheduled": "Scheduled"
+  },
+  "statuses": {
+    "pending": "Pending",
+    "in_progress": "In Progress",
+    "completed": "Completed",
+    "failed": "Failed"
+  },
+  "actions": {
+    "createBackup": "+ Create Backup",
+    "download": "Download",
+    "restore": "Restore",
+    "delete": "Delete",
+    "configureSchedule": "Configure Schedule"
+  },
+  "schedule": {
+    "title": "Backup Schedule",
+    "frequency": "Frequency",
+    "daily": "Daily",
+    "weekly": "Weekly",
+    "monthly": "Monthly",
+    "time": "Backup Time",
+    "retention": "Retention Period",
+    "days": "Days to Keep",
+    "location": "Backup Location",
+    "save": "Save Schedule",
+    "currentSchedule": "Automatic backups are configured to run daily at 2:00 AM"
+  },
+  "restoreDialog": {
+    "title": "Restore Backup",
+    "warning": "Are you sure you want to restore from this backup? This will overwrite current data.",
+    "backupInfo": "Backup Information",
+    "date": "Date",
+    "size": "Size",
+    "type": "Type",
+    "confirm": "Yes, Restore",
+    "cancel": "Cancel"
+  },
+  "messages": {
+    "backupCreated": "Backup created successfully",
+    "backupDownloaded": "Backup downloaded",
+    "backupRestored": "Backup restored successfully. System will restart.",
+    "backupDeleted": "Backup deleted successfully",
+    "scheduleSaved": "Backup schedule saved",
+    "failedToCreate": "Failed to create backup",
+    "failedToDownload": "Failed to download backup",
+    "failedToRestore": "Failed to restore backup",
+    "failedToDelete": "Failed to delete backup",
+    "noBackups": "No backups found",
+    "creatingBackup": "Creating Backup..."
+  }
+}

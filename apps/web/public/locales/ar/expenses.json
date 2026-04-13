@@ -1,0 +1,86 @@
+{
+  "title": "المصروفات",
+  "subtitle": "تتبع وإدارة مصروفات الأعمال",
+  "stats": {
+    "totalExpenses": "إجمالي المصروفات",
+    "pendingApproval": "بانتظار الموافقة",
+    "approved": "موافق عليها",
+    "paid": "مدفوعة"
+  },
+  "filters": {
+    "dateRange": "نطاق التاريخ",
+    "category": "الفئة",
+    "allCategories": "كل الفئات",
+    "status": "الحالة",
+    "allStatus": "كل الحالات",
+    "search": "بحث"
+  },
+  "table": {
+    "expenseNumber": "رقم المصروف",
+    "date": "التاريخ",
+    "category": "الفئة",
+    "vendor": "البائع",
+    "description": "الوصف",
+    "amount": "المبلغ",
+    "taxAmount": "مبلغ الضريبة",
+    "totalAmount": "إجمالي المبلغ",
+    "status": "الحالة",
+    "actions": "الإجراءات"
+  },
+  "categories": {
+    "rent": "الإيجار",
+    "utilities": "المرافق",
+    "salaries": "الرواتب",
+    "supplies": "اللوازم",
+    "marketing": "التسويق",
+    "maintenance": "الصيانة",
+    "insurance": "التأمين",
+    "travel": "السفر",
+    "other": "أخرى"
+  },
+  "statuses": {
+    "draft": "مسودة",
+    "pending": "قيد الانتظار",
+    "approved": "موافق عليه",
+    "paid": "مدفوع",
+    "rejected": "مرفوض"
+  },
+  "actions": {
+    "addExpense": "+ إضافة مصروف",
+    "view": "عرض",
+    "edit": "تعديل",
+    "approve": "موافقة",
+    "reject": "رفض",
+    "delete": "حذف"
+  },
+  "form": {
+    "addExpense": "إضافة مصروف",
+    "editExpense": "تعديل المصروف",
+    "expenseDate": "تاريخ المصروف",
+    "category": "الفئة",
+    "selectCategory": "تحديد فئة",
+    "vendor": "البائع",
+    "description": "الوصف",
+    "amount": "المبلغ",
+    "taxAmount": "مبلغ الضريبة",
+    "paymentMethod": "طريقة الدفع",
+    "receipt": "الإيصال",
+    "uploadReceipt": "رفع الإيصال",
+    "notes": "ملاحظات",
+    "save": "حفظ المصروف",
+    "submit": "إرسال للموافقة",
+    "cancel": "إلغاء"
+  },
+  "messages": {
+    "expenseCreated": "تم إنشاء المصروف بنجاح",
+    "expenseUpdated": "تم تحديث المصروف بنجاح",
+    "expenseApproved": "تمت الموافقة على المصروف",
+    "expenseRejected": "تم رفض المصروف",
+    "expenseDeleted": "تم حذف المصروف بنجاح",
+    "failedToCreate": "فشل إنشاء المصروف",
+    "failedToUpdate": "فشل تحديث المصروف",
+    "failedToDelete": "فشل حذف المصروف",
+    "confirmDelete": "هل أنت متأكد أنك تريد حذف هذا المصروف؟",
+    "noExpenses": "لم يتم العثور على مصروفات"
+  }
+}

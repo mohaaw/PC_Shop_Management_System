@@ -1,0 +1,50 @@
+{
+  "title": "سجلات التدقيق",
+  "subtitle": "تتبع جميع أنشطة النظام والتغييرات",
+  "filters": {
+    "dateRange": "نطاق التاريخ",
+    "module": "الوحدة",
+    "allModules": "كل الوحدات",
+    "action": "الإجراء",
+    "allActions": "كل الإجراءات",
+    "export": "تصدير"
+  },
+  "table": {
+    "timestamp": "الطابع الزمني",
+    "user": "المستخدم",
+    "action": "الإجراء",
+    "module": "الوحدة",
+    "entity": "الكيان",
+    "entityId": "معرف الكيان",
+    "ipAddress": "عنوان IP",
+    "details": "التفاصيل"
+  },
+  "modules": {
+    "products": "المنتجات",
+    "sales": "المبيعات",
+    "pos": "نقطة البيع",
+    "inventory": "المخزون",
+    "customers": "العملاء",
+    "suppliers": "الموردين",
+    "users": "المستخدمين",
+    "settings": "الإعدادات",
+    "employees": "الموظفين",
+    "reports": "التقارير"
+  },
+  "actions": {
+    "create": "إنشاء",
+    "read": "قراءة",
+    "update": "تحديث",
+    "delete": "حذف",
+    "login": "تسجيل دخول",
+    "logout": "تسجيل خروج",
+    "export": "تصدير",
+    "import": "استيراد"
+  },
+  "messages": {
+    "noLogs": "لم يتم العثور على سجلات تدقيق",
+    "system": "النظام",
+    "exported": "تم تصدير سجلات التدقيق بنجاح",
+    "failedToExport": "فشل تصدير سجلات التدقيق"
+  }
+}

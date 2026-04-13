@@ -1,0 +1,58 @@
+{
+  "title": "إدارة العمولات",
+  "subtitle": "تتبع ومعالجة عمولات الموظفين",
+  "stats": {
+    "pendingPayouts": "المدفوعات المعلقة",
+    "totalPendingAmount": "إجمالي المبلغ المعلق",
+    "paidThisMonth": "مدفوع هذا الشهر",
+    "totalPaid": "إجمالي المدفوع"
+  },
+  "table": {
+    "payoutNumber": "رقم الدفعة",
+    "employee": "الموظف",
+    "period": "الفترة",
+    "totalCommission": "إجمالي العمولة",
+    "netPayout": "صافي الدفع",
+    "status": "الحالة",
+    "date": "التاريخ",
+    "actions": "الإجراءات"
+  },
+  "statuses": {
+    "pending": "معلق",
+    "approved": "موافق عليه",
+    "paid": "مدفوع",
+    "cancelled": "ملغى"
+  },
+  "actions": {
+    "createPayout": "+ إنشاء دفعة",
+    "view": "عرض",
+    "approve": "موافقة",
+    "pay": "دفع",
+    "cancel": "إلغاء"
+  },
+  "form": {
+    "createPayout": "إنشاء دفعة عمولة",
+    "employee": "الموظف",
+    "selectEmployee": "تحديد موظف",
+    "periodStart": "بداية الفترة",
+    "periodEnd": "نهاية الفترة",
+    "sales": "إجمالي المبيعات",
+    "commissionRate": "نسبة العمولة",
+    "totalCommission": "إجمالي العمولة",
+    "deductions": "الخصومات",
+    "netPayout": "صافي الدفع",
+    "notes": "ملاحظات",
+    "save": "حفظ الدفعة",
+    "cancel": "إلغاء"
+  },
+  "messages": {
+    "payoutCreated": "تم إنشاء دفعة العمولة بنجاح",
+    "payoutApproved": "تمت الموافقة على دفعة العمولة",
+    "payoutPaid": "تم دفع دفعة العمولة",
+    "payoutCancelled": "تم إلغاء دفعة العمولة",
+    "failedToCreate": "فشل إنشاء دفعة العمولة",
+    "failedToApprove": "فشل الموافقة على دفعة العمولة",
+    "failedToPay": "فشل معالجة الدفع",
+    "noPayouts": "لم يتم العثور على دفعات عمولات"
+  }
+}

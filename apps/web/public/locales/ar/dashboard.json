@@ -1,0 +1,103 @@
+{
+  "title": "لوحة التحكم",
+  "welcome": "مرحباً بعودتك، {{name}}!",
+  "welcomeBack": "مرحباً بعودتك! إليك ما يحدث اليوم.",
+  "subtitle": "إليك ما يحدث في متجرك اليوم",
+  "live": "مباشر",
+  "refresh": "تحديث",
+  "refreshing": "جاري التحديث...",
+  "sections": {
+    "overview": "نظرة عامة",
+    "sales": "نظرة عامة على المبيعات",
+    "inventory": "حالة المخزون",
+    "recent": "النشاط الأخير",
+    "topProducts": "أفضل المنتجات",
+    "lowStock": "تنبيهات المخزون المنخفض"
+  },
+  "stats": {
+    "totalSales": "إجمالي المبيعات",
+    "todaySales": "مبيعات اليوم",
+    "totalOrders": "إجمالي الطلبات",
+    "pendingOrders": "الطلبات المعلقة",
+    "totalCustomers": "إجمالي العملاء",
+    "newCustomers": "عملاء جدد",
+    "totalProducts": "إجمالي المنتجات",
+    "lowStockProducts": "منتجات مخزونها منخفض",
+    "totalRevenue": "إجمالي الإيرادات",
+    "monthlyRevenue": "الإيرادات الشهرية",
+    "averageOrderValue": "متوسط قيمة الطلب",
+    "conversionRate": "معدل التحويل",
+    "orders": "الطلبات",
+    "customers": "العملاء",
+    "inventoryAlerts": "تنبيهات المخزون",
+    "yesterday": "أمس",
+    "active": "نشط",
+    "outOfStock": "نفذ من المخزون"
+  },
+  "charts": {
+    "salesTrend": "اتجاه المبيعات",
+    "revenueByCategory": "الإيرادات حسب الفئة",
+    "monthlySales": "المبيعات الشهرية",
+    "paymentMethods": "طرق الدفع",
+    "topSellingProducts": "أكثر المنتجات مبيعاً",
+    "salesByHour": "المبيعات حسب الساعة",
+    "customerRetention": "الاحتفاظ بالعملاء"
+  },
+  "recentOrders": {
+    "title": "الطلبات الأخيرة",
+    "viewAll": "عرض كل الطلبات",
+    "orderNumber": "طلب #",
+    "customer": "العميل",
+    "amount": "المبلغ",
+    "status": "الحالة",
+    "date": "التاريخ"
+  },
+  "alerts": {
+    "lowStock": "مخزون منخفض",
+    "outOfStock": "نفذ من المخزون",
+    "expiringWarranty": "ضمان منتهي الصلاحية",
+    "pendingRepairs": "إصلاحات معلقة",
+    "overduePayments": "مدفوعات متأخرة"
+  },
+  "quickActions": {
+    "title": "إجراءات سريعة",
+    "newSale": "بيع جديد",
+    "addProduct": "إضافة منتج",
+    "addCustomer": "إضافة عميل",
+    "createQuote": "إنشاء عرض سعر",
+    "viewReports": "عرض التقارير"
+  },
+  "productInsights": {
+    "title": "رؤى المنتج",
+    "upgradeOpportunities": "فرص الترقية",
+    "upgradeSubtitle": "منتجات مع فتحات RAM/تخزين فارغة",
+    "productsWithUpgradePotential": "منتجات مع إمكانية الترقية",
+    "productsCount": "{{count}} منتجات",
+    "ramUpgradePotential": "إمكانية ترقية الذاكرة",
+    "storageUpgradePotential": "إمكانية ترقية التخزين",
+    "productsWithEmptyRamSlots": "{{count}} منتجات مع فتحات ذاكرة فارغة",
+    "productsWithEmptyStorageSlots": "{{count}} منتجات مع فتحات تخزين فارغة",
+    "percentHaveUpgradePotential": "{{percent}}% من المنتجات لديها إمكانية الترقية",
+    "viewAllProducts": "عرض كل المنتجات"
+  },
+  "inventoryHealth": {
+    "title": "صحة المخزون",
+    "subtitle": "مراقبة مستوى المخزون",
+    "healthyStock": "مخزون صحي",
+    "lowStock": "مخزون منخفض",
+    "outOfStock": "نفذ من المخزون",
+    "totalProducts": "إجمالي المنتجات",
+    "manageInventory": "إدارة المخزون"
+  },
+  "periods": {
+    "today": "اليوم",
+    "yesterday": "أمس",
+    "thisWeek": "هذا الأسبوع",
+    "lastWeek": "الأسبوع الماضي",
+    "thisMonth": "هذا الشهر",
+    "lastMonth": "الشهر الماضي",
+    "thisYear": "هذا العام",
+    "lastYear": "العام الماضي",
+    "custom": "مخصص"
+  }
+}

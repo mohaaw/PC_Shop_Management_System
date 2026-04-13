@@ -1,0 +1,61 @@
+{
+  "title": "القوائم المالية",
+  "subtitle": "إنشاء وعرض التقارير المالية",
+  "types": {
+    "profitLoss": "قائمة الأرباح والخسائر",
+    "balanceSheet": "الميزانية العمومية",
+    "cashFlow": "قائمة التدفقات النقدية"
+  },
+  "filters": {
+    "reportPeriod": "فترة التقرير",
+    "generate": "إنشاء التقرير",
+    "export": "تصدير"
+  },
+  "profitLoss": {
+    "revenue": "الإيرادات",
+    "productSales": "مبيعات المنتجات",
+    "serviceRevenue": "إيرادات الخدمات",
+    "totalRevenue": "إجمالي الإيرادات",
+    "costOfGoodsSold": "تكلفة البضاعة المباعة",
+    "openingInventory": "مخزون الافتتاح",
+    "purchases": "المشتريات",
+    "closingInventory": "مخزون الإغلاق",
+    "totalCOGS": "إجمالي تكلفة البضاعة المباعة",
+    "grossProfit": "إجمالي الربح",
+    "grossMargin": "هامش الربح الإجمالي",
+    "operatingExpenses": "مصروفات التشغيل",
+    "totalOperatingExpenses": "إجمالي مصروفات التشغيل",
+    "netProfit": "صافي الربح",
+    "netMargin": "هامش الربح الصافي"
+  },
+  "balanceSheet": {
+    "assets": "الأصول",
+    "currentAssets": "الأصول المتداولة",
+    "fixedAssets": "الأصول الثابتة",
+    "totalAssets": "إجمالي الأصول",
+    "liabilities": "الخصوم",
+    "currentLiabilities": "الخصوم المتداولة",
+    "longTermLiabilities": "الخصوم طويلة الأجل",
+    "totalLiabilities": "إجمالي الخصوم",
+    "equity": "حقوق الملكية",
+    "totalEquity": "إجمالي حقوق الملكية"
+  },
+  "cashFlow": {
+    "operatingActivities": "أنشطة التشغيل",
+    "investingActivities": "أنشطة الاستثمار",
+    "financingActivities": "أنشطة التمويل",
+    "netCashFlow": "صافي التدفق النقدي",
+    "openingBalance": "رصيد الافتتاح",
+    "closingBalance": "رصيد الإغلاق"
+  },
+  "actions": {
+    "exportPDF": "تصدير PDF",
+    "exportExcel": "تصدير Excel"
+  },
+  "messages": {
+    "generating": "جاري الإنشاء...",
+    "reportGenerated": "تم إنشاء التقرير بنجاح",
+    "failedToGenerate": "فشل إنشاء التقرير",
+    "noData": "لا توجد بيانات متاحة للفترة المحددة"
+  }
+}

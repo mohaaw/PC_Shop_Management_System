@@ -1,0 +1,93 @@
+{
+  "title": "Sales Management",
+  "subtitle": "View and manage all sales transactions",
+  "stats": {
+    "totalSales": "Total Sales",
+    "totalRevenue": "Total Revenue",
+    "completed": "Completed",
+    "pending": "Pending"
+  },
+  "filters": {
+    "searchPlaceholder": "Search by invoice, customer, or employee...",
+    "status": "Status",
+    "allStatuses": "All Statuses",
+    "paymentStatus": "Payment Status",
+    "allPaymentStatuses": "All Payment Statuses",
+    "apply": "Apply",
+    "export": "Export"
+  },
+  "table": {
+    "invoiceNumber": "Invoice #",
+    "date": "Date",
+    "customer": "Customer",
+    "cashier": "Cashier",
+    "items": "Items",
+    "total": "Total",
+    "status": "Status",
+    "payment": "Payment",
+    "actions": "Actions",
+    "walkInCustomer": "Walk-in Customer"
+  },
+  "statuses": {
+    "completed": "Completed",
+    "pending": "Pending",
+    "cancelled": "Cancelled",
+    "refunded": "Refunded"
+  },
+  "paymentStatuses": {
+    "paid": "Paid",
+    "pending": "Pending",
+    "partial": "Partial",
+    "refunded": "Refunded"
+  },
+  "actions": {
+    "viewDetails": "View Details",
+    "printReceipt": "Print Receipt",
+    "previewReceipt": "Preview Receipt",
+    "cancelSale": "Cancel Sale"
+  },
+  "detailDialog": {
+    "title": "Sale Details - {{invoiceNumber}}",
+    "invoiceInfo": "Invoice Information",
+    "invoiceNumber": "Invoice #",
+    "date": "Date",
+    "location": "Location",
+    "cashier": "Cashier",
+    "customerInfo": "Customer Information",
+    "name": "Name",
+    "email": "Email",
+    "phone": "Phone",
+    "items": "Items",
+    "product": "Product",
+    "qty": "Qty",
+    "unitPrice": "Unit Price",
+    "discount": "Discount",
+    "total": "Total",
+    "paymentInfo": "Payment Information",
+    "paymentMethod": "Payment Method",
+    "paymentStatus": "Payment Status",
+    "subtotal": "Subtotal",
+    "discount": "Discount",
+    "tax": "Tax",
+    "total": "Total",
+    "paid": "Paid",
+    "change": "Change",
+    "close": "Close"
+  },
+  "cancelDialog": {
+    "title": "Cancel Sale",
+    "message": "Are you sure you want to cancel this sale? This action will restore the inventory.",
+    "reason": "Cancellation Reason",
+    "no": "No",
+    "yes": "Yes, Cancel Sale"
+  },
+  "messages": {
+    "noSales": "No sales found",
+    "loading": "Loading...",
+    "saleCancelled": "Sale cancelled successfully",
+    "receiptSent": "Receipt sent to printer",
+    "failedToCancel": "Failed to cancel sale",
+    "failedToPrint": "Failed to print receipt",
+    "failedToPreview": "Failed to preview receipt"
+  }
+}

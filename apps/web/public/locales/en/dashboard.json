@@ -1,0 +1,103 @@
+{
+  "title": "Dashboard",
+  "welcome": "Welcome back, {{name}}!",
+  "welcomeBack": "Welcome back! Here's what's happening today.",
+  "subtitle": "Here's what's happening in your shop today",
+  "live": "Live",
+  "refresh": "Refresh",
+  "refreshing": "Refreshing...",
+  "sections": {
+    "overview": "Overview",
+    "sales": "Sales Overview",
+    "inventory": "Inventory Status",
+    "recent": "Recent Activity",
+    "topProducts": "Top Products",
+    "lowStock": "Low Stock Alerts"
+  },
+  "stats": {
+    "totalSales": "Total Sales",
+    "todaySales": "Today's Sales",
+    "totalOrders": "Total Orders",
+    "pendingOrders": "Pending Orders",
+    "totalCustomers": "Total Customers",
+    "newCustomers": "New Customers",
+    "totalProducts": "Total Products",
+    "lowStockProducts": "Low Stock Products",
+    "totalRevenue": "Total Revenue",
+    "monthlyRevenue": "Monthly Revenue",
+    "averageOrderValue": "Average Order Value",
+    "conversionRate": "Conversion Rate",
+    "orders": "Orders",
+    "customers": "Customers",
+    "inventoryAlerts": "Inventory Alerts",
+    "yesterday": "Yesterday",
+    "active": "active",
+    "outOfStock": "out of stock"
+  },
+  "charts": {
+    "salesTrend": "Sales Trend",
+    "revenueByCategory": "Revenue by Category",
+    "monthlySales": "Monthly Sales",
+    "paymentMethods": "Payment Methods",
+    "topSellingProducts": "Top Selling Products",
+    "salesByHour": "Sales by Hour",
+    "customerRetention": "Customer Retention"
+  },
+  "recentOrders": {
+    "title": "Recent Orders",
+    "viewAll": "View All Orders",
+    "orderNumber": "Order #",
+    "customer": "Customer",
+    "amount": "Amount",
+    "status": "Status",
+    "date": "Date"
+  },
+  "alerts": {
+    "lowStock": "Low Stock",
+    "outOfStock": "Out of Stock",
+    "expiringWarranty": "Expiring Warranty",
+    "pendingRepairs": "Pending Repairs",
+    "overduePayments": "Overdue Payments"
+  },
+  "quickActions": {
+    "title": "Quick Actions",
+    "newSale": "New Sale",
+    "addProduct": "Add Product",
+    "addCustomer": "Add Customer",
+    "createQuote": "Create Quote",
+    "viewReports": "View Reports"
+  },
+  "productInsights": {
+    "title": "Product Insights",
+    "upgradeOpportunities": "Upgrade Opportunities",
+    "upgradeSubtitle": "Products with empty RAM/storage slots",
+    "productsWithUpgradePotential": "Products with Upgrade Potential",
+    "productsCount": "{{count}} Products",
+    "ramUpgradePotential": "RAM Upgrade Potential",
+    "storageUpgradePotential": "Storage Upgrade Potential",
+    "productsWithEmptyRamSlots": "{{count}} Products with empty RAM slots",
+    "productsWithEmptyStorageSlots": "{{count}} Products with empty storage slots",
+    "percentHaveUpgradePotential": "{{percent}}% of products have upgrade potential",
+    "viewAllProducts": "View All Products"
+  },
+  "inventoryHealth": {
+    "title": "Inventory Health",
+    "subtitle": "Stock level monitoring",
+    "healthyStock": "Healthy Stock",
+    "lowStock": "Low Stock",
+    "outOfStock": "Out of Stock",
+    "totalProducts": "Total Products",
+    "manageInventory": "Manage Inventory"
+  },
+  "periods": {
+    "today": "Today",
+    "yesterday": "Yesterday",
+    "thisWeek": "This Week",
+    "lastWeek": "Last Week",
+    "thisMonth": "This Month",
+    "lastMonth": "Last Month",
+    "thisYear": "This Year",
+    "lastYear": "Last Year",
+    "custom": "Custom"
+  }
+}

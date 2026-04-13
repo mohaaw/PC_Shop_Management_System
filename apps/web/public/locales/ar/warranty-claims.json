@@ -1,0 +1,138 @@
+{
+  "title": "إدارة الضمانات و RMA",
+  "subtitle": "إدارة مطالبات الضمان وطلبات إرجاع البضائع",
+  "tabs": {
+    "warranty": "مطالبات الضمان",
+    "rma": "طلبات RMA"
+  },
+  "warranty": {
+    "stats": {
+      "total": "الإجمالي",
+      "open": "مفتوحة",
+      "underReview": "قيد المراجعة",
+      "approved": "موافق عليها",
+      "inProgress": "قيد التنفيذ",
+      "resolved": "محلول",
+      "fraudulent": "احتيالية",
+      "refundsThisMonth": "المستردات (شهر)"
+    },
+    "filters": {
+      "searchPlaceholder": "بحث برقم المطالبة، العميل، المنتج، أو المشكلة...",
+      "status": "الحالة",
+      "allStatus": "كل الحالات",
+      "fraudulentOnly": "عرض الاحتيالية فقط"
+    },
+    "table": {
+      "claimNumber": "رقم المطالبة",
+      "customer": "العميل",
+      "product": "المنتج",
+      "issue": "المشكلة",
+      "status": "الحالة",
+      "claimDate": "تاريخ المطالبة",
+      "resolution": "الحل",
+      "actions": "الإجراءات",
+      "type": "النوع",
+      "fraud": "الاحتيال"
+    },
+    "statuses": {
+      "open": "مفتوحة",
+      "under_review": "قيد المراجعة",
+      "approved": "موافق عليها",
+      "rejected": "مرفوضة",
+      "in_progress": "قيد التنفيذ",
+      "resolved": "محلول",
+      "closed": "مغلقة",
+      "cancelled": "ملغاة"
+    },
+    "actions": {
+      "newClaim": "+ مطالبة ضمان جديدة",
+      "checkStatus": "فحص حالة الضمان",
+      "view": "عرض",
+      "edit": "تعديل",
+      "approve": "موافقة",
+      "reject": "رفض",
+      "resolve": "حل",
+      "advance": "تقدم →"
+    }
+  },
+  "rma": {
+    "stats": {
+      "total": "الإجمالي",
+      "requested": "مطلوبة",
+      "pendingReview": "بانتظار المراجعة",
+      "approved": "موافق عليها",
+      "received": "مستلمة",
+      "processed": "معالجة",
+      "completed": "مكتملة"
+    },
+    "filters": {
+      "searchPlaceholder": "بحث برقم RMA، العميل، أو الطلب...",
+      "status": "الحالة",
+      "allStatus": "كل الحالات",
+      "type": "النوع",
+      "allType": "كل الأنواع"
+    },
+    "table": {
+      "rmaNumber": "رقم RMA",
+      "customer": "العميل",
+      "order": "الطلب",
+      "product": "المنتج",
+      "reason": "السبب",
+      "type": "النوع",
+      "status": "الحالة",
+      "requestDate": "تاريخ الطلب",
+      "actions": "الإجراءات",
+      "refund": "المسترد"
+    },
+    "statuses": {
+      "requested": "مطلوبة",
+      "pending_review": "بانتظار المراجعة",
+      "approved": "موافق عليها",
+      "rejected": "مرفوضة",
+      "received": "مستلمة",
+      "inspecting": "قيد الفحص",
+      "processed": "معالجة",
+      "completed": "مكتملة",
+      "cancelled": "ملغاة"
+    },
+    "types": {
+      "refund": "استرداد",
+      "replacement": "استبدال",
+      "repair": "إصلاح",
+      "store_credit": "رصيد المتجر"
+    },
+    "actions": {
+      "newRMA": "+ طلب RMA جديد",
+      "view": "عرض",
+      "edit": "تعديل",
+      "approve": "موافقة",
+      "reject": "رفض",
+      "receive": "استلام",
+      "process": "معالجة",
+      "advance": "تقدم →"
+    }
+  },
+  "form": {
+    "newClaim": "مطالبة ضمان جديدة",
+    "newRMA": "طلب RMA جديد",
+    "customer": "العميل",
+    "product": "المنتج",
+    "purchaseDate": "تاريخ الشراء",
+    "issue": "وصف المشكلة",
+    "reason": "سبب الإرجاع",
+    "type": "نوع الطلب",
+    "notes": "ملاحظات",
+    "save": "حفظ",
+    "cancel": "إلغاء"
+  },
+  "messages": {
+    "claimCreated": "تم إنشاء مطالبة الضمان بنجاح",
+    "claimUpdated": "تم تحديث مطالبة الضمان بنجاح",
+    "rmaCreated": "تم إنشاء طلب RMA بنجاح",
+    "rmaUpdated": "تم تحديث طلب RMA بنجاح",
+    "failedToCreate": "فشل إنشاء",
+    "failedToUpdate": "فشل تحديث",
+    "noClaims": "لم يتم العثور على مطالبات ضمان",
+    "noRMA": "لم يتم العثور على طلبات RMA"
+  }
+}

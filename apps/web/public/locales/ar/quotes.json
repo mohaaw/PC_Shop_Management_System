@@ -1,0 +1,74 @@
+{
+  "title": "عروض الأسعار",
+  "subtitle": "إنشاء وإدارة عروض الأسعار للعملاء",
+  "stats": {
+    "totalQuotes": "إجمالي العروض",
+    "draftQuotes": "مسودة",
+    "sentQuotes": "مرسلة",
+    "acceptedQuotes": "مقبولة",
+    "expiredQuotes": "منتهية"
+  },
+  "filters": {
+    "all": "الكل",
+    "draft": "مسودة",
+    "sent": "مرسلة",
+    "accepted": "مقبولة",
+    "rejected": "مرفوضة",
+    "expired": "منتهية"
+  },
+  "table": {
+    "quoteNumber": "رقم العرض",
+    "customer": "العميل",
+    "amount": "المبلغ",
+    "validUntil": "صالح حتى",
+    "status": "الحالة",
+    "created": "تاريخ الإنشاء",
+    "actions": "الإجراءات"
+  },
+  "actions": {
+    "newQuote": "+ عرض سعر جديد",
+    "view": "عرض",
+    "edit": "تعديل",
+    "send": "إرسال",
+    "convert": "تحويل لبيع",
+    "delete": "حذف"
+  },
+  "form": {
+    "newQuote": "عرض سعر جديد",
+    "editQuote": "تعديل عرض السعر",
+    "customer": "العميل",
+    "selectCustomer": "تحديد عميل",
+    "validUntil": "صالح حتى",
+    "notes": "ملاحظات",
+    "items": "العناصر",
+    "addItem": "إضافة عنصر",
+    "product": "المنتج",
+    "quantity": "الكمية",
+    "unitPrice": "سعر الوحدة",
+    "discount": "الخصم",
+    "tax": "الضريبة",
+    "total": "الإجمالي",
+    "subtotal": "المجموع الجزئي",
+    "taxAmount": "مبلغ الضريبة",
+    "discountAmount": "مبلغ الخصم",
+    "grandTotal": "الإجمالي النهائي",
+    "save": "حفظ العرض",
+    "saveAndSend": "حفظ وإرسال",
+    "cancel": "إلغاء"
+  },
+  "messages": {
+    "quoteCreated": "تم إنشاء عرض السعر بنجاح",
+    "quoteUpdated": "تم تحديث عرض السعر بنجاح",
+    "quoteSent": "تم إرسال عرض السعر للعميل",
+    "quoteConverted": "تم تحويل عرض السعر إلى بيع",
+    "quoteDeleted": "تم حذف عرض السعر بنجاح",
+    "failedToCreate": "فشل إنشاء عرض السعر",
+    "failedToUpdate": "فشل تحديث عرض السعر",
+    "failedToSend": "فشل إرسال عرض السعر",
+    "failedToConvert": "فشل تحويل عرض السعر",
+    "failedToDelete": "فشل حذف عرض السعر",
+    "confirmDelete": "هل أنت متأكد أنك تريد حذف عرض السعر هذا؟",
+    "noQuotes": "لم يتم العثور على عروض أسعار",
+    "noItems": "لا توجد عناصر في العرض"
+  }
+}

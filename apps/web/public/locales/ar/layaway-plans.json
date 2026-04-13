@@ -1,0 +1,86 @@
+{
+  "title": "الأقساط وخطط الدفع",
+  "subtitle": "إدارة خطط الدفع والأقساط للعملاء",
+  "stats": {
+    "activePlans": "الخطط النشطة",
+    "totalOutstanding": "إجمالي المستحقات",
+    "overdue": "متأخرة",
+    "completed": "مكتملة"
+  },
+  "filters": {
+    "type": "النوع",
+    "allTypes": "كل الأنواع",
+    "status": "الحالة",
+    "allStatus": "كل الحالات"
+  },
+  "types": {
+    "layaway": "أقساط",
+    "installment": "تقسيط"
+  },
+  "statuses": {
+    "active": "نشط",
+    "completed": "مكتمل",
+    "defaulted": "متعثر",
+    "cancelled": "ملغى"
+  },
+  "table": {
+    "planNumber": "رقم الخطة",
+    "customer": "العميل",
+    "type": "النوع",
+    "total": "الإجمالي",
+    "balance": "الرصيد",
+    "nextDue": "الاستحقاق التالي",
+    "status": "الحالة",
+    "created": "تاريخ الإنشاء",
+    "actions": "الإجراءات"
+  },
+  "actions": {
+    "newPlan": "+ خطة دفع جديدة",
+    "view": "عرض",
+    "edit": "تعديل",
+    "makePayment": "سداد دفعة",
+    "complete": "إكمال",
+    "cancel": "إلغاء"
+  },
+  "form": {
+    "newPlan": "خطة دفع جديدة",
+    "editPlan": "تعديل خطة الدفع",
+    "customer": "العميل",
+    "selectCustomer": "تحديد عميل",
+    "type": "نوع الخطة",
+    "totalAmount": "إجمالي المبلغ",
+    "downPayment": "الدفعة الأولى",
+    "installments": "عدد الأقساط",
+    "frequency": "تكرار الدفع",
+    "weekly": "أسبوعي",
+    "biweekly": "نصف شهري",
+    "monthly": "شهري",
+    "firstPaymentDate": "تاريخ الدفعة الأولى",
+    "notes": "ملاحظات",
+    "save": "حفظ الخطة",
+    "cancel": "إلغاء"
+  },
+  "paymentDialog": {
+    "title": "سداد دفعة",
+    "planNumber": "رقم الخطة",
+    "customer": "العميل",
+    "balance": "الرصيد الحالي",
+    "amount": "مبلغ الدفعة",
+    "paymentMethod": "طريقة الدفع",
+    "notes": "ملاحظات",
+    "submit": "تسجيل الدفعة",
+    "cancel": "إلغاء"
+  },
+  "messages": {
+    "planCreated": "تم إنشاء خطة الدفع بنجاح",
+    "planUpdated": "تم تحديث خطة الدفع بنجاح",
+    "paymentReceived": "تم استلام الدفعة بنجاح",
+    "planCompleted": "تم إكمال خطة الدفع",
+    "planCancelled": "تم إلغاء خطة الدفع",
+    "failedToCreate": "فشل إنشاء خطة الدفع",
+    "failedToUpdate": "فشل تحديث خطة الدفع",
+    "failedToReceivePayment": "فشل استلام الدفعة",
+    "noPlans": "لم يتم العثور على خطط دفع",
+    "overdueWarning": "هذه الخطة متأخرة السداد"
+  }
+}

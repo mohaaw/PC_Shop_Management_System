@@ -1,0 +1,98 @@
+# =============================================================================
+# PC Shop Management System - Docker Compose Configuration
+# =============================================================================
+# Docker Desktop Compatible (Compose v2+)
+#
+# QUICK START:
+#   docker compose up -d           # Start all services
+#   docker compose ps              # Check status
+#   docker compose logs -f         # View logs
+#   docker compose down            # Stop all services
+#
+# SERVICES:
+#   PostgreSQL:  localhost:5432    (pcshop/pcshop_password)
+#   Redis:       localhost:6379
+#   Meilisearch: localhost:7700    (key: dev-master-key-change-in-production)
+#   MinIO:       localhost:9000    (minioadmin/minioadmin)
+#   MinIO Console: localhost:9001
+#   Adminer:     localhost:8080
+#
+# TROUBLESHOOTING:
+#   - If "docker-compose" command not found, use "docker compose" (no hyphen)
+#   - Uninstall standalone docker-compose: pip uninstall docker-compose
+# =============================================================================
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: pcshop-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: pcshop
+      POSTGRES_USER: pcshop
+      POSTGRES_PASSWORD: pcshop_password
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./docker/postgres/init.sql:/docker-entrypoint-initdb.d/init.sql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U pcshop"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  redis:
+    image: redis:7-alpine
+    container_name: pcshop-redis
+    restart: unless-stopped
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  meilisearch:
+    image: getmeili/meilisearch:v1.7
+    container_name: pcshop-meilisearch
+    restart: unless-stopped
+    environment:
+      MEILI_MASTER_KEY: ${MEILI_MASTER_KEY:-dev-master-key-change-in-production}
+      MEILI_ENV: development
+    ports:
+      - "7700:7700"
+    volumes:
+      - meili_data:/meili_data
+
+  minio:
+    image: minio/minio:latest
+    container_name: pcshop-minio
+    restart: unless-stopped
+    environment:
+      MINIO_ROOT_USER: minioadmin
+      MINIO_ROOT_PASSWORD: minioadmin
+    ports:
+      - "9000:9000"
+      - "9001:9001"
+    volumes:
+      - minio_data:/data
+    command: server /data --console-address ":9001"
+
+  adminer:
+    image: adminer:latest
+    container_name: pcshop-adminer
+    restart: unless-stopped
+    ports:
+      - "8080:8080"
+    depends_on:
+      - postgres
+
+volumes:
+  postgres_data:
+  redis_data:
+  meili_data:
+  minio_data:

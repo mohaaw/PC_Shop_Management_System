@@ -1,0 +1,92 @@
+{
+  "title": "تذاكر الدعم",
+  "subtitle": "دعم العملاء وتتبع المشاكل",
+  "stats": {
+    "total": "الإجمالي",
+    "open": "مفتوحة",
+    "inProgress": "قيد التنفيذ",
+    "waitingCustomer": "بانتظار العميل",
+    "resolved": "محلول",
+    "closed": "مغلقة",
+    "urgent": "عاجلة"
+  },
+  "filters": {
+    "searchPlaceholder": "بحث برقم التذكرة، العميل، أو الموضوع...",
+    "status": "الحالة",
+    "allStatus": "كل الحالات",
+    "priority": "الأولوية",
+    "allPriorities": "كل الأولويات",
+    "category": "الفئة",
+    "allCategory": "كل الفئات"
+  },
+  "table": {
+    "ticketNumber": "رقم التذكرة",
+    "customer": "العميل",
+    "subject": "الموضوع",
+    "category": "الفئة",
+    "priority": "الأولوية",
+    "status": "الحالة",
+    "assignee": "المسند إليه",
+    "assignedTo": "مسند إلى",
+    "unassigned": "غير مسند",
+    "walkIn": "عميل عابر",
+    "created": "تاريخ الإنشاء",
+    "actions": "الإجراءات"
+  },
+  "statuses": {
+    "open": "مفتوحة",
+    "in_progress": "قيد التنفيذ",
+    "pending_customer": "بانتظار العميل",
+    "waiting_customer": "بانتظار العميل",
+    "resolved": "محلول",
+    "closed": "مغلقة"
+  },
+  "priorities": {
+    "low": "منخفضة",
+    "medium": "متوسطة",
+    "high": "عالية",
+    "urgent": "عاجلة"
+  },
+  "categories": {
+    "technical": "الدعم التقني",
+    "billing": "الفواتير",
+    "sales": "المبيعات",
+    "general": "استفسار عام",
+    "complaint": "شكوى",
+    "feedback": "ملاحظات"
+  },
+  "actions": {
+    "newTicket": "+ تذكرة جديدة",
+    "view": "عرض",
+    "edit": "تعديل",
+    "assign": "إسناد",
+    "resolve": "حل",
+    "close": "إغلاق",
+    "reopen": "إعادة فتح"
+  },
+  "form": {
+    "newTicket": "تذكرة دعم جديدة",
+    "editTicket": "تعديل تذكرة الدعم",
+    "customer": "العميل",
+    "selectCustomer": "تحديد عميل",
+    "subject": "الموضوع",
+    "category": "الفئة",
+    "priority": "الأولوية",
+    "assignee": "إسناد إلى",
+    "description": "الوصف",
+    "response": "الرد",
+    "internalNotes": "ملاحظات داخلية",
+    "save": "حفظ التذكرة",
+    "cancel": "إلغاء"
+  },
+  "messages": {
+    "ticketCreated": "تم إنشاء تذكرة الدعم بنجاح",
+    "ticketUpdated": "تم تحديث تذكرة الدعم بنجاح",
+    "ticketAssigned": "تم إسناد التذكرة بنجاح",
+    "ticketResolved": "تم حل التذكرة بنجاح",
+    "ticketClosed": "تم إغلاق التذكرة بنجاح",
+    "failedToCreate": "فشل إنشاء تذكرة الدعم",
+    "failedToUpdate": "فشل تحديث تذكرة الدعم",
+    "noTickets": "لم يتم العثور على تذاكر دعم"
+  }
+}

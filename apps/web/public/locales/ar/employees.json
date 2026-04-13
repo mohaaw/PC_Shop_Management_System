@@ -1,0 +1,137 @@
+{
+  "title": "الموظفين",
+  "subtitle": "إدارة معلومات الموظفين والحضور والمهام",
+  "stats": {
+    "totalEmployees": "إجمالي الموظفين",
+    "activeToday": "نشطون اليوم",
+    "activeEmployees": "الموظفون النشطون",
+    "pendingTasks": "المهام المعلقة",
+    "statistics": "الإحصائيات",
+    "totalSales": "إجمالي المبيعات",
+    "totalRevenue": "إجمالي الإيرادات",
+    "totalCommissions": "إجمالي العمولات",
+    "pendingCommissions": "العمولات المعلقة"
+  },
+  "attendance": {
+    "title": "حضور اليوم",
+    "present": "حاضر",
+    "late": "متأخر",
+    "totalClockedIn": "إجمالي المسجلين",
+    "date": "التاريخ",
+    "records": "سجلات الحضور",
+    "noRecords": "لم يتم العثور على سجلات حضور"
+  },
+  "filters": {
+    "searchPlaceholder": "بحث عن الموظفين...",
+    "status": "الحالة",
+    "allStatuses": "كل الحالات",
+    "department": "القسم",
+    "allDepartments": "كل الأقسام",
+    "search": "بحث"
+  },
+  "table": {
+    "code": "الرمز",
+    "name": "الاسم",
+    "email": "البريد الإلكتروني",
+    "phone": "الهاتف",
+    "position": "المنصب",
+    "department": "القسم",
+    "status": "الحالة",
+    "actions": "الإجراءات"
+  },
+  "statuses": {
+    "active": "نشط",
+    "inactive": "غير نشط",
+    "suspended": "موقوف",
+    "terminated": "منتهي"
+  },
+  "departments": {
+    "management": "الإدارة",
+    "sales": "المبيعات",
+    "warehouse": "المستودع",
+    "accounting": "المحاسبة",
+    "technical": "التقني"
+  },
+  "actions": {
+    "addEmployee": "إضافة موظف",
+    "view": "عرض",
+    "edit": "تعديل",
+    "delete": "حذف"
+  },
+  "form": {
+    "addTitle": "إضافة موظف جديد",
+    "editTitle": "تعديل الموظف",
+    "employeeCode": "رمز الموظف",
+    "firstName": "الاسم الأول",
+    "lastName": "اسم العائلة",
+    "email": "البريد الإلكتروني",
+    "phone": "الهاتف",
+    "position": "المنصب",
+    "department": "القسم",
+    "hireDate": "تاريخ التعيين",
+    "salary": "الراتب",
+    "commissionRate": "نسبة العمولة (%)",
+    "cancel": "إلغاء",
+    "save": "حفظ الموظف"
+  },
+  "viewDialog": {
+    "details": "التفاصيل",
+    "attendance": "الحضور",
+    "tasks": "المهام",
+    "commissions": "العمولات",
+    "email": "البريد الإلكتروني",
+    "phone": "الهاتف",
+    "position": "المنصب",
+    "department": "القسم",
+    "hireDate": "تاريخ التعيين",
+    "salary": "الراتب",
+    "commissionRate": "نسبة العمولة",
+    "status": "الحالة",
+    "clockIn": "تسجيل دخول",
+    "clockOut": "تسجيل خروج",
+    "addTask": "إضافة مهمة",
+    "close": "إغلاق"
+  },
+  "tasks": {
+    "title": "المهام",
+    "noTasks": "لم يتم العثور على مهام",
+    "priority": "الأولوية",
+    "due": "تاريخ الاستحقاق",
+    "noDueDate": "لا يوجد تاريخ استحقاق"
+  },
+  "taskDialog": {
+    "title": "إنشاء مهمة",
+    "taskTitle": "عنوان المهمة",
+    "description": "الوصف",
+    "priority": "الأولوية",
+    "low": "منخفضة",
+    "medium": "متوسطة",
+    "high": "عالية",
+    "cancel": "إلغاء",
+    "create": "إنشاء المهمة"
+  },
+  "commissions": {
+    "total": "الإجمالي",
+    "paid": "مدفوع",
+    "pending": "معلق",
+    "detailsMessage": "سيتم عرض تفاصيل العمولات هنا"
+  },
+  "messages": {
+    "noEmployees": "لم يتم العثور على موظفين",
+    "confirmDelete": "هل أنت متأكد أنك تريد حذف هذا الموظف؟",
+    "created": "تم إنشاء الموظف بنجاح",
+    "updated": "تم تحديث الموظف بنجاح",
+    "deleted": "تم حذف الموظف بنجاح",
+    "clockedIn": "تم تسجيل الدخول بنجاح",
+    "clockedOut": "تم تسجيل الخروج بنجاح",
+    "taskCreated": "تم إنشاء المهمة بنجاح",
+    "taskUpdated": "تم تحديث المهمة بنجاح",
+    "failedToSave": "فشل حفظ الموظف",
+    "failedToDelete": "فشل حذف الموظف",
+    "failedToFetch": "فشل جلب تفاصيل الموظف",
+    "failedToClockIn": "فشل تسجيل الدخول",
+    "failedToClockOut": "فشل تسجيل الخروج",
+    "failedToCreateTask": "فشل إنشاء المهمة",
+    "failedToUpdateTask": "فشل تحديث المهمة"
+  }
+}

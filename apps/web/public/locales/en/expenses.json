@@ -1,0 +1,86 @@
+{
+  "title": "Expenses",
+  "subtitle": "Track and manage business expenses",
+  "stats": {
+    "totalExpenses": "Total Expenses",
+    "pendingApproval": "Pending Approval",
+    "approved": "Approved",
+    "paid": "Paid"
+  },
+  "filters": {
+    "dateRange": "Date Range",
+    "category": "Category",
+    "allCategories": "All Categories",
+    "status": "Status",
+    "allStatus": "All Status",
+    "search": "Search"
+  },
+  "table": {
+    "expenseNumber": "Expense #",
+    "date": "Date",
+    "category": "Category",
+    "vendor": "Vendor",
+    "description": "Description",
+    "amount": "Amount",
+    "taxAmount": "Tax Amount",
+    "totalAmount": "Total Amount",
+    "status": "Status",
+    "actions": "Actions"
+  },
+  "categories": {
+    "rent": "Rent",
+    "utilities": "Utilities",
+    "salaries": "Salaries",
+    "supplies": "Supplies",
+    "marketing": "Marketing",
+    "maintenance": "Maintenance",
+    "insurance": "Insurance",
+    "travel": "Travel",
+    "other": "Other"
+  },
+  "statuses": {
+    "draft": "Draft",
+    "pending": "Pending",
+    "approved": "Approved",
+    "paid": "Paid",
+    "rejected": "Rejected"
+  },
+  "actions": {
+    "addExpense": "+ Add Expense",
+    "view": "View",
+    "edit": "Edit",
+    "approve": "Approve",
+    "reject": "Reject",
+    "delete": "Delete"
+  },
+  "form": {
+    "addExpense": "Add Expense",
+    "editExpense": "Edit Expense",
+    "expenseDate": "Expense Date",
+    "category": "Category",
+    "selectCategory": "Select Category",
+    "vendor": "Vendor",
+    "description": "Description",
+    "amount": "Amount",
+    "taxAmount": "Tax Amount",
+    "paymentMethod": "Payment Method",
+    "receipt": "Receipt",
+    "uploadReceipt": "Upload Receipt",
+    "notes": "Notes",
+    "save": "Save Expense",
+    "submit": "Submit for Approval",
+    "cancel": "Cancel"
+  },
+  "messages": {
+    "expenseCreated": "Expense created successfully",
+    "expenseUpdated": "Expense updated successfully",
+    "expenseApproved": "Expense approved",
+    "expenseRejected": "Expense rejected",
+    "expenseDeleted": "Expense deleted successfully",
+    "failedToCreate": "Failed to create expense",
+    "failedToUpdate": "Failed to update expense",
+    "failedToDelete": "Failed to delete expense",
+    "confirmDelete": "Are you sure you want to delete this expense?",
+    "noExpenses": "No expenses found"
+  }
+}

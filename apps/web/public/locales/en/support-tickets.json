@@ -1,0 +1,92 @@
+{
+  "title": "Support Tickets",
+  "subtitle": "Customer support and issue tracking",
+  "stats": {
+    "total": "Total",
+    "open": "Open",
+    "inProgress": "In Progress",
+    "waitingCustomer": "Waiting Customer",
+    "resolved": "Resolved",
+    "closed": "Closed",
+    "urgent": "Urgent"
+  },
+  "filters": {
+    "searchPlaceholder": "Search by ticket #, customer, or subject...",
+    "status": "Status",
+    "allStatus": "All Status",
+    "priority": "Priority",
+    "allPriorities": "All Priorities",
+    "category": "Category",
+    "allCategory": "All Category"
+  },
+  "table": {
+    "ticketNumber": "Ticket #",
+    "customer": "Customer",
+    "subject": "Subject",
+    "category": "Category",
+    "priority": "Priority",
+    "status": "Status",
+    "assignee": "Assignee",
+    "assignedTo": "Assigned To",
+    "unassigned": "Unassigned",
+    "walkIn": "Walk-in",
+    "created": "Created",
+    "actions": "Actions"
+  },
+  "statuses": {
+    "open": "Open",
+    "in_progress": "In Progress",
+    "pending_customer": "Pending Customer",
+    "waiting_customer": "Waiting Customer",
+    "resolved": "Resolved",
+    "closed": "Closed"
+  },
+  "priorities": {
+    "low": "Low",
+    "medium": "Medium",
+    "high": "High",
+    "urgent": "Urgent"
+  },
+  "categories": {
+    "technical": "Technical Support",
+    "billing": "Billing",
+    "sales": "Sales",
+    "general": "General Inquiry",
+    "complaint": "Complaint",
+    "feedback": "Feedback"
+  },
+  "actions": {
+    "newTicket": "+ New Ticket",
+    "view": "View",
+    "edit": "Edit",
+    "assign": "Assign",
+    "resolve": "Resolve",
+    "close": "Close",
+    "reopen": "Reopen"
+  },
+  "form": {
+    "newTicket": "New Support Ticket",
+    "editTicket": "Edit Support Ticket",
+    "customer": "Customer",
+    "selectCustomer": "Select Customer",
+    "subject": "Subject",
+    "category": "Category",
+    "priority": "Priority",
+    "assignee": "Assign To",
+    "description": "Description",
+    "response": "Response",
+    "internalNotes": "Internal Notes",
+    "save": "Save Ticket",
+    "cancel": "Cancel"
+  },
+  "messages": {
+    "ticketCreated": "Support ticket created successfully",
+    "ticketUpdated": "Support ticket updated successfully",
+    "ticketAssigned": "Ticket assigned successfully",
+    "ticketResolved": "Ticket resolved successfully",
+    "ticketClosed": "Ticket closed successfully",
+    "failedToCreate": "Failed to create support ticket",
+    "failedToUpdate": "Failed to update support ticket",
+    "noTickets": "No support tickets found"
+  }
+}

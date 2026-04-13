@@ -1,0 +1,104 @@
+{
+  "title": "إدارة المخزون",
+  "subtitle": "تتبع وإدارة مستويات المخزون",
+  "tabs": {
+    "allInventory": "كل المخزون",
+    "lowStock": "مخزون منخفض",
+    "movementHistory": "سجل الحركات"
+  },
+  "stats": {
+    "totalProducts": "إجمالي المنتجات",
+    "inStock": "في المخزون",
+    "lowStock": "مخزون منخفض",
+    "outOfStock": "نفذ من المخزون"
+  },
+  "filters": {
+    "searchPlaceholder": "بحث برمز المنتج أو الاسم...",
+    "status": "الحالة",
+    "all": "الكل",
+    "inStock": "في المخزون",
+    "lowStock": "مخزون منخفض",
+    "outOfStock": "نفذ من المخزون",
+    "apply": "تطبيق"
+  },
+  "table": {
+    "sku": "رمز المنتج",
+    "productName": "اسم المنتج",
+    "quantity": "الكمية",
+    "reserved": "محجوز",
+    "available": "متاح",
+    "minStock": "الحد الأدنى",
+    "location": "الموقع",
+    "bin": "الصندوق",
+    "status": "الحالة",
+    "lastCounted": "آخر جرد",
+    "actions": "الإجراءات",
+    "shortage": "النقص",
+    "restock": "إعادة تخزين"
+  },
+  "stockStatus": {
+    "inStock": "في المخزون",
+    "lowStock": "مخزون منخفض",
+    "outOfStock": "نفذ من المخزون",
+    "never": "أبد"
+  },
+  "movement": {
+    "date": "التاريخ/الوقت",
+    "product": "المنتج",
+    "type": "النوع",
+    "change": "التغيير",
+    "previous": "السابق",
+    "new": "الجديد",
+    "notes": "ملاحظات",
+    "noMovements": "لا توجد حركات حديثة",
+    "unknown": "غير معروف",
+    "location": "الموقع",
+    "types": {
+      "purchase": "شراء",
+      "sale": "بيع",
+      "return": "إرجاع",
+      "transfer": "نقل",
+      "adjustment": "تعديل",
+      "damage": "تالف"
+    }
+  },
+  "adjustment": {
+    "title": "تعديل المخزون - {{productName}}",
+    "currentStock": "المخزون الحالي",
+    "available": "متاح",
+    "adjustmentType": "نوع التعديل",
+    "increase": "زيادة المخزون",
+    "decrease": "إنقاص المخزون",
+    "quantity": "الكمية",
+    "reason": "السبب / ملاحظات",
+    "reasonPlaceholder": "مثال: تصحيح عدد المخزون، عناصر تالفة، إلخ.",
+    "warning": "تحذير: هذا التعديل سيؤدي إلى مخزون متاح سالب",
+    "cancel": "إلغاء",
+    "confirm": "تأكيد التعديل"
+  },
+  "movementHistory": {
+    "title": "سجل حركات المخزون - {{productName}}",
+    "noHistory": "لا يوجد سجل حركات",
+    "date": "التاريخ",
+    "type": "النوع",
+    "change": "التغيير",
+    "newQty": "الكمية الجديدة",
+    "notes": "ملاحظات",
+    "close": "إغلاق"
+  },
+  "messages": {
+    "noItems": "لم يتم العثور على عناصر مخزون",
+    "wellStocked": "لا توجد عناصر مخزونها منخفض - جميع المنتجات مخزونها جيد!",
+    "refresh": "تحديث",
+    "adjustStock": "تعديل المخزون",
+    "movementHistory": "سجل الحركات",
+    "failedToFetch": "فشل جلب بيانات المخزون",
+    "failedToFetchMovement": "فشل جلب سجل الحركات",
+    "failedToAdjust": "فشل تعديل المخزون"
+  },
+  "tooltips": {
+    "refresh": "تحديث",
+    "adjustStock": "تعديل المخزون",
+    "movementHistory": "سجل الحركات"
+  }
+}

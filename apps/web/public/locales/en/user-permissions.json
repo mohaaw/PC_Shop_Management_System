@@ -1,0 +1,74 @@
+{
+  "title": "User Permissions & RBAC",
+  "subtitle": "Manage roles, permissions, and access control",
+  "stats": {
+    "totalRoles": "Total Roles",
+    "systemRoles": "System Roles",
+    "totalPermissions": "Total Permissions",
+    "permissionSets": "Permission Sets"
+  },
+  "tabs": {
+    "roles": "Roles",
+    "permissions": "Permissions",
+    "users": "Users"
+  },
+  "roles": {
+    "newRole": "+ New Role",
+    "editRole": "Edit Role",
+    "deleteRole": "Delete Role",
+    "name": "Role Name",
+    "description": "Description",
+    "isSystem": "System",
+    "isDefault": "Default",
+    "users": "users",
+    "permissions": "permissions",
+    "showMatrix": "Show Permission Matrix",
+    "hideMatrix": "Hide Permission Matrix"
+  },
+  "permissions": {
+    "module": "Module",
+    "create": "Create",
+    "read": "Read",
+    "update": "Update",
+    "delete": "Delete",
+    "approve": "Approve",
+    "export": "Export",
+    "assigned": "Assigned",
+    "unassigned": "Unassigned"
+  },
+  "modules": {
+    "products": "Products",
+    "sales": "Sales",
+    "pos": "POS",
+    "inventory": "Inventory",
+    "customers": "Customers",
+    "suppliers": "Suppliers",
+    "purchaseOrders": "Purchase Orders",
+    "employees": "Employees",
+    "reports": "Reports",
+    "settings": "Settings",
+    "serviceRepairs": "Service Repairs",
+    "warrantyRMA": "Warranty & RMA",
+    "permissions": "Permissions"
+  },
+  "form": {
+    "newRole": "New Role",
+    "editRole": "Edit Role",
+    "roleName": "Role Name",
+    "description": "Description",
+    "save": "Save Role",
+    "cancel": "Cancel"
+  },
+  "messages": {
+    "roleCreated": "Role created successfully",
+    "roleUpdated": "Role updated successfully",
+    "roleDeleted": "Role deleted successfully",
+    "permissionUpdated": "Permission updated successfully",
+    "failedToCreate": "Failed to create role",
+    "failedToUpdate": "Failed to update role",
+    "failedToDelete": "Failed to delete role",
+    "failedToUpdatePermission": "Failed to update permission",
+    "confirmDelete": "Are you sure you want to delete this role? This cannot be undone.",
+    "enterRoleName": "Please enter a role name"
+  }
+}

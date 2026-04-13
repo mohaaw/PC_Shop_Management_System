@@ -1,0 +1,85 @@
+{
+  "title": "Trade-In Management",
+  "subtitle": "Evaluate and process customer trade-ins",
+  "stats": {
+    "total": "Total",
+    "evaluated": "Evaluated",
+    "offerMade": "Offer Made",
+    "accepted": "Accepted",
+    "completed": "Completed",
+    "rejected": "Rejected"
+  },
+  "filters": {
+    "all": "All",
+    "evaluated": "Evaluated",
+    "offerMade": "Offer Made",
+    "accepted": "Accepted",
+    "completed": "Completed",
+    "rejected": "Rejected"
+  },
+  "table": {
+    "tradeInNumber": "Trade-In #",
+    "customer": "Customer",
+    "device": "Device",
+    "deviceType": "Type",
+    "condition": "Condition",
+    "appraisal": "Appraisal",
+    "offered": "Offered",
+    "status": "Status",
+    "date": "Date",
+    "actions": "Actions"
+  },
+  "conditions": {
+    "excellent": "Excellent",
+    "good": "Good",
+    "fair": "Fair",
+    "poor": "Poor",
+    "parts_only": "Parts Only"
+  },
+  "statuses": {
+    "pending": "Pending",
+    "evaluated": "Evaluated",
+    "offer_made": "Offer Made",
+    "accepted": "Accepted",
+    "rejected": "Rejected",
+    "completed": "Completed"
+  },
+  "actions": {
+    "newTradeIn": "+ New Trade-In Evaluation",
+    "view": "View",
+    "edit": "Edit",
+    "evaluate": "Evaluate",
+    "makeOffer": "Make Offer",
+    "accept": "Accept",
+    "reject": "Reject",
+    "complete": "Complete"
+  },
+  "form": {
+    "newTradeIn": "New Trade-In Evaluation",
+    "customer": "Customer",
+    "walkIn": "Walk-in Customer",
+    "deviceType": "Device Type",
+    "brand": "Brand",
+    "model": "Model",
+    "serialNumber": "Serial Number",
+    "condition": "Condition",
+    "age": "Age (Months)",
+    "issues": "Issues/Defects",
+    "appraisalValue": "Appraisal Value",
+    "offeredValue": "Offered Value",
+    "notes": "Notes",
+    "save": "Save",
+    "cancel": "Cancel"
+  },
+  "messages": {
+    "tradeInCreated": "Trade-in evaluation created successfully",
+    "tradeInUpdated": "Trade-in evaluation updated successfully",
+    "offerMade": "Offer made successfully",
+    "tradeInAccepted": "Trade-in accepted",
+    "tradeInRejected": "Trade-in rejected",
+    "tradeInCompleted": "Trade-in completed successfully",
+    "failedToCreate": "Failed to create trade-in evaluation",
+    "failedToUpdate": "Failed to update trade-in evaluation",
+    "noTradeIns": "No trade-ins found"
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "title": "Employees",
+  "subtitle": "Manage employee information, attendance, and tasks",
+  "stats": {
+    "totalEmployees": "Total Employees",
+    "activeToday": "Active Today",
+    "activeEmployees": "Active Employees",
+    "pendingTasks": "Pending Tasks",
+    "statistics": "Statistics",
+    "totalSales": "Total Sales",
+    "totalRevenue": "Total Revenue",
+    "totalCommissions": "Total Commissions",
+    "pendingCommissions": "Pending Commissions"
+  },
+  "attendance": {
+    "title": "Today's Attendance",
+    "present": "Present",
+    "late": "Late",
+    "totalClockedIn": "Total Clocked In",
+    "date": "Date",
+    "records": "Attendance Records",
+    "noRecords": "No attendance records found"
+  },
+  "filters": {
+    "searchPlaceholder": "Search employees...",
+    "status": "Status",
+    "allStatuses": "All Statuses",
+    "department": "Department",
+    "allDepartments": "All Departments",
+    "search": "Search"
+  },
+  "table": {
+    "code": "Code",
+    "name": "Name",
+    "email": "Email",
+    "phone": "Phone",
+    "position": "Position",
+    "department": "Department",
+    "status": "Status",
+    "actions": "Actions"
+  },
+  "statuses": {
+    "active": "Active",
+    "inactive": "Inactive",
+    "suspended": "Suspended",
+    "terminated": "Terminated"
+  },
+  "departments": {
+    "management": "Management",
+    "sales": "Sales",
+    "warehouse": "Warehouse",
+    "accounting": "Accounting",
+    "technical": "Technical"
+  },
+  "actions": {
+    "addEmployee": "Add Employee",
+    "view": "View",
+    "edit": "Edit",
+    "delete": "Delete"
+  },
+  "form": {
+    "addTitle": "Add New Employee",
+    "editTitle": "Edit Employee",
+    "employeeCode": "Employee Code",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "email": "Email",
+    "phone": "Phone",
+    "position": "Position",
+    "department": "Department",
+    "hireDate": "Hire Date",
+    "salary": "Salary",
+    "commissionRate": "Commission Rate (%)",
+    "cancel": "Cancel",
+    "save": "Save Employee"
+  },
+  "viewDialog": {
+    "details": "Details",
+    "attendance": "Attendance",
+    "tasks": "Tasks",
+    "commissions": "Commissions",
+    "email": "Email",
+    "phone": "Phone",
+    "position": "Position",
+    "department": "Department",
+    "hireDate": "Hire Date",
+    "salary": "Salary",
+    "commissionRate": "Commission Rate",
+    "status": "Status",
+    "clockIn": "Clock In",
+    "clockOut": "Clock Out",
+    "addTask": "Add Task",
+    "close": "Close"
+  },
+  "tasks": {
+    "title": "Tasks",
+    "noTasks": "No tasks found",
+    "priority": "Priority",
+    "due": "Due",
+    "noDueDate": "No due date"
+  },
+  "taskDialog": {
+    "title": "Create Task",
+    "taskTitle": "Task Title",
+    "description": "Description",
+    "priority": "Priority",
+    "low": "Low",
+    "medium": "Medium",
+    "high": "High",
+    "cancel": "Cancel",
+    "create": "Create Task"
+  },
+  "commissions": {
+    "total": "Total",
+    "paid": "Paid",
+    "pending": "Pending",
+    "detailsMessage": "Commission details would be displayed here"
+  },
+  "messages": {
+    "noEmployees": "No employees found",
+    "confirmDelete": "Are you sure you want to delete this employee?",
+    "created": "Employee created successfully",
+    "updated": "Employee updated successfully",
+    "deleted": "Employee deleted successfully",
+    "clockedIn": "Clocked in successfully",
+    "clockedOut": "Clocked out successfully",
+    "taskCreated": "Task created successfully",
+    "taskUpdated": "Task updated successfully",
+    "failedToSave": "Failed to save employee",
+    "failedToDelete": "Failed to delete employee",
+    "failedToFetch": "Failed to fetch employee details",
+    "failedToClockIn": "Failed to clock in",
+    "failedToClockOut": "Failed to clock out",
+    "failedToCreateTask": "Failed to create task",
+    "failedToUpdateTask": "Failed to update task"
+  }
+}

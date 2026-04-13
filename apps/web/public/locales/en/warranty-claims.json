@@ -1,0 +1,138 @@
+{
+  "title": "Warranty & RMA Management",
+  "subtitle": "Manage warranty claims and return merchandise authorizations",
+  "tabs": {
+    "warranty": "Warranty Claims",
+    "rma": "RMA Requests"
+  },
+  "warranty": {
+    "stats": {
+      "total": "Total",
+      "open": "Open",
+      "underReview": "Under Review",
+      "approved": "Approved",
+      "inProgress": "In Progress",
+      "resolved": "Resolved",
+      "fraudulent": "Fraudulent",
+      "refundsThisMonth": "Refunds (Mo)"
+    },
+    "filters": {
+      "searchPlaceholder": "Search by claim #, customer, product, or issue...",
+      "status": "Status",
+      "allStatus": "All Status",
+      "fraudulentOnly": "Fraudulent Only"
+    },
+    "table": {
+      "claimNumber": "Claim #",
+      "customer": "Customer",
+      "product": "Product",
+      "issue": "Issue",
+      "status": "Status",
+      "claimDate": "Claim Date",
+      "resolution": "Resolution",
+      "actions": "Actions",
+      "type": "Type",
+      "fraud": "Fraud"
+    },
+    "statuses": {
+      "open": "Open",
+      "under_review": "Under Review",
+      "approved": "Approved",
+      "rejected": "Rejected",
+      "in_progress": "In Progress",
+      "resolved": "Resolved",
+      "closed": "Closed",
+      "cancelled": "Cancelled"
+    },
+    "actions": {
+      "newClaim": "+ New Warranty Claim",
+      "checkStatus": "Check Warranty Status",
+      "view": "View",
+      "edit": "Edit",
+      "approve": "Approve",
+      "reject": "Reject",
+      "resolve": "Resolve",
+      "advance": "Advance →"
+    }
+  },
+  "rma": {
+    "stats": {
+      "total": "Total",
+      "requested": "Requested",
+      "pendingReview": "Pending Review",
+      "approved": "Approved",
+      "received": "Received",
+      "processed": "Processed",
+      "completed": "Completed"
+    },
+    "filters": {
+      "searchPlaceholder": "Search by RMA #, customer, or order...",
+      "status": "Status",
+      "allStatus": "All Status",
+      "type": "Type",
+      "allType": "All Type"
+    },
+    "table": {
+      "rmaNumber": "RMA #",
+      "customer": "Customer",
+      "order": "Order",
+      "product": "Product",
+      "reason": "Reason",
+      "type": "Type",
+      "status": "Status",
+      "requestDate": "Request Date",
+      "actions": "Actions",
+      "refund": "Refund"
+    },
+    "statuses": {
+      "requested": "Requested",
+      "pending_review": "Pending Review",
+      "approved": "Approved",
+      "rejected": "Rejected",
+      "received": "Received",
+      "inspecting": "Inspecting",
+      "processed": "Processed",
+      "completed": "Completed",
+      "cancelled": "Cancelled"
+    },
+    "types": {
+      "refund": "Refund",
+      "replacement": "Replacement",
+      "repair": "Repair",
+      "store_credit": "Store Credit"
+    },
+    "actions": {
+      "newRMA": "+ New RMA Request",
+      "view": "View",
+      "edit": "Edit",
+      "approve": "Approve",
+      "reject": "Reject",
+      "receive": "Receive",
+      "process": "Process",
+      "advance": "Advance →"
+    }
+  },
+  "form": {
+    "newClaim": "New Warranty Claim",
+    "newRMA": "New RMA Request",
+    "customer": "Customer",
+    "product": "Product",
+    "purchaseDate": "Purchase Date",
+    "issue": "Issue Description",
+    "reason": "Return Reason",
+    "type": "Request Type",
+    "notes": "Notes",
+    "save": "Save",
+    "cancel": "Cancel"
+  },
+  "messages": {
+    "claimCreated": "Warranty claim created successfully",
+    "claimUpdated": "Warranty claim updated successfully",
+    "rmaCreated": "RMA request created successfully",
+    "rmaUpdated": "RMA request updated successfully",
+    "failedToCreate": "Failed to create",
+    "failedToUpdate": "Failed to update",
+    "noClaims": "No warranty claims found",
+    "noRMA": "No RMA requests found"
+  }
+}

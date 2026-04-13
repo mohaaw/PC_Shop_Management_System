@@ -1,0 +1,66 @@
+{
+  "title": "Email Notifications",
+  "subtitle": "Manage email templates and notification settings",
+  "tabs": {
+    "templates": "Templates",
+    "settings": "SMTP Settings",
+    "logs": "Email Logs"
+  },
+  "settings": {
+    "smtpHost": "SMTP Host",
+    "smtpPort": "SMTP Port",
+    "smtpUser": "SMTP Username",
+    "smtpPassword": "SMTP Password",
+    "fromEmail": "From Email",
+    "fromName": "From Name",
+    "encryption": "Encryption",
+    "none": "None",
+    "ssl": "SSL",
+    "tls": "TLS",
+    "testEmail": "Send Test Email",
+    "testRecipient": "Test Recipient",
+    "send": "Send",
+    "save": "Save Settings"
+  },
+  "templates": {
+    "name": "Name",
+    "code": "Code",
+    "subject": "Subject",
+    "status": "Status",
+    "actions": "Actions",
+    "edit": "Edit",
+    "active": "Active",
+    "inactive": "Inactive",
+    "preview": "Preview",
+    "variables": "Available Variables"
+  },
+  "logs": {
+    "recipient": "Recipient",
+    "subject": "Subject",
+    "status": "Status",
+    "sent": "Sent",
+    "delivered": "Delivered",
+    "failed": "Failed",
+    "pending": "Pending"
+  },
+  "form": {
+    "editTemplate": "Edit Template",
+    "name": "Template Name",
+    "subject": "Email Subject",
+    "body": "Email Body",
+    "variables": "Insert Variable",
+    "preview": "Preview",
+    "save": "Save Template",
+    "cancel": "Cancel"
+  },
+  "messages": {
+    "settingsSaved": "Email settings saved successfully",
+    "testEmailSent": "Test email sent successfully",
+    "templateUpdated": "Template updated successfully",
+    "failedToSave": "Failed to save settings",
+    "failedToSendTest": "Failed to send test email",
+    "failedToUpdateTemplate": "Failed to update template",
+    "noTemplates": "No templates found",
+    "noLogs": "No email logs found"
+  }
+}

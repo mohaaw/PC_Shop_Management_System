@@ -1,0 +1,409 @@
+/* ============================================================================
+   RTL (Right-to-Left) Support Styles
+   Applied when direction is set to RTL for Arabic language
+   ============================================================================ */
+
+/* Base RTL direction */
+[dir="rtl"] {
+  text-align: right;
+}
+
+[dir="rtl"] body {
+  direction: rtl;
+}
+
+/* ============================================================================
+   Flexbox RTL Adjustments
+   ============================================================================ */
+
+[dir="rtl"] .flex-row {
+  flex-direction: row-reverse;
+}
+
+[dir="rtl"] .flex-row-reverse {
+  flex-direction: row;
+}
+
+/* ============================================================================
+   Margin and Padding Adjustments
+   MUI uses logical properties, but we add extra support here
+   ============================================================================ */
+
+/* RTL specific spacing overrides */
+[dir="rtl"] .ml-auto {
+  margin-left: 0;
+  margin-right: auto;
+}
+
+[dir="rtl"] .mr-auto {
+  margin-right: 0;
+  margin-left: auto;
+}
+
+/* ============================================================================
+   Icon and Avatar Positioning
+   ============================================================================ */
+
+[dir="rtl"] .MuiListItemIcon-root {
+  min-width: 0;
+  margin-right: 0;
+  margin-left: 16px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+[dir="rtl"] .MuiAvatar-root {
+  margin-right: 0;
+  margin-left: 16px;
+}
+
+/* ============================================================================
+   Table RTL Support
+   ============================================================================ */
+
+[dir="rtl"] .MuiTableCell-root:first-of-type {
+  padding-right: 24px;
+  padding-left: 16px;
+}
+
+[dir="rtl"] .MuiTableCell-root:last-of-type {
+  padding-right: 16px;
+  padding-left: 24px;
+}
+
+/* ============================================================================
+   Form Elements RTL Support
+   ============================================================================ */
+
+[dir="rtl"] .MuiInputBase-root {
+  text-align: right;
+}
+
+[dir="rtl"] .MuiOutlinedInput-notchedOutline {
+  text-align: right;
+}
+
+[dir="rtl"] .MuiFormLabel-root {
+  right: 0;
+  left: auto;
+  transform-origin: top right;
+}
+
+[dir="rtl"] .MuiFormLabel-root.Mui-focused {
+  transform: translate(-14px, -9px) scale(0.75);
+}
+
+[dir="rtl"] .MuiFormLabel-root.Mui-shrink {
+  transform: translate(-14px, -6px) scale(0.75);
+}
+
+/* ============================================================================
+   Menu and Dropdown RTL Support
+   ============================================================================ */
+
+[dir="rtl"] .MuiMenu-paper {
+  transform-origin: left top;
+}
+
+[dir="rtl"] .MuiMenuItem-root {
+  text-align: right;
+}
+
+[dir="rtl"] .MuiListItemIcon-root {
+  min-width: 40px;
+}
+
+/* ============================================================================
+   Dialog RTL Support
+   ============================================================================ */
+
+[dir="rtl"] .MuiDialogTitle-root {
+  text-align: right;
+}
+
+[dir="rtl"] .MuiDialogContent-root {
+  text-align: right;
+}
+
+[dir="rtl"] .MuiDialogActions-root {
+  flex-direction: row-reverse;
+}
+
+/* ============================================================================
+   Card RTL Support
+   ============================================================================ */
+
+[dir="rtl"] .MuiCardActions-root {
+  flex-direction: row-reverse;
+}
+
+[dir="rtl"] .MuiCardHeader-root {
+  text-align: right;
+}
+
+[dir="rtl"] .MuiCardHeader-action {
+  margin-right: 0;
+  margin-left: 16px;
+}
+
+/* ============================================================================
+   Button and Icon Button RTL Support
+   ============================================================================ */
+
+[dir="rtl"] .MuiButton-startIcon {
+  margin-right: 0;
+  margin-left: 8px;
+}
+
+[dir="rtl"] .MuiButton-endIcon {
+  margin-right: 8px;
+  margin-left: 0;
+}
+
+[dir="rtl"] .MuiButton-iconButton {
+  transform: scaleX(-1);
+}
+
+/* ============================================================================
+   Breadcrumb and Navigation RTL Support
+   ============================================================================ */
+
+[dir="rtl"] .MuiBreadcrumbs-root {
+  direction: rtl;
+}
+
+[dir="rtl"] .MuiBreadcrumbs-separator {
+  margin-right: 8px;
+  margin-left: 8px;
+}
+
+/* ============================================================================
+   Tooltip RTL Support
+   ============================================================================ */
+
+[dir="rtl"] .MuiTooltip-tooltip {
+  text-align: right;
+  direction: rtl;
+}
+
+/* ============================================================================
+   Snackbar and Alert RTL Support
+   ============================================================================ */
+
+[dir="rtl"] .MuiSnackbarContent-message {
+  text-align: right;
+}
+
+[dir="rtl"] .MuiAlert-message {
+  text-align: right;
+}
+
+[dir="rtl"] .MuiAlert-action {
+  padding-right: 0;
+  padding-left: 16px;
+}
+
+/* ============================================================================
+   Drawer RTL Support
+   ============================================================================ */
+
+[dir="rtl"] .MuiDrawer-paperAnchorLeft {
+  left: auto;
+  right: 0;
+}
+
+[dir="rtl"] .MuiDrawer-paperAnchorRight {
+  right: auto;
+  left: 0;
+}
+
+/* ============================================================================
+   Stepper RTL Support
+   ============================================================================ */
+
+[dir="rtl"] .MuiStepConnector-root {
+  right: calc(-50% + 20px);
+  left: auto;
+}
+
+[dir="rtl"] .MuiStepLabel-labelContainer {
+  text-align: center;
+}
+
+/* ============================================================================
+   Tabs RTL Support
+   ============================================================================ */
+
+[dir="rtl"] .MuiTabs-indicator {
+  right: 0;
+  left: auto;
+}
+
+[dir="rtl"] .MuiTab-root {
+  flex-direction: row-reverse;
+}
+
+/* ============================================================================
+   List and ListItem RTL Support
+   ============================================================================ */
+
+[dir="rtl"] .MuiListItemButton-root {
+  flex-direction: row-reverse;
+}
+
+[dir="rtl"] .MuiListItemText-root {
+  text-align: right;
+}
+
+/* ============================================================================
+   Chip RTL Support
+   ============================================================================ */
+
+[dir="rtl"] .MuiChip-root {
+  flex-direction: row-reverse;
+}
+
+[dir="rtl"] .MuiChip-deleteIcon {
+  margin-right: 0;
+  margin-left: 8px;
+}
+
+/* ============================================================================
+   Pagination RTL Support
+   ============================================================================ */
+
+[dir="rtl"] .MuiPaginationItem-root {
+  flex-direction: row-reverse;
+}
+
+/* ============================================================================
+   Rating RTL Support
+   ============================================================================ */
+
+[dir="rtl"] .MuiRating-root {
+  flex-direction: row-reverse;
+}
+
+/* ============================================================================
+   Slider RTL Support
+   ============================================================================ */
+
+[dir="rtl"] .MuiSlider-root {
+  direction: ltr;
+}
+
+/* ============================================================================
+   Typography RTL Support
+   ============================================================================ */
+
+[dir="rtl"] .MuiTypography-root {
+  text-align: right;
+}
+
+[dir="rtl"] .MuiTypography-textAlignLeft {
+  text-align: right;
+}
+
+[dir="rtl"] .MuiTypography-textAlignRight {
+  text-align: left;
+}
+
+/* ============================================================================
+   Custom Utility Classes
+   ============================================================================ */
+
+.rtl {
+  direction: rtl;
+  text-align: right;
+}
+
+.ltr {
+  direction: ltr;
+  text-align: left;
+}
+
+/* Force LTR for specific elements that should always be LTR */
+.ltr-force,
+[dir="rtl"] .ltr-force {
+  direction: ltr;
+  text-align: left;
+}
+
+/* ============================================================================
+   Print Styles
+   ============================================================================ */
+
+@media print {
+  [dir="rtl"] {
+    direction: rtl;
+    text-align: right;
+  }
+}
+
+/* ============================================================================
+   Responsive RTL Adjustments
+   ============================================================================ */
+
+@media (max-width: 600px) {
+  [dir="rtl"] .MuiDrawer-paper {
+    right: 0;
+    left: auto;
+  }
+}
+
+/* ============================================================================
+   Animation RTL Adjustments
+   ============================================================================ */
+
+[dir="rtl"] .slide-enter {
+  transform: translateX(100%);
+}
+
+[dir="rtl"] .slide-enter-active {
+  transform: translateX(0);
+}
+
+[dir="rtl"] .slide-exit {
+  transform: translateX(0);
+}
+
+[dir="rtl"] .slide-exit-active {
+  transform: translateX(-100%);
+}
+
+/* ============================================================================
+   Scrollbar RTL Support
+   ============================================================================ */
+
+[dir="rtl"] {
+  scrollbar-gutter: stable both-edges;
+}
+
+/* ============================================================================
+   MUI Theme Integration
+   The MUI theme's direction prop should be set, but these provide fallback
+   ============================================================================ */
+
+html[dir="rtl"] {
+  direction: rtl;
+}
+
+html[dir="rtl"] body {
+  text-align: right;
+}
+
+/* Ensure proper text alignment in RTL */
+html[dir="rtl"] input,
+html[dir="rtl"] textarea,
+html[dir="rtl"] select {
+  text-align: right;
+}
+
+/* Numbers and codes should remain LTR even in RTL */
+html[dir="rtl"] .numeric,
+html[dir="rtl"] .code,
+html[dir="rtl"] .sku,
+html[dir="rtl"] .barcode {
+  direction: ltr;
+  unicode-bidi: embed;
+}

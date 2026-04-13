@@ -1,0 +1,118 @@
+{
+  "title": "Point of Sale",
+  "subtitle": "Process sales transactions",
+  "cart": {
+    "title": "Current Sale",
+    "empty": "Cart is empty",
+    "addItem": "Add items to start a sale",
+    "subtotal": "Subtotal",
+    "tax": "Tax",
+    "discount": "Discount",
+    "total": "Total",
+    "items": "items",
+    "holdCart": "Hold Cart",
+    "checkout": "Checkout"
+  },
+  "products": {
+    "searchPlaceholder": "Search products...",
+    "barcodePlaceholder": "Scan barcode...",
+    "categories": "Categories",
+    "allCategories": "All Products",
+    "noProducts": "No products found",
+    "outOfStock": "Out of Stock",
+    "lowStock": "Low Stock",
+    "addToCart": "Add to Cart",
+    "searchHint": "Start typing to search products, or scan a barcode"
+  },
+  "categories": {
+    "electronics": "Electronics",
+    "accessories": "Accessories",
+    "components": "Components",
+    "all": "All Products"
+  },
+  "table": {
+    "item": "Item",
+    "qty": "Qty",
+    "total": "Total",
+    "each": "each"
+  },
+  "payment": {
+    "title": "Complete Payment",
+    "method": "Method",
+    "cash": "Cash",
+    "card": "Card",
+    "digitalWallet": "Digital Wallet",
+    "split": "Split Payment",
+    "cashReceived": "Cash Received",
+    "change": "Change",
+    "cardReference": "Reference/Transaction ID",
+    "reference": "Ref",
+    "notes": "Notes",
+    "addPayment": "Add Payment",
+    "addPayments": "Add Payments",
+    "removePayment": "Remove",
+    "totalPaid": "Total Paid",
+    "remaining": "Remaining",
+    "completePayment": "Complete Sale",
+    "cancel": "Cancel"
+  },
+  "heldCarts": {
+    "title": "Held Carts",
+    "noHeldCarts": "No held carts",
+    "cartId": "Cart",
+    "items": "items",
+    "total": "Total",
+    "heldAt": "Held At",
+    "reason": "Reason",
+    "restore": "Restore",
+    "delete": "Delete"
+  },
+  "receipt": {
+    "title": "Sale Completed!",
+    "saleId": "Sale ID",
+    "invoice": "Invoice",
+    "amount": "Amount",
+    "paymentSuccessful": "Payment Successful",
+    "printReceipt": "Print Receipt",
+    "emailReceipt": "Email Receipt",
+    "newSale": "New Sale",
+    "success": "Sale completed successfully!"
+  },
+  "actions": {
+    "addToCart": "Add to Cart",
+    "removeFromCart": "Remove",
+    "increaseQty": "Increase Quantity",
+    "decreaseQty": "Decrease Quantity",
+    "holdCart": "Hold Cart",
+    "checkout": "Checkout",
+    "printReceipt": "Print Receipt",
+    "emailReceipt": "Email Receipt",
+    "newSale": "New Sale",
+    "viewHeldCarts": "Held Carts",
+    "refresh": "Refresh",
+    "add": "Add",
+    "close": "Close"
+  },
+  "messages": {
+    "productAdded": "Product added to cart",
+    "failedToAdd": "Failed to add to cart",
+    "checkoutFailed": "Checkout failed",
+    "cartHeld": "Cart held successfully",
+    "cartRestored": "Cart restored successfully",
+    "insufficientPayment": "Insufficient payment. Total: ${{total}}, Paid: ${{paid}}",
+    "insufficientCash": "Insufficient cash received",
+    "productNotFound": "Product not found",
+    "pleaseLogin": "Please login to access POS",
+    "sessionExpired": "Session expired. Redirecting to login..."
+  },
+  "errors": {
+    "noCart": "No active cart. Please refresh the page.",
+    "noProducts": "No products available",
+    "networkError": "Network error. Please check your connection.",
+    "unauthorized": "Unauthorized. Please login again."
+  },
+  "common": {
+    "amount": "Amount",
+    "notAvailable": "N/A"
+  }
+}

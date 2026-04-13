@@ -1,0 +1,14 @@
+PC Shop Management System Backup
+================================
+Timestamp: 20260413-203751
+Source: /home/thedevil/PC_Shop_Management_System
+
+Contents:
+- Database files
+- Configuration files (.env, .env.docker)
+- Recent log entries (last 1000 lines)
+
+To restore:
+1. Stop servers: ./stop.sh
+2. Copy files from /home/thedevil/PC_Shop_Management_System/backups/backup-20260413-203751 to original locations
+3. Start servers: ./run.sh

@@ -1,0 +1,81 @@
+{
+  "title": "Suppliers",
+  "subtitle": "Manage your supplier relationships and performance",
+  "stats": {
+    "totalSuppliers": "Total Suppliers",
+    "activeSuppliers": "Active Suppliers",
+    "inactiveSuppliers": "Inactive Suppliers",
+    "avgPerformance": "Avg Performance Score"
+  },
+  "filters": {
+    "searchPlaceholder": "Search suppliers by name, code, contact, or email...",
+    "status": "Status",
+    "all": "All",
+    "active": "Active",
+    "inactive": "Inactive",
+    "export": "Export"
+  },
+  "table": {
+    "code": "Code",
+    "name": "Name",
+    "contact": "Contact",
+    "email": "Email",
+    "phone": "Phone",
+    "city": "City",
+    "country": "Country",
+    "status": "Status",
+    "totalPOs": "Total POs",
+    "performanceScore": "Score",
+    "actions": "Actions"
+  },
+  "actions": {
+    "addSupplier": "+ Add Supplier",
+    "view": "View",
+    "edit": "Edit",
+    "delete": "Delete"
+  },
+  "form": {
+    "addSupplier": "Add Supplier",
+    "editSupplier": "Edit Supplier",
+    "supplierCode": "Supplier Code",
+    "companyName": "Company Name",
+    "contactName": "Contact Name",
+    "email": "Email",
+    "phone": "Phone",
+    "address": "Address",
+    "city": "City",
+    "country": "Country",
+    "postalCode": "Postal Code",
+    "taxId": "Tax ID",
+    "paymentTerms": "Payment Terms",
+    "currency": "Currency",
+    "website": "Website",
+    "notes": "Notes",
+    "isActive": "Active",
+    "save": "Save Supplier",
+    "cancel": "Cancel"
+  },
+  "viewDialog": {
+    "supplierDetails": "Supplier Details",
+    "contactInfo": "Contact Information",
+    "purchaseHistory": "Purchase History",
+    "performance": "Performance",
+    "totalOrders": "Total Orders",
+    "totalSpent": "Total Spent",
+    "avgDeliveryTime": "Avg Delivery Time",
+    "qualityScore": "Quality Score",
+    "onTimeDelivery": "On-Time Delivery",
+    "close": "Close"
+  },
+  "messages": {
+    "supplierCreated": "Supplier created successfully",
+    "supplierUpdated": "Supplier updated successfully",
+    "supplierDeleted": "Supplier deleted successfully",
+    "failedToCreate": "Failed to create supplier",
+    "failedToUpdate": "Failed to update supplier",
+    "failedToDelete": "Failed to delete supplier",
+    "confirmDelete": "Are you sure you want to delete this supplier?",
+    "noSuppliers": "No suppliers found",
+    "duplicateCode": "Supplier with this code already exists"
+  }
+}

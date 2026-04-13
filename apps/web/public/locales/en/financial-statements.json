@@ -1,0 +1,61 @@
+{
+  "title": "Financial Statements",
+  "subtitle": "Generate and view financial reports",
+  "types": {
+    "profitLoss": "Profit & Loss",
+    "balanceSheet": "Balance Sheet",
+    "cashFlow": "Cash Flow"
+  },
+  "filters": {
+    "reportPeriod": "Report Period",
+    "generate": "Generate Report",
+    "export": "Export"
+  },
+  "profitLoss": {
+    "revenue": "Revenue",
+    "productSales": "Product Sales",
+    "serviceRevenue": "Service Revenue",
+    "totalRevenue": "Total Revenue",
+    "costOfGoodsSold": "Cost of Goods Sold",
+    "openingInventory": "Opening Inventory",
+    "purchases": "Purchases",
+    "closingInventory": "Closing Inventory",
+    "totalCOGS": "Total COGS",
+    "grossProfit": "Gross Profit",
+    "grossMargin": "Gross Margin",
+    "operatingExpenses": "Operating Expenses",
+    "totalOperatingExpenses": "Total Operating Expenses",
+    "netProfit": "Net Profit",
+    "netMargin": "Net Margin"
+  },
+  "balanceSheet": {
+    "assets": "Assets",
+    "currentAssets": "Current Assets",
+    "fixedAssets": "Fixed Assets",
+    "totalAssets": "Total Assets",
+    "liabilities": "Liabilities",
+    "currentLiabilities": "Current Liabilities",
+    "longTermLiabilities": "Long-term Liabilities",
+    "totalLiabilities": "Total Liabilities",
+    "equity": "Equity",
+    "totalEquity": "Total Equity"
+  },
+  "cashFlow": {
+    "operatingActivities": "Operating Activities",
+    "investingActivities": "Investing Activities",
+    "financingActivities": "Financing Activities",
+    "netCashFlow": "Net Cash Flow",
+    "openingBalance": "Opening Balance",
+    "closingBalance": "Closing Balance"
+  },
+  "actions": {
+    "exportPDF": "Export PDF",
+    "exportExcel": "Export Excel"
+  },
+  "messages": {
+    "generating": "Generating...",
+    "reportGenerated": "Report generated successfully",
+    "failedToGenerate": "Failed to generate report",
+    "noData": "No data available for the selected period"
+  }
+}

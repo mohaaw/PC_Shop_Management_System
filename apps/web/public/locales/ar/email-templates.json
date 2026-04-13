@@ -1,0 +1,66 @@
+{
+  "title": "إشعارات البريد الإلكتروني",
+  "subtitle": "إدارة قوالب البريد الإلكتروني وإعدادات الإشعارات",
+  "tabs": {
+    "templates": "القوالب",
+    "settings": "إعدادات SMTP",
+    "logs": "سجل البريد"
+  },
+  "settings": {
+    "smtpHost": "مضيف SMTP",
+    "smtpPort": "منفذ SMTP",
+    "smtpUser": "اسم مستخدم SMTP",
+    "smtpPassword": "كلمة مرور SMTP",
+    "fromEmail": "البريد المرسل",
+    "fromName": "اسم المرسل",
+    "encryption": "التشفير",
+    "none": "بدون",
+    "ssl": "SSL",
+    "tls": "TLS",
+    "testEmail": "إرسال بريد تجريبي",
+    "testRecipient": "المستلم التجريبي",
+    "send": "إرسال",
+    "save": "حفظ الإعدادات"
+  },
+  "templates": {
+    "name": "الاسم",
+    "code": "الرمز",
+    "subject": "الموضوع",
+    "status": "الحالة",
+    "actions": "الإجراءات",
+    "edit": "تعديل",
+    "active": "نشط",
+    "inactive": "غير نشط",
+    "preview": "معاينة",
+    "variables": "المتغيرات المتاحة"
+  },
+  "logs": {
+    "recipient": "المستلم",
+    "subject": "الموضوع",
+    "status": "الحالة",
+    "sent": "مرسل",
+    "delivered": "مستلم",
+    "failed": "فشل",
+    "pending": "قيد الانتظار"
+  },
+  "form": {
+    "editTemplate": "تعديل القالب",
+    "name": "اسم القالب",
+    "subject": "موضوع البريد",
+    "body": "محتوى البريد",
+    "variables": "إدراج متغير",
+    "preview": "معاينة",
+    "save": "حفظ القالب",
+    "cancel": "إلغاء"
+  },
+  "messages": {
+    "settingsSaved": "تم حفظ إعدادات البريد بنجاح",
+    "testEmailSent": "تم إرسال البريد التجريبي بنجاح",
+    "templateUpdated": "تم تحديث القالب بنجاح",
+    "failedToSave": "فشل حفظ الإعدادات",
+    "failedToSendTest": "فشل إرسال البريد التجريبي",
+    "failedToUpdateTemplate": "فشل تحديث القالب",
+    "noTemplates": "لم يتم العثور على قوالب",
+    "noLogs": "لم يتم العثور على سجلات بريد"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "title": "Tax Management",
+  "subtitle": "Configure tax rates and generate tax reports",
+  "tabs": {
+    "rates": "Tax Rates",
+    "reports": "Tax Reports"
+  },
+  "rates": {
+    "addRate": "+ Add Tax Rate",
+    "name": "Name",
+    "code": "Code",
+    "rate": "Rate",
+    "type": "Type",
+    "appliesTo": "Applies To",
+    "status": "Status",
+    "active": "Active",
+    "inactive": "Inactive",
+    "edit": "Edit",
+    "delete": "Delete"
+  },
+  "reports": {
+    "reportPeriod": "Report Period",
+    "generate": "Generate Report",
+    "reportNumber": "Report #",
+    "period": "Period",
+    "totalSales": "Total Sales",
+    "taxable": "Taxable",
+    "nonTaxable": "Non-Taxable",
+    "taxCollected": "Tax Collected",
+    "exemptSales": "Exempt Sales",
+    "status": "Status",
+    "filed": "Filed",
+    "pending": "Pending",
+    "view": "View",
+    "export": "Export"
+  },
+  "form": {
+    "addRate": "Add Tax Rate",
+    "editRate": "Edit Tax Rate",
+    "name": "Tax Name",
+    "code": "Tax Code",
+    "rate": "Rate (%)",
+    "type": "Type",
+    "sales": "Sales",
+    "purchase": "Purchase",
+    "both": "Both",
+    "appliesTo": "Applies To",
+    "products": "Products",
+    "services": "Services",
+    "all": "All",
+    "isActive": "Active",
+    "save": "Save",
+    "cancel": "Cancel"
+  },
+  "messages": {
+    "rateCreated": "Tax rate created successfully",
+    "rateUpdated": "Tax rate updated successfully",
+    "rateDeleted": "Tax rate deleted successfully",
+    "reportGenerated": "Tax report generated successfully",
+    "failedToCreate": "Failed to create tax rate",
+    "failedToUpdate": "Failed to update tax rate",
+    "failedToDelete": "Failed to delete tax rate",
+    "failedToGenerate": "Failed to generate tax report",
+    "noRates": "No tax rates configured",
+    "noReports": "No tax reports found"
+  }
+}

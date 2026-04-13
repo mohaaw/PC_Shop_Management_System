@@ -1,0 +1,58 @@
+{
+  "title": "Commission Management",
+  "subtitle": "Track and process employee commissions",
+  "stats": {
+    "pendingPayouts": "Pending Payouts",
+    "totalPendingAmount": "Total Pending Amount",
+    "paidThisMonth": "Paid This Month",
+    "totalPaid": "Total Paid"
+  },
+  "table": {
+    "payoutNumber": "Payout #",
+    "employee": "Employee",
+    "period": "Period",
+    "totalCommission": "Total Commission",
+    "netPayout": "Net Payout",
+    "status": "Status",
+    "date": "Date",
+    "actions": "Actions"
+  },
+  "statuses": {
+    "pending": "Pending",
+    "approved": "Approved",
+    "paid": "Paid",
+    "cancelled": "Cancelled"
+  },
+  "actions": {
+    "createPayout": "+ Create Payout",
+    "view": "View",
+    "approve": "Approve",
+    "pay": "Pay",
+    "cancel": "Cancel"
+  },
+  "form": {
+    "createPayout": "Create Commission Payout",
+    "employee": "Employee",
+    "selectEmployee": "Select Employee",
+    "periodStart": "Period Start",
+    "periodEnd": "Period End",
+    "sales": "Total Sales",
+    "commissionRate": "Commission Rate",
+    "totalCommission": "Total Commission",
+    "deductions": "Deductions",
+    "netPayout": "Net Payout",
+    "notes": "Notes",
+    "save": "Save Payout",
+    "cancel": "Cancel"
+  },
+  "messages": {
+    "payoutCreated": "Commission payout created successfully",
+    "payoutApproved": "Commission payout approved",
+    "payoutPaid": "Commission payout paid",
+    "payoutCancelled": "Commission payout cancelled",
+    "failedToCreate": "Failed to create commission payout",
+    "failedToApprove": "Failed to approve commission payout",
+    "failedToPay": "Failed to process payment",
+    "noPayouts": "No commission payouts found"
+  }
+}

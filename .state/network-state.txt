@@ -1,0 +1,15 @@
+Active Internet connections (only servers)
+Proto Recv-Q Send-Q Local Address           Foreign Address         State       PID/Program name    
+tcp        0      0 127.0.0.1:35765         0.0.0.0:*               LISTEN      -                   
+tcp        0      0 0.0.0.0:5355            0.0.0.0:*               LISTEN      -                   
+tcp        0      0 0.0.0.0:3001            0.0.0.0:*               LISTEN      451559/node         
+tcp        0      0 127.0.0.1:5432          0.0.0.0:*               LISTEN      -                   
+tcp        0      0 127.0.0.1:8597          0.0.0.0:*               LISTEN      2705/xdm-app        
+tcp        0      0 127.0.0.1:11000         0.0.0.0:*               LISTEN      -                   
+tcp        0      0 127.0.0.54:53           0.0.0.0:*               LISTEN      -                   
+tcp        0      0 127.0.0.53:53           0.0.0.0:*               LISTEN      -                   
+tcp6       0      0 ::1:3000                :::*                    LISTEN      451651/node         
+tcp6       0      0 :::5355                 :::*                    LISTEN      -                   
+tcp6       0      0 ::1:5432                :::*                    LISTEN      -                   
+tcp6       0      0 :::1716                 :::*                    LISTEN      2688/kdeconnectd    
+tcp6       0      0 ::1:11000               :::*                    LISTEN      -                   

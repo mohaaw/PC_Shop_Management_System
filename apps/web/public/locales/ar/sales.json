@@ -1,0 +1,92 @@
+{
+  "title": "إدارة المبيعات",
+  "subtitle": "عرض وإدارة جميع معاملات المبيعات",
+  "stats": {
+    "totalSales": "إجمالي المبيعات",
+    "totalRevenue": "إجمالي الإيرادات",
+    "completed": "مكتمل",
+    "pending": "قيد الانتظار"
+  },
+  "filters": {
+    "searchPlaceholder": "بحث بالفاتورة، العميل، أو الموظف...",
+    "status": "الحالة",
+    "allStatuses": "كل الحالات",
+    "paymentStatus": "حالة الدفع",
+    "allPaymentStatuses": "كل حالات الدفع",
+    "apply": "تطبيق",
+    "export": "تصدير"
+  },
+  "table": {
+    "invoiceNumber": "رقم الفاتورة",
+    "date": "التاريخ",
+    "customer": "العميل",
+    "cashier": "الأمين",
+    "items": "العناصر",
+    "total": "الإجمالي",
+    "status": "الحالة",
+    "payment": "الدفع",
+    "actions": "الإجراءات",
+    "walkInCustomer": "عميل عابر"
+  },
+  "statuses": {
+    "completed": "مكتمل",
+    "pending": "قيد الانتظار",
+    "cancelled": "ملغى",
+    "refunded": "مسترد"
+  },
+  "paymentStatuses": {
+    "paid": "مدفوع",
+    "pending": "قيد الانتظار",
+    "partial": "جزئي",
+    "refunded": "مسترد"
+  },
+  "actions": {
+    "viewDetails": "عرض التفاصيل",
+    "printReceipt": "طباعة الإيصال",
+    "previewReceipt": "معاينة الإيصال",
+    "cancelSale": "إلغاء البيع"
+  },
+  "detailDialog": {
+    "title": "تفاصيل البيع - {{invoiceNumber}}",
+    "invoiceInfo": "معلومات الفاتورة",
+    "invoiceNumber": "رقم الفاتورة",
+    "date": "التاريخ",
+    "location": "الموقع",
+    "cashier": "الأمين",
+    "customerInfo": "معلومات العميل",
+    "name": "الاسم",
+    "email": "البريد الإلكتروني",
+    "phone": "الهاتف",
+    "items": "العناصر",
+    "product": "المنتج",
+    "qty": "الكمية",
+    "unitPrice": "سعر الوحدة",
+    "discount": "الخصم",
+    "total": "الإجمالي",
+    "paymentInfo": "معلومات الدفع",
+    "paymentMethod": "طريقة الدفع",
+    "paymentStatus": "حالة الدفع",
+    "subtotal": "المجموع الجزئي",
+    "discount": "الخصم",
+    "tax": "الضريبة",
+    "paid": "المدفوع",
+    "change": "الباقي",
+    "close": "إغلاق"
+  },
+  "cancelDialog": {
+    "title": "إلغاء البيع",
+    "message": "هل أنت متأكد أنك تريد إلغاء هذه عملية البيع؟ سيعيد هذا الإجراء المخزون.",
+    "reason": "سبب الإلغاء",
+    "no": "لا",
+    "yes": "نعم، إلغاء البيع"
+  },
+  "messages": {
+    "noSales": "لم يتم العثور على مبيعات",
+    "loading": "جاري التحميل...",
+    "saleCancelled": "تم إلغاء البيع بنجاح",
+    "receiptSent": "تم إرسال الإيصال إلى الطابعة",
+    "failedToCancel": "فشل إلغاء البيع",
+    "failedToPrint": "فشل طباعة الإيصال",
+    "failedToPreview": "فشل معاينة الإيصال"
+  }
+}

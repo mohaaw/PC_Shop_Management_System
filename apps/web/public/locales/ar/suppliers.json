@@ -1,0 +1,81 @@
+{
+  "title": "الموردين",
+  "subtitle": "إدارة علاقات الموردين وتقييم أدائهم",
+  "stats": {
+    "totalSuppliers": "إجمالي الموردين",
+    "activeSuppliers": "الموردون النشطون",
+    "inactiveSuppliers": "الموردون غير النشطين",
+    "avgPerformance": "متوسط درجة الأداء"
+  },
+  "filters": {
+    "searchPlaceholder": "بحث عن الموردين بالاسم، الرمز، جهة الاتصال، أو البريد الإلكتروني...",
+    "status": "الحالة",
+    "all": "الكل",
+    "active": "نشط",
+    "inactive": "غير نشط",
+    "export": "تصدير"
+  },
+  "table": {
+    "code": "الرمز",
+    "name": "الاسم",
+    "contact": "جهة الاتصال",
+    "email": "البريد الإلكتروني",
+    "phone": "الهاتف",
+    "city": "المدينة",
+    "country": "الدولة",
+    "status": "الحالة",
+    "totalPOs": "إجمالي أوامر الشراء",
+    "performanceScore": "الدرجة",
+    "actions": "الإجراءات"
+  },
+  "actions": {
+    "addSupplier": "+ إضافة مورد",
+    "view": "عرض",
+    "edit": "تعديل",
+    "delete": "حذف"
+  },
+  "form": {
+    "addSupplier": "إضافة مورد",
+    "editSupplier": "تعديل المورد",
+    "supplierCode": "رمز المورد",
+    "companyName": "اسم الشركة",
+    "contactName": "اسم جهة الاتصال",
+    "email": "البريد الإلكتروني",
+    "phone": "الهاتف",
+    "address": "العنوان",
+    "city": "المدينة",
+    "country": "الدولة",
+    "postalCode": "الرمز البريدي",
+    "taxId": "الرقم الضريبي",
+    "paymentTerms": "شروط الدفع",
+    "currency": "العملة",
+    "website": "الموقع الإلكتروني",
+    "notes": "ملاحظات",
+    "isActive": "نشط",
+    "save": "حفظ المورد",
+    "cancel": "إلغاء"
+  },
+  "viewDialog": {
+    "supplierDetails": "تفاصيل المورد",
+    "contactInfo": "معلومات الاتصال",
+    "purchaseHistory": "سجل الشراء",
+    "performance": "الأداء",
+    "totalOrders": "إجمالي الطلبات",
+    "totalSpent": "إجمالي المصروفات",
+    "avgDeliveryTime": "متوسط وقت التسليم",
+    "qualityScore": "درجة الجودة",
+    "onTimeDelivery": "التسليم في الوقت المحدد",
+    "close": "إغلاق"
+  },
+  "messages": {
+    "supplierCreated": "تم إنشاء المورد بنجاح",
+    "supplierUpdated": "تم تحديث المورد بنجاح",
+    "supplierDeleted": "تم حذف المورد بنجاح",
+    "failedToCreate": "فشل إنشاء المورد",
+    "failedToUpdate": "فشل تحديث المورد",
+    "failedToDelete": "فشل حذف المورد",
+    "confirmDelete": "هل أنت متأكد أنك تريد حذف هذا المورد؟",
+    "noSuppliers": "لم يتم العثور على موردين",
+    "duplicateCode": "مورد بهذا الرمز موجود بالفعل"
+  }
+}

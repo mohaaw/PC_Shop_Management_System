@@ -1,0 +1,53 @@
+{
+  "title": "مولد الباركود",
+  "subtitle": "إنشاء وطباعة باركود المنتجات",
+  "tabs": {
+    "generate": "إنشاء",
+    "print": "طباعة",
+    "history": "السجل"
+  },
+  "generate": {
+    "product": "المنتج",
+    "selectProduct": "تحديد منتج",
+    "barcodeType": "نوع الباركود",
+    "ean13": "EAN-13",
+    "upc": "UPC-A",
+    "code128": "Code 128",
+    "code39": "Code 39",
+    "quantity": "عدد الملصقات",
+    "labelSize": "حجم الملصق",
+    "small": "صغير (30x20mm)",
+    "medium": "متوسط (50x30mm)",
+    "large": "كبير (70x40mm)",
+    "includePrice": "تضمين السعر",
+    "includeName": "تضمين اسم المنتج",
+    "preview": "معاينة",
+    "generate": "إنشاء"
+  },
+  "print": {
+    "printer": "الطابعة",
+    "selectPrinter": "تحديد طابعة",
+    "copies": "النسخ",
+    "print": "طباعة",
+    "download": "تنزيل PDF",
+    "printPreview": "معاينة الطباعة"
+  },
+  "history": {
+    "date": "التاريخ",
+    "product": "المنتج",
+    "quantity": "الكمية",
+    "type": "النوع",
+    "user": "المستخدم",
+    "actions": "الإجراءات",
+    "reprint": "إعادة طباعة"
+  },
+  "messages": {
+    "barcodeGenerated": "تم إنشاء الباركود بنجاح",
+    "barcodePrinted": "تم إرسال الباركود للطابعة",
+    "barcodeDownloaded": "تم تنزيل الباركود",
+    "failedToGenerate": "فشل إنشاء الباركود",
+    "failedToPrint": "فشل طباعة الباركود",
+    "noProduct": "يرجى تحديد منتج",
+    "noPrinter": "لم يتم تحديد طابعة"
+  }
+}

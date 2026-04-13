@@ -1,0 +1,429 @@
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.0  25232 15500 ?        Ss   15:23   0:10 /usr/lib/systemd/systemd --switched-root --system --deserialize=52
+root           2  0.0  0.0      0     0 ?        S    15:23   0:00 [kthreadd]
+root           3  0.0  0.0      0     0 ?        S    15:23   0:00 [pool_workqueue_release]
+root           4  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/R-rcu_gp]
+root           5  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/R-sync_wq]
+root           6  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/R-kvfree_rcu_reclaim]
+root           7  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/R-slub_flushwq]
+root           8  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/R-netns]
+root          10  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/0:0H-events_highpri]
+root          13  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/R-mm_percpu_wq]
+root          15  0.0  0.0      0     0 ?        S    15:23   0:00 [ksoftirqd/0]
+root          16  0.2  0.0      0     0 ?        I    15:23   0:49 [rcu_preempt]
+root          17  0.0  0.0      0     0 ?        S    15:23   0:00 [rcub/1]
+root          18  0.0  0.0      0     0 ?        S    15:23   0:00 [rcu_exp_par_gp_kthread_worker/1]
+root          19  0.0  0.0      0     0 ?        S    15:23   0:00 [rcu_exp_gp_kthread_worker]
+root          20  0.0  0.0      0     0 ?        S    15:23   0:00 [migration/0]
+root          21  0.0  0.0      0     0 ?        S    15:23   0:00 [idle_inject/0]
+root          22  0.0  0.0      0     0 ?        S    15:23   0:00 [cpuhp/0]
+root          23  0.0  0.0      0     0 ?        S    15:23   0:00 [cpuhp/2]
+root          24  0.0  0.0      0     0 ?        S    15:23   0:00 [idle_inject/2]
+root          25  0.0  0.0      0     0 ?        S    15:23   0:00 [migration/2]
+root          26  0.0  0.0      0     0 ?        S    15:23   0:00 [ksoftirqd/2]
+root          28  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/2:0H-events_highpri]
+root          29  0.0  0.0      0     0 ?        S    15:23   0:00 [cpuhp/4]
+root          30  0.0  0.0      0     0 ?        S    15:23   0:00 [idle_inject/4]
+root          31  0.0  0.0      0     0 ?        S    15:23   0:00 [migration/4]
+root          32  0.0  0.0      0     0 ?        S    15:23   0:00 [ksoftirqd/4]
+root          34  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/4:0H-events_highpri]
+root          35  0.0  0.0      0     0 ?        S    15:23   0:00 [cpuhp/6]
+root          36  0.0  0.0      0     0 ?        S    15:23   0:00 [idle_inject/6]
+root          37  0.0  0.0      0     0 ?        S    15:23   0:00 [migration/6]
+root          38  0.0  0.0      0     0 ?        S    15:23   0:00 [ksoftirqd/6]
+root          40  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/6:0H-events_highpri]
+root          41  0.0  0.0      0     0 ?        S    15:23   0:00 [cpuhp/8]
+root          42  0.0  0.0      0     0 ?        S    15:23   0:00 [idle_inject/8]
+root          43  0.0  0.0      0     0 ?        S    15:23   0:00 [migration/8]
+root          44  0.0  0.0      0     0 ?        S    15:23   0:00 [ksoftirqd/8]
+root          46  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/8:0H-events_highpri]
+root          47  0.0  0.0      0     0 ?        S    15:23   0:00 [cpuhp/10]
+root          48  0.0  0.0      0     0 ?        S    15:23   0:00 [idle_inject/10]
+root          49  0.0  0.0      0     0 ?        S    15:23   0:00 [migration/10]
+root          50  0.0  0.0      0     0 ?        S    15:23   0:00 [ksoftirqd/10]
+root          52  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/10:0H-events_highpri]
+root          53  0.0  0.0      0     0 ?        S    15:23   0:00 [rcub/2]
+root          54  0.0  0.0      0     0 ?        S    15:23   0:00 [rcu_exp_par_gp_kthread_worker/2]
+root          55  0.0  0.0      0     0 ?        S    15:23   0:00 [cpuhp/12]
+root          56  0.0  0.0      0     0 ?        S    15:23   0:00 [idle_inject/12]
+root          57  0.0  0.0      0     0 ?        S    15:23   0:01 [migration/12]
+root          58  0.0  0.0      0     0 ?        S    15:23   0:00 [ksoftirqd/12]
+root          60  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/12:0H-events_highpri]
+root          61  0.0  0.0      0     0 ?        S    15:23   0:00 [cpuhp/13]
+root          62  0.0  0.0      0     0 ?        S    15:23   0:00 [idle_inject/13]
+root          63  0.0  0.0      0     0 ?        S    15:23   0:00 [migration/13]
+root          64  0.0  0.0      0     0 ?        S    15:23   0:00 [ksoftirqd/13]
+root          66  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/13:0H-events_highpri]
+root          67  0.0  0.0      0     0 ?        S    15:23   0:00 [cpuhp/14]
+root          68  0.0  0.0      0     0 ?        S    15:23   0:00 [idle_inject/14]
+root          69  0.0  0.0      0     0 ?        S    15:23   0:00 [migration/14]
+root          70  0.0  0.0      0     0 ?        S    15:23   0:00 [ksoftirqd/14]
+root          72  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/14:0H-events_highpri]
+root          73  0.0  0.0      0     0 ?        S    15:23   0:00 [cpuhp/15]
+root          74  0.0  0.0      0     0 ?        S    15:23   0:00 [idle_inject/15]
+root          75  0.0  0.0      0     0 ?        S    15:23   0:00 [migration/15]
+root          76  0.0  0.0      0     0 ?        S    15:23   0:00 [ksoftirqd/15]
+root          78  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/15:0H-events_highpri]
+root          79  0.0  0.0      0     0 ?        S    15:23   0:00 [cpuhp/16]
+root          80  0.0  0.0      0     0 ?        S    15:23   0:00 [idle_inject/16]
+root          81  0.0  0.0      0     0 ?        S    15:23   0:00 [migration/16]
+root          82  0.0  0.0      0     0 ?        S    15:23   0:00 [ksoftirqd/16]
+root          84  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/16:0H-kblockd]
+root          85  0.0  0.0      0     0 ?        S    15:23   0:00 [cpuhp/17]
+root          86  0.0  0.0      0     0 ?        S    15:23   0:00 [idle_inject/17]
+root          87  0.0  0.0      0     0 ?        S    15:23   0:00 [migration/17]
+root          88  0.0  0.0      0     0 ?        S    15:23   0:00 [ksoftirqd/17]
+root          90  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/17:0H-events_highpri]
+root          91  0.0  0.0      0     0 ?        S    15:23   0:00 [cpuhp/18]
+root          92  0.0  0.0      0     0 ?        S    15:23   0:00 [idle_inject/18]
+root          93  0.0  0.0      0     0 ?        S    15:23   0:00 [migration/18]
+root          94  0.0  0.0      0     0 ?        S    15:23   0:00 [ksoftirqd/18]
+root          96  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/18:0H-events_highpri]
+root          97  0.0  0.0      0     0 ?        S    15:23   0:00 [cpuhp/19]
+root          98  0.0  0.0      0     0 ?        S    15:23   0:00 [idle_inject/19]
+root          99  0.0  0.0      0     0 ?        S    15:23   0:00 [migration/19]
+root         100  0.0  0.0      0     0 ?        S    15:23   0:00 [ksoftirqd/19]
+root         102  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/19:0H-events_highpri]
+root         103  0.0  0.0      0     0 ?        S    15:23   0:00 [cpuhp/1]
+root         104  0.0  0.0      0     0 ?        S    15:23   0:00 [idle_inject/1]
+root         105  0.0  0.0      0     0 ?        S    15:23   0:00 [migration/1]
+root         106  0.0  0.0      0     0 ?        S    15:23   0:00 [ksoftirqd/1]
+root         108  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/1:0H-events_highpri]
+root         109  0.0  0.0      0     0 ?        S    15:23   0:00 [cpuhp/3]
+root         110  0.0  0.0      0     0 ?        S    15:23   0:00 [idle_inject/3]
+root         111  0.0  0.0      0     0 ?        S    15:23   0:00 [migration/3]
+root         112  0.0  0.0      0     0 ?        S    15:23   0:00 [ksoftirqd/3]
+root         114  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/3:0H-events_highpri]
+root         115  0.0  0.0      0     0 ?        S    15:23   0:00 [cpuhp/5]
+root         116  0.0  0.0      0     0 ?        S    15:23   0:00 [idle_inject/5]
+root         117  0.0  0.0      0     0 ?        S    15:23   0:00 [migration/5]
+root         118  0.0  0.0      0     0 ?        S    15:23   0:00 [ksoftirqd/5]
+root         120  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/5:0H-events_highpri]
+root         121  0.0  0.0      0     0 ?        S    15:23   0:00 [cpuhp/7]
+root         122  0.0  0.0      0     0 ?        S    15:23   0:00 [idle_inject/7]
+root         123  0.0  0.0      0     0 ?        S    15:23   0:00 [migration/7]
+root         124  0.0  0.0      0     0 ?        S    15:23   0:00 [ksoftirqd/7]
+root         126  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/7:0H-events_highpri]
+root         127  0.0  0.0      0     0 ?        S    15:23   0:00 [cpuhp/9]
+root         128  0.0  0.0      0     0 ?        S    15:23   0:00 [idle_inject/9]
+root         129  0.0  0.0      0     0 ?        S    15:23   0:00 [migration/9]
+root         130  0.0  0.0      0     0 ?        S    15:23   0:00 [ksoftirqd/9]
+root         132  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/9:0H-events_highpri]
+root         133  0.0  0.0      0     0 ?        S    15:23   0:00 [cpuhp/11]
+root         134  0.0  0.0      0     0 ?        S    15:23   0:00 [idle_inject/11]
+root         135  0.0  0.0      0     0 ?        S    15:23   0:00 [migration/11]
+root         136  0.0  0.0      0     0 ?        S    15:23   0:00 [ksoftirqd/11]
+root         138  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/11:0H-events_highpri]
+root         139  0.0  0.0      0     0 ?        S    15:23   0:00 [kdevtmpfs]
+root         140  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/R-inet_frag_wq]
+root         141  0.0  0.0      0     0 ?        I    15:23   0:00 [rcu_tasks_kthread]
+root         142  0.0  0.0      0     0 ?        I    15:23   0:00 [rcu_tasks_rude_kthread]
+root         143  0.0  0.0      0     0 ?        I    15:23   0:00 [rcu_tasks_trace_kthread]
+root         144  0.0  0.0      0     0 ?        S    15:23   0:00 [kauditd]
+root         145  0.0  0.0      0     0 ?        S    15:23   0:00 [khungtaskd]
+root         146  0.0  0.0      0     0 ?        S    15:23   0:00 [oom_reaper]
+root         148  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/R-writeback]
+root         149  0.0  0.0      0     0 ?        S    15:23   0:00 [kcompactd0]
+root         150  0.0  0.0      0     0 ?        SN   15:23   0:00 [ksmd]
+root         151  0.0  0.0      0     0 ?        SN   15:23   0:00 [khugepaged]
+root         152  0.0  0.0      0     0 ?        I    15:23   0:00 [kworker/1:1-mm_percpu_wq]
+root         153  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/R-kblockd]
+root         154  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/R-blkcg_punt_bio]
+root         155  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/R-kintegrityd]
+root         157  1.6  0.0      0     0 ?        S    15:23   4:27 [irq/9-acpi]
+root         158  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/R-tpm_dev_wq]
+root         159  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/R-ata_sff]
+root         160  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/R-edac-poller]
+root         161  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/R-devfreq_wq]
+root         162  0.0  0.0      0     0 ?        S    15:23   0:00 [watchdogd]
+root         163  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/R-quota_events_unbound]
+root         167  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/18:1H-kblockd]
+root         169  0.0  0.0      0     0 ?        S    15:23   0:00 [kswapd0]
+root         170  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/R-kthrotld]
+root         171  0.0  0.0      0     0 ?        S    15:23   0:00 [irq/122-aerdrv]
+root         172  0.0  0.0      0     0 ?        S    15:23   0:00 [irq/123-aerdrv]
+root         173  0.0  0.0      0     0 ?        S    15:23   0:00 [irq/124-pciehp]
+root         174  0.0  0.0      0     0 ?        S    15:23   0:00 [irq/125-pciehp]
+root         175  0.0  0.0      0     0 ?        S    15:23   0:00 [irq/126-pciehp]
+root         176  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/R-acpi_thermal_pm]
+root         178  0.0  0.0      0     0 ?        S    15:23   0:00 [hwrng]
+root         179  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/R-hfi-updates]
+root         180  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/R-mld]
+root         181  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/R-ipv6_addrconf]
+root         182  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/R-kstrp]
+root         195  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/R-zswap-shrink]
+root         197  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/0:1H-kblockd]
+root         198  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/4:1H-kblockd]
+root         199  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/16:1H-events_highpri]
+root         201  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/15:1H-kblockd]
+root         203  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/6:1H-kblockd]
+root         214  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/8:1H-kblockd]
+root         219  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/2:1H-kblockd]
+root         239  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/1:1H-events_highpri]
+root         253  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/10:1H-kblockd]
+root         257  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/13:1H-kblockd]
+root         281  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/19:1H-i915_cleanup]
+root         283  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/12:1H-events_highpri]
+root         341  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/11:1H-i915_cleanup]
+root         342  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/7:1H-kblockd]
+root         343  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/17:1H-kblockd]
+root         344  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/3:1H-i915_cleanup]
+root         345  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/14:1H-kblockd]
+root         346  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/5:1H-kblockd]
+root         347  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/9:1H-i915_cleanup]
+root         349  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/R-nvme-wq]
+root         350  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/R-nvme-reset-wq]
+root         351  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/R-nvme-delete-wq]
+root         352  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/R-nvme-auth-wq]
+root         364  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/R-ttm]
+root         365  0.0  0.0      0     0 ?        S    15:23   0:00 [card1-crtc0]
+root         366  0.0  0.0      0     0 ?        S    15:23   0:00 [card1-crtc1]
+root         367  0.0  0.0      0     0 ?        S    15:23   0:00 [card1-crtc2]
+root         368  0.0  0.0      0     0 ?        S    15:23   0:00 [card1-crtc3]
+root         372  0.0  0.0      0     0 ?        S    15:23   0:01 [jbd2/nvme0n1p5-8]
+root         373  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/R-ext4-rsv-conversion]
+root         542  0.0  0.0      0     0 ?        S    15:23   0:00 [psimon]
+root         570  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/R-usbip_event]
+root         572  0.0  0.0  14900  5660 ?        Ss   15:23   0:00 /usr/lib/systemd/systemd-userdbd
+root         573  0.0  0.0      0     0 ?        S    15:23   0:00 [nv_queue]
+root         574  0.0  0.0      0     0 ?        S    15:23   0:00 [nv_mem_pool_scrubber_queue]
+root         575  0.0  0.0      0     0 ?        S    15:23   0:00 [nv_mem_pool_scrubber_queue]
+root         576  0.0  0.0      0     0 ?        S    15:23   0:00 [nv_mem_pool_scrubber_queue]
+root         577  0.0  0.0      0     0 ?        S    15:23   0:00 [nv_queue]
+root         578  0.0  0.0      0     0 ?        S    15:23   0:00 [nv_open_q]
+root         579  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/R-iprt-VBoxWQueue]
+root         580  0.0  0.0      0     0 ?        S    15:23   0:00 [UVM global queue]
+root         581  0.0  0.0      0     0 ?        S    15:23   0:00 [UVM deferred release queue]
+root         582  0.0  0.0      0     0 ?        S    15:23   0:00 [UVM Tools Event Queue]
+root         585  0.0  0.0      0     0 ?        S    15:23   0:00 [iprt-VBoxTscThread]
+root         594  0.0  0.0      0     0 ?        S    15:23   0:00 [psimon]
+systemd+     596  0.0  0.0  21272 14264 ?        Ss   15:23   0:01 /usr/lib/systemd/systemd-resolved
+systemd+     597  0.0  0.0  89644  7416 ?        Ssl  15:23   0:00 /usr/lib/systemd/systemd-timesyncd
+root         603  0.0  0.0   8372  7780 ?        Ss   15:23   0:00 /usr/bin/haveged -w 1024 -v 1 --Foreground -v 64
+root         604  0.0  0.2 164472 105136 ?       Ss   15:23   0:12 /usr/lib/systemd/systemd-journald
+root         605  0.0  0.0  42636 14764 ?        Ss   15:23   0:00 /usr/lib/systemd/systemd-udevd
+root         627  0.0  0.0      0     0 ?        S    15:23   0:00 [psimon]
+root         748  0.0  0.0      0     0 ?        S    15:23   0:00 [nvidia-modeset/kthread_q]
+root         749  0.0  0.0      0     0 ?        S    15:23   0:00 [nvidia-modeset/deferred_close_kthread_q]
+root         782  0.0  0.0      0     0 ?        S    15:23   0:00 [irq/181-VEN_04F3:00]
+root         818  0.0  0.0      0     0 ?        S    15:23   0:00 [irq/182-mei_me]
+root         830  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/R-cfg80211]
+root         834  0.0  0.0      0     0 ?        S    15:23   0:04 [irq/183-iwlwifi:default_queue]
+root         835  0.0  0.0      0     0 ?        S    15:23   0:00 [irq/184-iwlwifi:queue_1]
+root         836  0.0  0.0      0     0 ?        S    15:23   0:00 [irq/185-iwlwifi:queue_2]
+root         837  0.0  0.0      0     0 ?        S    15:23   0:00 [irq/186-iwlwifi:queue_3]
+root         838  0.0  0.0      0     0 ?        S    15:23   0:00 [irq/187-iwlwifi:queue_4]
+root         839  0.0  0.0      0     0 ?        S    15:23   0:00 [irq/188-iwlwifi:queue_5]
+root         840  0.0  0.0      0     0 ?        S    15:23   0:00 [irq/189-iwlwifi:queue_6]
+root         841  0.0  0.0      0     0 ?        S    15:23   0:00 [irq/190-iwlwifi:queue_7]
+root         842  0.0  0.0      0     0 ?        S    15:23   0:00 [irq/191-iwlwifi:queue_8]
+root         843  0.0  0.0      0     0 ?        S    15:23   0:00 [irq/192-iwlwifi:queue_9]
+root         844  0.0  0.0      0     0 ?        S    15:23   0:00 [irq/193-iwlwifi:queue_10]
+root         845  0.0  0.0      0     0 ?        S    15:23   0:00 [irq/194-iwlwifi:queue_11]
+root         846  0.0  0.0      0     0 ?        S    15:23   0:00 [irq/195-iwlwifi:queue_12]
+root         847  0.0  0.0      0     0 ?        S    15:23   0:00 [irq/196-iwlwifi:queue_13]
+root         848  0.0  0.0      0     0 ?        S    15:23   0:00 [irq/197-iwlwifi:queue_14]
+root         849  0.0  0.0      0     0 ?        S    15:23   0:00 [irq/198-iwlwifi:exception]
+root         852  0.0  0.0      0     0 ?        S    15:23   0:00 [irq/16-processor_thermal_device_pci]
+root         901  0.0  0.0      0     0 ?        S    15:23   0:00 [irq/199-AudioDSP]
+root        1055  0.0  0.0      0     0 ?        I<   15:23   0:00 [kworker/R-USBC000:00-con1]
+root        1058  0.0  0.0      0     0 ?        S    15:23   0:00 [irq/200-nvidia]
+root        1059  0.0  0.0      0     0 ?        S    15:23   0:00 [nvidia]
+root        1060  0.0  0.0      0     0 ?        S    15:23   0:00 [nv_queue]
+dbus        1095  0.0  0.0   8832  6608 ?        Ss   15:23   0:00 /usr/bin/dbus-broker-launch --scope system --audit
+dbus        1136  0.0  0.0   6964  5456 ?        S    15:23   0:01 dbus-broker --log 10 --controller 9 --machine-id f0bc2c866f954e9ab3ce68f400230904 --max-bytes 536870912 --max-fds 4096 --max-matches 131072 --audit
+root        1168  0.0  0.0 343988 27172 ?        Ssl  15:23   0:01 /usr/bin/NetworkManager --no-daemon
+root        1172  0.0  0.0 309136  9600 ?        Ssl  15:23   0:00 /usr/lib/boltd
+root        1180  0.0  0.0  81356  4292 ?        Ssl  15:23   0:01 /usr/sbin/irqbalance
+root        1189  0.0  0.0  16248  8700 ?        Ss   15:23   0:00 /usr/lib/systemd/systemd-logind
+root        1190  0.1  0.0 421272 11488 ?        Ssl  15:23   0:23 /usr/bin/thermald --systemd --dbus-enable --adaptive
+root        1219  0.0  0.0  10572  6372 ?        Ss   15:23   0:01 /usr/lib/bluetooth/bluetoothd
+polkitd     1222  0.0  0.0 385232 13956 ?        Ssl  15:23   0:04 /usr/lib/polkit-1/polkitd --no-debug --log-level=notice
+root        1310  0.0  0.0 317688 13016 ?        Ssl  15:23   0:04 /usr/lib/upowerd
+root        1334  0.0  0.0  17204 11300 ?        Ss   15:23   0:00 /usr/bin/wpa_supplicant -u -s -O /run/wpa_supplicant
+root        1339  2.9  0.1 153948 65416 ?        Ssl  15:23   8:14 /usr/bin/python /usr/bin/auto-cpufreq --daemon
+redis       1346  0.1  0.0  76972 16280 ?        Ssl  15:23   0:23 /usr/bin/redis-server 127.0.0.1:11000
+root        1354  0.0  0.1 2414460 60340 ?       Ssl  15:23   0:14 /usr/bin/containerd
+root        1356  0.0  0.0   6804  5204 ?        Ss   15:23   0:00 /usr/sbin/crond -n
+thedevil    1359  0.1  0.0  23420 13608 ?        Ss   15:23   0:20 /usr/lib/systemd/systemd --user
+postgres    1376  0.0  0.0 226276 39088 ?        Ss   15:23   0:01 /usr/bin/postgres -D /var/lib/postgres/data
+root        1379  0.0  0.0 158984 21468 ?        Ssl  15:23   0:00 /usr/bin/sddm
+thedevil    1380  0.0  0.0  23416  4164 ?        S    15:23   0:00 (sd-pam)
+root        1397  0.0  0.2 933952 105980 tty2    Ssl+ 15:23   0:00 /usr/lib/Xorg -nolisten tcp -background none -seat seat0 vt2 -auth /run/sddm/xauth_xhZhBR -noreset -displayfd 16
+postgres    1405  0.0  0.0 226416 30116 ?        Ss   15:23   0:00 postgres: io worker 1
+postgres    1406  0.0  0.0 226416 32184 ?        Ss   15:23   0:00 postgres: io worker 0
+postgres    1407  0.0  0.0 226416 11612 ?        Ss   15:23   0:00 postgres: io worker 2
+postgres    1408  0.0  0.0 226416 19124 ?        Ss   15:23   0:00 postgres: checkpointer 
+postgres    1409  0.0  0.0 226416 17848 ?        Ss   15:23   0:00 postgres: background writer 
+postgres    1414  0.0  0.0 227440 15040 ?        Ss   15:23   0:00 postgres: walwriter 
+postgres    1415  0.0  0.0 227884 26928 ?        Ss   15:23   0:00 postgres: autovacuum launcher 
+postgres    1416  0.0  0.0 227752 18396 ?        Ss   15:23   0:00 postgres: logical replication launcher 
+root        1426  0.0  0.1 2532372 75552 ?       Ssl  15:23   0:01 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
+root        1732  0.0  0.0      0     0 ?        S    15:24   0:00 [nvidia-drm/timeline-18]
+root        2106  0.0  0.0  84584 23464 ?        S    15:24   0:00 /usr/lib/sddm/sddm-helper --socket /tmp/sddm-auth-325c2261-bc04-49c3-9c0d-1c838a180760 --id 1 --start /usr/lib/plasma-dbus-run-session-if-needed /usr/bin/startplasma-wayland --user thedevil
+thedevil    2111  0.0  0.0 182584 11748 ?        SLsl 15:24   0:00 /usr/bin/gnome-keyring-daemon --foreground --components=pkcs11,secrets --control-directory=/run/user/1000/keyring
+thedevil    2116  0.0  0.0   8300  6084 ?        Ss   15:24   0:00 /usr/bin/dbus-broker-launch --scope user
+thedevil    2117  0.0  0.0   8168  6568 ?        S    15:24   0:05 dbus-broker --log 11 --controller 10 --machine-id f0bc2c866f954e9ab3ce68f400230904 --max-bytes 100000000000000 --max-fds 25000000000000 --max-matches 5000000000
+thedevil    2124  0.0  0.2 1214344 89672 ?       SLl  15:24   0:00 /usr/bin/ksecretd --pam-login 12 13
+thedevil    2125  0.0  0.0 234824 38696 tty1     Ssl+ 15:24   0:00 /usr/bin/startplasma-wayland
+thedevil    2153  0.0  0.0 151464 15700 ?        Ssl  15:24   0:00 /usr/bin/kwin_wayland_wrapper --xwayland
+thedevil    2158  1.3  0.1 268852344 46588 ?     SNsl 15:24   3:48 /usr/lib/kf6/baloo_file
+thedevil    2160  3.8  0.8 2870856 360508 ?      Sl   15:24  10:48 /usr/bin/kwin_wayland --wayland-fd 7 --socket wayland-0 --xwayland-fd 8 --xwayland-fd 9 --xwayland-display :1 --xwayland-xauthority /run/user/1000/xauth_BmteWq --xwayland
+thedevil    2168  0.0  0.0 770948 19540 ?        Ssl  15:24   0:01 /usr/lib/xdg-desktop-portal
+root        2169  0.0  0.0 477328 14236 ?        Ssl  15:24   0:00 /usr/lib/udisks2/udisksd
+thedevil    2179  0.0  0.0 308172  6536 ?        Ssl  15:24   0:00 /usr/lib/xdg-permission-store
+thedevil    2187  0.0  0.0 686952 10656 ?        Ssl  15:24   0:00 /usr/lib/xdg-document-portal
+root        2194  0.0  0.0   2580  2084 ?        Ss   15:24   0:00 fusermount3 -o rw,nosuid,nodev,fsname=portal,auto_unmount,subtype=portal -- /run/user/1000/doc
+thedevil    2220  0.0  0.0 113140 17236 ?        S<sl 15:24   0:00 /usr/bin/pipewire
+thedevil    2221  0.0  0.0 123552 20596 ?        Ssl  15:24   0:01 /usr/bin/pipewire-media-session
+rtkit       2228  0.0  0.0  21900  3476 ?        SNsl 15:24   0:00 /usr/lib/rtkit-daemon
+root        2252  0.0  0.0      0     0 ?        S<   15:24   0:00 [krfcommd]
+thedevil    2338  0.0  0.1 727880 50132 ?        Sl   15:24   0:00 /usr/bin/Xwayland :1 -auth /run/user/1000/xauth_BmteWq -listenfd 8 -listenfd 9 -displayfd 73 -wm 80 -rootless -enable-ei-portal
+thedevil    2358  0.0  0.0 380984  7588 ?        Ssl  15:24   0:00 /usr/lib/at-spi-bus-launcher
+thedevil    2381  0.0  0.0   8172  5936 ?        S    15:24   0:00 /usr/bin/dbus-broker-launch --config-file=/usr/share/defaults/at-spi2/accessibility.conf --scope user
+thedevil    2385  0.0  0.0   4324  2648 ?        S    15:24   0:00 dbus-broker --log 10 --controller 9 --machine-id f0bc2c866f954e9ab3ce68f400230904 --max-bytes 100000000000000 --max-fds 6400000 --max-matches 5000000000
+thedevil    2389  0.0  0.1 840924 67192 ?        Ssl  15:24   0:00 /usr/bin/ksmserver
+thedevil    2391  0.0  0.3 2139276 136312 ?      Ssl  15:24   0:15 /usr/bin/kded6
+thedevil    2426  0.1  1.3 8610680 568712 ?      Ssl  15:24   0:33 /usr/bin/plasmashell --no-respawn
+thedevil    2440  0.0  0.0 168372  7220 ?        Ssl  15:24   0:00 /usr/lib/at-spi2-registryd --use-gnome-session
+thedevil    2458  0.0  0.0 180684 25576 ?        S<sl 15:24   0:01 /usr/bin/pipewire-pulse
+thedevil    2477  0.0  0.1 663280 44680 ?        Ssl  15:24   0:01 /usr/lib/kactivitymanagerd
+thedevil    2482  0.0  0.0 166064  6484 ?        Ssl  15:24   0:00 /usr/lib/dconf-service
+thedevil    2485  0.0  0.0 228620 27848 ?        Ssl  15:24   0:00 /usr/bin/gmenudbusmenuproxy
+thedevil    2486  0.0  0.1 843072 66320 ?        Ssl  15:24   0:00 /usr/bin/kaccess
+thedevil    2487  0.0  0.1 1198632 74864 ?       Ssl  15:24   0:00 /usr/lib/polkit-kde-authentication-agent-1
+thedevil    2490  0.0  0.1 840708 61380 ?        Ssl  15:24   0:05 /usr/lib/org_kde_powerdevil
+thedevil    2492  0.0  0.0 227924 27376 ?        Ssl  15:24   0:00 /usr/bin/xembedsniproxy
+thedevil    2567  0.0  0.0   8144  4720 ?        S    15:24   0:00 /usr/bin/xsettingsd
+thedevil    2621  0.0  0.2 1202436 82464 ?       SLsl 15:24   0:00 /usr/bin/kwalletd6
+thedevil    2687  0.0  0.0 342064 36476 ?        Ssl  15:24   0:00 /usr/bin/kclockd
+thedevil    2688  0.2  0.2 1200304 82664 ?       Ssl  15:24   0:38 /usr/bin/kdeconnectd
+thedevil    2691  0.0  0.2 1276584 87184 ?       Ssl  15:24   0:00 /usr/bin/xwaylandvideobridge
+thedevil    2694  0.0  0.2 1227300 104508 ?      Ssl  15:24   0:02 /usr/bin/yakuake
+thedevil    2705  0.0  0.2 5289656 109040 ?      Ssl  15:24   0:03 /opt/xdman/xdm-app --background
+thedevil    2707  0.0  0.0 478248 39120 ?        Ssl  15:24   0:00 /usr/bin/kunifiedpush-distributor
+thedevil    2711  0.0  0.0 530804 26072 ?        Ssl  15:24   0:00 /usr/lib/xdg-desktop-portal-gtk
+thedevil    2718  0.0  0.0 315084  7964 ?        Ssl  15:24   0:00 /usr/lib/geoclue-2.0/demos/agent
+thedevil    2727  0.0  0.9 1539420 405604 ?      Ssl  15:24   0:02 /usr/lib/DiscoverNotifier --check-delay 20
+thedevil    2729  0.0  0.2 1696388 120320 ?      Ssl  15:24   0:00 /usr/bin/kalendarac
+thedevil    2752  0.0  0.2 1282500 96996 ?       Ssl  15:24   0:00 /usr/bin/kmix --keepvisibility
+thedevil    2814  0.0  0.0 328068 13684 ?        Ssl  15:24   0:00 /usr/lib/gvfsd
+thedevil    2858  0.0  0.0 399132  7412 ?        Sl   15:24   0:00 /usr/lib/gvfsd-fuse /run/user/1000/gvfs -f
+thedevil    2907  0.0  0.2 1873044 117204 ?      Ssl  15:24   0:01 /usr/lib/xdg-desktop-portal-kde
+colord      2972  0.0  0.0 319372 19712 ?        Ssl  15:24   0:00 /usr/lib/colord
+thedevil    3019  0.0  0.1 1199964 78932 ?       Sl   15:24   0:00 /usr/bin/akonadi_control
+thedevil    3031  0.0  0.1 2582988 44948 ?       Sl   15:24   0:00 /usr/bin/akonadiserver
+thedevil    3054  0.0  0.3 2850860 122816 ?      Sl   15:24   0:01 /usr/bin/mysqld --defaults-file=/home/thedevil/.local/share/akonadi/mysql.conf --datadir=/home/thedevil/.local/share/akonadi/db_data/ --socket=/run/user/1000/akonadi/mysql.socket --pid-file=/run/user/1000/akonadi/mysql.pid
+root        3124  0.0  0.0      0     0 ?        I<   15:24   0:00 [kworker/R-dio/nvme0n1p5]
+thedevil    3179  0.0  0.0 169732  6908 ?        Ssl  15:24   0:00 /usr/lib/gvfsd-metadata
+thedevil    3622  0.0  0.2 1700728 121252 ?      Sl   15:24   0:00 /usr/bin/akonadi_archivemail_agent --identifier akonadi_archivemail_agent
+thedevil    3623  0.0  0.0 285164 32512 ?        Sl   15:24   0:00 /usr/bin/akonadi_birthdays_resource --identifier akonadi_birthdays_resource
+thedevil    3624  0.0  0.0 285636 32864 ?        Sl   15:24   0:00 /usr/bin/akonadi_contacts_resource --identifier akonadi_contacts_resource_0
+thedevil    3625  0.0  0.1 1208008 78160 ?       Sl   15:24   0:00 /usr/bin/akonadi_followupreminder_agent --identifier akonadi_followupreminder_agent
+thedevil    3626  0.0  0.0 287352 37248 ?        Sl   15:24   0:00 /usr/bin/akonadi_ical_resource --identifier akonadi_ical_resource_0
+thedevil    3627  0.0  0.1 307028 41668 ?        SNl  15:24   0:00 /usr/bin/akonadi_indexing_agent --identifier akonadi_indexing_agent
+thedevil    3628  0.0  0.0 300344 38408 ?        Sl   15:24   0:00 /usr/bin/akonadi_maildir_resource --identifier akonadi_maildir_resource_0
+thedevil    3629  0.0  0.1 1206984 77256 ?       Sl   15:24   0:00 /usr/bin/akonadi_maildispatcher_agent --identifier akonadi_maildispatcher_agent
+thedevil    3630  0.0  0.2 1700864 122180 ?      Sl   15:24   0:00 /usr/bin/akonadi_mailfilter_agent --identifier akonadi_mailfilter_agent
+thedevil    3633  0.0  0.2 1221688 83320 ?       Sl   15:24   0:00 /usr/bin/akonadi_mailmerge_agent --identifier akonadi_mailmerge_agent
+thedevil    3636  0.0  0.1 1207820 77204 ?       Sl   15:24   0:00 /usr/bin/akonadi_migration_agent --identifier akonadi_migration_agent
+thedevil    3637  0.0  0.2 1223856 86176 ?       Sl   15:24   0:00 /usr/bin/akonadi_newmailnotifier_agent --identifier akonadi_newmailnotifier_agent
+thedevil    3638  0.0  0.2 1697408 114912 ?      Sl   15:24   0:00 /usr/bin/akonadi_sendlater_agent --identifier akonadi_sendlater_agent
+thedevil    3639  0.0  0.2 1700812 117192 ?      Sl   15:24   0:00 /usr/bin/akonadi_unifiedmailbox_agent --identifier akonadi_unifiedmailbox_agent
+thedevil   75945  0.0  0.0 433804 18408 ?        Ssl  16:06   0:00 /usr/lib/gvfs-udisks2-volume-monitor
+thedevil   83369  0.0  0.7 1217384 301460 ?      Ssl  16:10   0:00 /usr/bin/dolphin --daemon
+thedevil  287852  1.6  1.0 1951012 415344 ?      Ssl  18:22   1:39 /usr/bin/konsole
+thedevil  287869  0.0  0.0  13244 11256 pts/2    Ss   18:22   0:00 /usr/bin/zsh
+thedevil  288130  0.0  0.4 26819564 180476 pts/2 Sl+  18:22   0:01 node /home/thedevil/.npm-global/bin/qwen
+thedevil  288154  8.2  1.9 44268868 811296 pts/2 Rl+  18:22   8:14 /usr/bin/node /home/thedevil/.npm-global/bin/qwen
+root      301887  0.0  0.0      0     0 ?        I    18:30   0:00 [kworker/0:2-events]
+root      326770  0.0  0.0      0     0 ?        I    18:46   0:00 [kworker/4:2-events]
+root      337977  0.0  0.0      0     0 ?        I    18:53   0:00 [kworker/18:2-mm_percpu_wq]
+root      338612  0.0  0.0      0     0 ?        I    18:53   0:03 [kworker/u80:31-events_unbound]
+root      340214  0.0  0.0      0     0 ?        I    18:54   0:00 [kworker/14:2-mm_percpu_wq]
+root      358176  0.0  0.0      0     0 ?        I    19:06   0:00 [kworker/2:2-events]
+thedevil  361825  0.1  0.9 1601920 395988 ?      Ssl  19:09   0:05 /usr/bin/konsole
+thedevil  361843  0.0  0.0  13352 11156 pts/3    Ss   19:09   0:00 /usr/bin/zsh
+root      366880  0.0  0.0      0     0 ?        I    19:11   0:00 [kworker/15:0-events]
+root      371910  0.0  0.0      0     0 ?        I    19:14   0:00 [kworker/16:1-mm_percpu_wq]
+root      380361  0.0  0.0      0     0 ?        I    19:20   0:00 [kworker/5:2-events]
+root      388831  0.0  0.0      0     0 ?        I    19:25   0:00 [kworker/3:0-events]
+root      389084  0.0  0.0      0     0 ?        I    19:25   0:00 [kworker/1:2-events]
+root      389857  0.0  0.0      0     0 ?        I    19:26   0:00 [kworker/8:2-events]
+root      389858  0.0  0.0      0     0 ?        I    19:26   0:00 [kworker/17:1-events]
+root      391689  0.0  0.0      0     0 ?        I    19:27   0:01 [kworker/u80:1-ext4-rsv-conversion]
+root      393394  0.0  0.0      0     0 ?        I    19:27   0:00 [kworker/13:0-events]
+root      395078  0.0  0.0      0     0 ?        I    19:28   0:00 [kworker/0:1-mm_percpu_wq]
+root      402622  0.1  0.0      0     0 ?        I<   19:33   0:01 [kworker/u81:2-hci0]
+root      402623  0.0  0.0      0     0 ?        I    19:33   0:00 [kworker/14:0-events]
+root      404415  0.0  0.0      0     0 ?        I    19:34   0:01 [kworker/u80:0-flush-259:0]
+root      407054  0.0  0.0      0     0 ?        I    19:36   0:01 [kworker/u80:3-flush-259:0]
+root      407405  0.0  0.0      0     0 ?        I    19:36   0:00 [kworker/15:2]
+root      409835  0.0  0.0      0     0 ?        I    19:37   0:00 [kworker/19:2-events]
+root      412947  0.0  0.0      0     0 ?        I    19:39   0:00 [kworker/11:3-mm_percpu_wq]
+root      415899  0.0  0.0      0     0 ?        I    19:41   0:00 [kworker/18:0-events]
+root      416898  0.0  0.0      0     0 ?        I    19:41   0:00 [kworker/10:1-cgroup_offline]
+root      417593  0.0  0.0      0     0 ?        I    19:42   0:00 [kworker/12:1-events]
+root      418045  0.0  0.0      0     0 ?        I    19:42   0:00 [kworker/19:0-events]
+root      421024  0.0  0.0      0     0 ?        I    19:44   0:00 [kworker/11:1-events]
+root      422209  0.0  0.0      0     0 ?        I    19:45   0:00 [kworker/u80:4-iou_exit]
+root      422210  0.0  0.0      0     0 ?        I    19:45   0:00 [kworker/u80:6-events_unbound]
+root      423877  0.0  0.0      0     0 ?        I    19:45   0:00 [kworker/16:0]
+root      424026  0.0  0.0      0     0 ?        I    19:45   0:00 [kworker/6:1-events]
+root      424500  0.0  0.0      0     0 ?        I    19:46   0:00 [kworker/7:2-mm_percpu_wq]
+root      425661  0.0  0.0      0     0 ?        I    19:46   0:00 [kworker/3:2-mm_percpu_wq]
+root      432173  0.0  0.0      0     0 ?        I    19:49   0:00 [kworker/8:0-events]
+root      434469  0.0  0.0      0     0 ?        I    19:51   0:00 [kworker/17:2-events]
+root      435248  0.0  0.0      0     0 ?        I    19:51   0:00 [kworker/7:0-events]
+root      436030  0.0  0.0      0     0 ?        I    19:52   0:00 [kworker/4:1-events]
+root      436818  0.0  0.0      0     0 ?        I    19:52   0:00 [kworker/6:0-events]
+root      437558  0.0  0.0      0     0 ?        I    19:53   0:00 [kworker/12:2-events]
+root      437559  0.0  0.0      0     0 ?        I    19:53   0:00 [kworker/10:2-events]
+root      438102  0.0  0.0      0     0 ?        I    19:53   0:00 [kworker/2:0-events]
+root      438121  0.0  0.0      0     0 ?        I    19:53   0:00 [kworker/5:1-events]
+root      440791  0.0  0.0      0     0 ?        I    19:54   0:00 [kworker/u80:5-ext4-rsv-conversion]
+root      441958  0.0  0.0      0     0 ?        I    19:55   0:00 [kworker/9:1-events]
+root      442086  0.0  0.0      0     0 ?        I    19:55   0:00 [kworker/9:2-events]
+root      443024  0.0  0.0      0     0 ?        I    19:55   0:00 [kworker/13:1-events]
+root      443703  0.1  0.0      0     0 ?        I<   19:56   0:00 [kworker/u81:1-i915_flip]
+root      443796  0.0  0.0      0     0 ?        I    19:56   0:00 [kworker/11:2-events]
+root      444502  0.0  0.0  15364  6440 ?        S    19:56   0:00 systemd-userwork: waiting...
+root      444503  0.0  0.0  15364  6356 ?        S    19:56   0:00 systemd-userwork: waiting...
+root      445514  0.0  0.0  15364  5848 ?        S    19:57   0:00 systemd-userwork: waiting...
+root      446193  0.0  0.0      0     0 ?        I    19:57   0:00 [kworker/3:1-events]
+root      446981  0.0  0.0      0     0 ?        I    19:58   0:00 [kworker/3:3-events]
+root      448029  0.0  0.0      0     0 ?        I    19:58   0:00 [kworker/6:2]
+root      449030  0.0  0.0      0     0 ?        I    19:59   0:00 [kworker/4:0-events]
+root      449355  0.0  0.0      0     0 ?        I    19:59   0:00 [kworker/10:0]
+root      450588  0.0  0.0      0     0 ?        I    20:00   0:00 [kworker/14:1-events]
+thedevil  451122  0.0  0.0 268536036 30868 ?     S    20:00   0:00 /usr/lib/kf6/kioworker /usr/lib/qt6/plugins/kf6/kio/tags.so tags  local:/run/user/1000/plasmashellyCeJdt.104.kioworker.socket
+thedevil  451123  0.0  0.0 268536036 30928 ?     S    20:00   0:00 /usr/lib/kf6/kioworker /usr/lib/qt6/plugins/kf6/kio/tags.so tags  local:/run/user/1000/plasmashellZTjOUB.105.kioworker.socket
+thedevil  451315  0.1  0.2 1587088 104444 pts/3  Sl   20:01   0:00 npm run dev
+thedevil  451327 23.3  2.2 2459660 932948 pts/3  Sl   20:01   0:13 node /home/thedevil/PC_Shop_Management_System/node_modules/.bin/nest start --watch
+thedevil  451559  1.7  0.6 3154296 253468 pts/3  Sl   20:01   0:00 node --enable-source-maps /home/thedevil/PC_Shop_Management_System/apps/api/dist/main
+thedevil  451639  0.1  0.2 1652904 103556 pts/3  Sl   20:01   0:00 npm run dev
+thedevil  451651  3.0  0.8 10355892 342244 pts/3 Sl   20:01   0:01 node /home/thedevil/PC_Shop_Management_System/node_modules/.bin/vite
+thedevil  451659  0.4  0.0 724992 22404 pts/3    Sl   20:01   0:00 /home/thedevil/PC_Shop_Management_System/node_modules/@esbuild/linux-x64/bin/esbuild --service=0.21.5 --ping
+thedevil  451827  5.7  1.5 51873764 643188 pts/3 Sl   20:01   0:02 /opt/google/chrome/chrome http://localhost:3000
+thedevil  451832  0.0  0.0   5852  3740 pts/3    S    20:01   0:00 cat
+thedevil  451833  0.0  0.0   5852  3748 pts/3    S    20:01   0:00 cat
+thedevil  451835  0.0  0.0 50354840 4032 ?       Sl   20:01   0:00 /opt/google/chrome/chrome_crashpad_handler --monitor-self --monitor-self-annotation=ptype=crashpad-handler --database=/home/thedevil/.config/google-chrome/Crash Reports --metrics-dir=/home/thedevil/.config/google-chrome --url=https://clients2.google.com/cr/report --annotation=channel= --annotation=lsb-release=EndeavourOS --annotation=plat=Linux --annotation=prod=Chrome_Linux --annotation=ver=147.0.7727.55 --initial-client-fd=5 --shared-client-connection
+thedevil  451837  0.0  0.0 50345604 3452 ?       Sl   20:01   0:00 /opt/google/chrome/chrome_crashpad_handler --no-periodic-tasks --monitor-self-annotation=ptype=crashpad-handler --database=/home/thedevil/.config/google-chrome/Crash Reports --url=https://clients2.google.com/cr/report --annotation=channel= --annotation=lsb-release=EndeavourOS --annotation=plat=Linux --annotation=prod=Chrome_Linux --annotation=ver=147.0.7727.55 --initial-client-fd=4 --shared-client-connection
+thedevil  451843  0.0  0.1 50999944 72276 pts/3  S    20:01   0:00 /opt/google/chrome/chrome --type=zygote --no-zygote-sandbox --crashpad-handler-pid=451835 --enable-crash-reporter=, --change-stack-guard-on-fork=enable
+thedevil  451844  0.0  0.1 50999932 72500 pts/3  S    20:01   0:00 /opt/google/chrome/chrome --type=zygote --crashpad-handler-pid=451835 --enable-crash-reporter=, --change-stack-guard-on-fork=enable
+thedevil  451846  0.0  0.0 50999960 23436 pts/3  S    20:01   0:00 /opt/google/chrome/chrome --type=zygote --crashpad-handler-pid=451835 --enable-crash-reporter=, --change-stack-guard-on-fork=enable
+thedevil  451891  2.1  0.9 51677700 373172 pts/3 Sl   20:01   0:00 /opt/google/chrome/chrome --type=gpu-process --enable-gpu-rasterization --ozone-platform=wayland --render-node-override=/dev/dri/renderD128 --crashpad-handler-pid=451835 --enable-crash-reporter=, --change-stack-guard-on-fork=enable --gpu-preferences=UAAAAAAAAAAgAQAEAAAAAAAAAAAAAGAAAQAAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAAAAAAAYAAAAAAAAABgAAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAgAAAAAAAAA --shared-files --metrics-shmem-handle=4,i,13378805311212153484,16409983282114175064,262144 --field-trial-handle=3,i,1319412201132962882,2972297784038312010,262144 --disable-features=EyeDropper --variations-seed-version=20260413-010042.988000-production --pseudonymization-salt-handle=7,i,17517813423111281665,529446717280008045,4 --trace-process-track-uuid=3190708988185955192
+thedevil  451894  0.6  0.3 50760928 131868 pts/3 Sl   20:01   0:00 /opt/google/chrome/chrome --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --crashpad-handler-pid=451835 --enable-crash-reporter=, --change-stack-guard-on-fork=enable --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,311925844583353882,14588304736262646944,524288 --field-trial-handle=3,i,1319412201132962882,2972297784038312010,262144 --disable-features=EyeDropper --variations-seed-version=20260413-010042.988000-production --pseudonymization-salt-handle=7,i,17517813423111281665,529446717280008045,4 --trace-process-track-uuid=3190708989122997041
+thedevil  451908  0.0  0.1 51050184 63400 pts/3  Sl   20:01   0:00 /opt/google/chrome/chrome --type=utility --utility-sub-type=storage.mojom.StorageService --lang=en-US --service-sandbox-type=utility --render-node-override=/dev/dri/renderD128 --crashpad-handler-pid=451835 --enable-crash-reporter=, --change-stack-guard-on-fork=enable --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,8107891074247810067,7101208419743091976,524288 --field-trial-handle=3,i,1319412201132962882,2972297784038312010,262144 --disable-features=EyeDropper --variations-seed-version=20260413-010042.988000-production --pseudonymization-salt-handle=7,i,17517813423111281665,529446717280008045,4 --trace-process-track-uuid=3190708990060038890
+thedevil  452159  4.8  0.6 1460142232 258512 pts/3 Sl 20:01   0:02 /opt/google/chrome/chrome --type=renderer --crashpad-handler-pid=451835 --enable-crash-reporter=, --origin-trial-disabled-features=CanvasTextNg|WebAssemblyCustomDescriptors --change-stack-guard-on-fork=enable --ozone-platform=wayland --lang=en-US --num-raster-threads=4 --enable-zero-copy --enable-main-frame-before-activation --renderer-client-id=5 --time-ticks-at-unix-epoch=-1776086630152616 --launch-time-ticks=16645332543 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,12011898433898473740,4652515424806035686,2097152 --field-trial-handle=3,i,1319412201132962882,2972297784038312010,262144 --disable-features=EyeDropper --variations-seed-version=20260413-010042.988000-production --pseudonymization-salt-handle=7,i,17517813423111281665,529446717280008045,4 --trace-process-track-uuid=3190708990997080739
+thedevil  452622  0.0  0.2 1461949168 111500 pts/3 Sl 20:01   0:00 /opt/google/chrome/chrome --type=renderer --crashpad-handler-pid=451835 --enable-crash-reporter=, --extension-process --origin-trial-disabled-features=CanvasTextNg|WebAssemblyCustomDescriptors --change-stack-guard-on-fork=enable --ozone-platform=wayland --lang=en-US --num-raster-threads=4 --enable-zero-copy --enable-main-frame-before-activation --renderer-client-id=8 --time-ticks-at-unix-epoch=-1776086630152616 --launch-time-ticks=16645469403 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,12856363758268696618,8658878981071852209,2097152 --field-trial-handle=3,i,1319412201132962882,2972297784038312010,262144 --disable-features=EyeDropper --variations-seed-version=20260413-010042.988000-production --pseudonymization-salt-handle=7,i,17517813423111281665,529446717280008045,4 --trace-process-track-uuid=3190708993808206286
+thedevil  452656  0.2  0.7 1406260 309000 pts/3  Sl   20:01   0:00 /usr/bin/plasma-browser-integration-host chrome-extension://cimiefiiaegbelhefglklhhakcgmhkai/
+thedevil  452785  0.0  0.2 1459974892 88508 pts/3 Sl  20:01   0:00 /opt/google/chrome/chrome --type=renderer --crashpad-handler-pid=451835 --enable-crash-reporter=, --origin-trial-disabled-features=CanvasTextNg|WebAssemblyCustomDescriptors --change-stack-guard-on-fork=enable --ozone-platform=wayland --lang=en-US --num-raster-threads=4 --enable-zero-copy --enable-main-frame-before-activation --renderer-client-id=11 --time-ticks-at-unix-epoch=-1776086630152616 --launch-time-ticks=16647120829 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,11384111550101597087,16314462826677438502,2097152 --field-trial-handle=3,i,1319412201132962882,2972297784038312010,262144 --disable-features=EyeDropper --variations-seed-version=20260413-010042.988000-production --pseudonymization-salt-handle=7,i,17517813423111281665,529446717280008045,4 --trace-process-track-uuid=3190708996619331833
+thedevil  452796  0.2  0.3 1460074568 146564 pts/3 Sl 20:01   0:00 /opt/google/chrome/chrome --type=renderer --top-chrome-webui --crashpad-handler-pid=451835 --enable-crash-reporter=, --origin-trial-disabled-features=CanvasTextNg|WebAssemblyCustomDescriptors --change-stack-guard-on-fork=enable --ozone-platform=wayland --lang=en-US --num-raster-threads=4 --enable-zero-copy --enable-main-frame-before-activation --renderer-client-id=12 --time-ticks-at-unix-epoch=-1776086630152616 --launch-time-ticks=16648244868 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,17253294900131009295,12320192595886181251,2097152 --field-trial-handle=3,i,1319412201132962882,2972297784038312010,262144 --disable-features=EyeDropper --variations-seed-version=20260413-010042.988000-production --pseudonymization-salt-handle=7,i,17517813423111281665,529446717280008045,4 --trace-process-track-uuid=3190708997556373682
+root      453034  0.0  0.0      0     0 ?        I    20:01   0:00 [kworker/u80:2-ext4-rsv-conversion]
+root      453320  0.0  0.0      0     0 ?        I    20:01   0:00 [kworker/u80:7-ext4-rsv-conversion]
+root      453423  0.0  0.0      0     0 ?        I<   20:01   0:00 [kworker/u81:0-rb_allocator]
+root      453424  0.0  0.0      0     0 ?        I    20:01   0:00 [kworker/15:1-events]
+root      453543  0.0  0.0      0     0 ?        I    20:01   0:00 [kworker/2:1]
+thedevil  453924  0.0  0.0   7708  5796 pts/3    S+   20:01   0:00 /bin/bash ./stop.sh
+thedevil  453942  0.0  0.0  10020  6684 pts/3    R+   20:01   0:00 ps aux

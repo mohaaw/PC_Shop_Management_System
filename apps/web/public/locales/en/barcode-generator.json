@@ -1,0 +1,53 @@
+{
+  "title": "Barcode Generator",
+  "subtitle": "Generate and print product barcodes",
+  "tabs": {
+    "generate": "Generate",
+    "print": "Print",
+    "history": "History"
+  },
+  "generate": {
+    "product": "Product",
+    "selectProduct": "Select Product",
+    "barcodeType": "Barcode Type",
+    "ean13": "EAN-13",
+    "upc": "UPC-A",
+    "code128": "Code 128",
+    "code39": "Code 39",
+    "quantity": "Number of Labels",
+    "labelSize": "Label Size",
+    "small": "Small (30x20mm)",
+    "medium": "Medium (50x30mm)",
+    "large": "Large (70x40mm)",
+    "includePrice": "Include Price",
+    "includeName": "Include Product Name",
+    "preview": "Preview",
+    "generate": "Generate"
+  },
+  "print": {
+    "printer": "Printer",
+    "selectPrinter": "Select Printer",
+    "copies": "Copies",
+    "print": "Print",
+    "download": "Download PDF",
+    "printPreview": "Print Preview"
+  },
+  "history": {
+    "date": "Date",
+    "product": "Product",
+    "quantity": "Quantity",
+    "type": "Type",
+    "user": "User",
+    "actions": "Actions",
+    "reprint": "Reprint"
+  },
+  "messages": {
+    "barcodeGenerated": "Barcode generated successfully",
+    "barcodePrinted": "Barcode sent to printer",
+    "barcodeDownloaded": "Barcode downloaded",
+    "failedToGenerate": "Failed to generate barcode",
+    "failedToPrint": "Failed to print barcode",
+    "noProduct": "Please select a product",
+    "noPrinter": "No printer selected"
+  }
+}

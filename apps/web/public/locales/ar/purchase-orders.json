@@ -1,0 +1,87 @@
+{
+  "title": "أوامر الشراء",
+  "subtitle": "إدارة أوامر الشراء وتتبع تجديد المخزون",
+  "stats": {
+    "totalPOs": "إجمالي أوامر الشراء",
+    "pendingApproval": "بانتظار الموافقة",
+    "approved": "موافق عليها",
+    "received": "مستلمة"
+  },
+  "filters": {
+    "searchPlaceholder": "بحث برقم أمر الشراء، المورد، أو الملاحظات...",
+    "status": "الحالة",
+    "allStatuses": "كل الحالات",
+    "export": "تصدير"
+  },
+  "table": {
+    "poNumber": "رقم أمر الشراء",
+    "supplier": "المورد",
+    "location": "الموقع",
+    "status": "الحالة",
+    "orderDate": "تاريخ الطلب",
+    "expectedDate": "تاريخ الاستلام المتوقع",
+    "receivedDate": "تاريخ الاستلام",
+    "totalAmount": "إجمالي المبلغ",
+    "actions": "الإجراءات"
+  },
+  "statuses": {
+    "draft": "مسودة",
+    "pending": "قيد الانتظار",
+    "approved": "موافق عليه",
+    "received": "مستلم",
+    "cancelled": "ملغى",
+    "processing": "قيد المعالجة"
+  },
+  "actions": {
+    "createPO": "+ إنشاء أمر شراء",
+    "view": "عرض",
+    "edit": "تعديل",
+    "approve": "موافقة",
+    "reject": "رفض",
+    "receive": "استلام",
+    "cancel": "إلغاء",
+    "delete": "حذف"
+  },
+  "form": {
+    "newPO": "أمر شراء جديد",
+    "editPO": "تعديل أمر الشراء",
+    "supplier": "المورد",
+    "selectSupplier": "تحديد مورد",
+    "location": "الموقع",
+    "selectLocation": "تحديد موقع",
+    "orderDate": "تاريخ الطلب",
+    "expectedDate": "تاريخ الاستلام المتوقع",
+    "notes": "ملاحظات",
+    "items": "العناصر",
+    "addItem": "إضافة عنصر",
+    "product": "المنتج",
+    "quantity": "الكمية",
+    "unitCost": "سعر الوحدة",
+    "total": "الإجمالي",
+    "subtotal": "المجموع الجزئي",
+    "tax": "الضريبة",
+    "shipping": "الشحن",
+    "grandTotal": "الإجمالي النهائي",
+    "save": "حفظ أمر الشراء",
+    "submit": "إرسال للموافقة",
+    "cancel": "إلغاء"
+  },
+  "messages": {
+    "poCreated": "تم إنشاء أمر الشراء بنجاح",
+    "poUpdated": "تم تحديث أمر الشراء بنجاح",
+    "poApproved": "تم الموافقة على أمر الشراء",
+    "poRejected": "تم رفض أمر الشراء",
+    "poReceived": "تم استلام أمر الشراء",
+    "poCancelled": "تم إلغاء أمر الشراء",
+    "poDeleted": "تم حذف أمر الشراء بنجاح",
+    "failedToCreate": "فشل إنشاء أمر الشراء",
+    "failedToUpdate": "فشل تحديث أمر الشراء",
+    "failedToApprove": "فشل الموافقة على أمر الشراء",
+    "failedToReject": "فشل رفض أمر الشراء",
+    "failedToReceive": "فشل استلام أمر الشراء",
+    "failedToDelete": "فشل حذف أمر الشراء",
+    "confirmDelete": "هل أنت متأكد أنك تريد حذف أمر الشراء هذا؟",
+    "noPOs": "لم يتم العثور على أوامر شراء",
+    "noItems": "لا توجد عناصر في أمر الشراء"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "title": "Audit Logs",
+  "subtitle": "Track all system activities and changes",
+  "filters": {
+    "dateRange": "Date Range",
+    "module": "Module",
+    "allModules": "All Modules",
+    "action": "Action",
+    "allActions": "All Actions",
+    "export": "Export"
+  },
+  "table": {
+    "timestamp": "Timestamp",
+    "user": "User",
+    "action": "Action",
+    "module": "Module",
+    "entity": "Entity",
+    "entityId": "Entity ID",
+    "ipAddress": "IP Address",
+    "details": "Details"
+  },
+  "modules": {
+    "products": "Products",
+    "sales": "Sales",
+    "pos": "POS",
+    "inventory": "Inventory",
+    "customers": "Customers",
+    "suppliers": "Suppliers",
+    "users": "Users",
+    "settings": "Settings",
+    "employees": "Employees",
+    "reports": "Reports"
+  },
+  "actions": {
+    "create": "Create",
+    "read": "Read",
+    "update": "Update",
+    "delete": "Delete",
+    "login": "Login",
+    "logout": "Logout",
+    "export": "Export",
+    "import": "Import"
+  },
+  "messages": {
+    "noLogs": "No audit logs found",
+    "system": "System",
+    "exported": "Audit logs exported successfully",
+    "failedToExport": "Failed to export audit logs"
+  }
+}

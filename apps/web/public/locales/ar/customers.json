@@ -1,0 +1,86 @@
+{
+  "title": "العملاء",
+  "subtitle": "إدارة معلومات العملاء وبرامج الولاء",
+  "stats": {
+    "totalCustomers": "إجمالي العملاء",
+    "activeCustomers": "العملاء النشطون",
+    "goldMembers": "أعضاء الذهب+",
+    "avgLoyaltyPoints": "متوسط نقاط الولاء"
+  },
+  "filters": {
+    "searchPlaceholder": "بحث عن العملاء...",
+    "loyaltyTier": "مستوى الولاء",
+    "allTiers": "كل المستويات",
+    "search": "بحث"
+  },
+  "table": {
+    "name": "الاسم",
+    "email": "البريد الإلكتروني",
+    "phone": "الهاتف",
+    "loyaltyPoints": "نقاط الولاء",
+    "tier": "المستوى",
+    "status": "الحالة",
+    "actions": "الإجراءات"
+  },
+  "tiers": {
+    "bronze": "برونزي",
+    "silver": "فضي",
+    "gold": "ذهبي",
+    "platinum": "بلاتيني"
+  },
+  "status": {
+    "active": "نشط",
+    "inactive": "غير نشط"
+  },
+  "actions": {
+    "addCustomer": "إضافة عميل",
+    "view": "عرض",
+    "edit": "تعديل",
+    "delete": "حذف"
+  },
+  "form": {
+    "addTitle": "إضافة عميل جديد",
+    "editTitle": "تعديل العميل",
+    "firstName": "الاسم الأول",
+    "lastName": "اسم العائلة",
+    "email": "البريد الإلكتروني",
+    "phone": "الهاتف",
+    "address": "العنوان",
+    "city": "المدينة",
+    "country": "الدولة",
+    "postalCode": "الرمز البريدي",
+    "notes": "ملاحظات",
+    "cancel": "إلغاء",
+    "save": "حفظ العميل"
+  },
+  "viewDialog": {
+    "details": "التفاصيل",
+    "purchaseHistory": "سجل الشراء",
+    "loyalty": "الولاء",
+    "email": "البريد الإلكتروني",
+    "phone": "الهاتف",
+    "address": "العنوان",
+    "cityCountry": "المدينة، الدولة",
+    "loyaltyPoints": "نقاط الولاء",
+    "loyaltyTier": "مستوى الولاء",
+    "notes": "ملاحظات",
+    "na": "غير متوفر",
+    "addPoints": "إضافة 100 نقطة",
+    "totalPurchases": "إجمالي المشتريات",
+    "lastPurchase": "آخر شراء",
+    "purchaseHistoryPlaceholder": "سيتم عرض سجل الشراء هنا",
+    "close": "إغلاق"
+  },
+  "messages": {
+    "noCustomers": "لم يتم العثور على عملاء",
+    "confirmDelete": "هل أنت متأكد أنك تريد حذف هذا العميل؟",
+    "created": "تم إنشاء العميل بنجاح",
+    "updated": "تم تحديث العميل بنجاح",
+    "deleted": "تم حذف العميل بنجاح",
+    "failedToSave": "فشل حفظ العميل",
+    "failedToDelete": "فشل حذف العميل",
+    "failedToFetch": "فشل جلب تفاصيل العميل",
+    "pointsAdded": "تم إضافة {{points}} نقطة ولاء",
+    "failedToAddPoints": "فشل إضافة نقاط الولاء"
+  }
+}

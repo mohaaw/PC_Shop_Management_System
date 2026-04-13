@@ -1,0 +1,74 @@
+{
+  "title": "أذونات المستخدمين و RBAC",
+  "subtitle": "إدارة الأدوار والأذونات والتحكم في الوصول",
+  "stats": {
+    "totalRoles": "إجمالي الأدوار",
+    "systemRoles": "أدوار النظام",
+    "totalPermissions": "إجمالي الأذونات",
+    "permissionSets": "مجموعات الأذونات"
+  },
+  "tabs": {
+    "roles": "الأدوار",
+    "permissions": "الأذونات",
+    "users": "المستخدمين"
+  },
+  "roles": {
+    "newRole": "+ دور جديد",
+    "editRole": "تعديل الدور",
+    "deleteRole": "حذف الدور",
+    "name": "اسم الدور",
+    "description": "الوصف",
+    "isSystem": "نظام",
+    "isDefault": "افتراضي",
+    "users": "مستخدمين",
+    "permissions": "أذونات",
+    "showMatrix": "عرض مصفوفة الأذونات",
+    "hideMatrix": "إخفاء مصفوفة الأذونات"
+  },
+  "permissions": {
+    "module": "الوحدة",
+    "create": "إنشاء",
+    "read": "قراءة",
+    "update": "تحديث",
+    "delete": "حذف",
+    "approve": "موافقة",
+    "export": "تصدير",
+    "assigned": "مسند",
+    "unassigned": "غير مسند"
+  },
+  "modules": {
+    "products": "المنتجات",
+    "sales": "المبيعات",
+    "pos": "نقطة البيع",
+    "inventory": "المخزون",
+    "customers": "العملاء",
+    "suppliers": "الموردين",
+    "purchaseOrders": "أوامر الشراء",
+    "employees": "الموظفين",
+    "reports": "التقارير",
+    "settings": "الإعدادات",
+    "serviceRepairs": "الخدمة والإصلاحات",
+    "warrantyRMA": "الضمان و RMA",
+    "permissions": "الأذونات"
+  },
+  "form": {
+    "newRole": "دور جديد",
+    "editRole": "تعديل الدور",
+    "roleName": "اسم الدور",
+    "description": "الوصف",
+    "save": "حفظ الدور",
+    "cancel": "إلغاء"
+  },
+  "messages": {
+    "roleCreated": "تم إنشاء الدور بنجاح",
+    "roleUpdated": "تم تحديث الدور بنجاح",
+    "roleDeleted": "تم حذف الدور بنجاح",
+    "permissionUpdated": "تم تحديث الإذن بنجاح",
+    "failedToCreate": "فشل إنشاء الدور",
+    "failedToUpdate": "فشل تحديث الدور",
+    "failedToDelete": "فشل حذف الدور",
+    "failedToUpdatePermission": "فشل تحديث الإذن",
+    "confirmDelete": "هل أنت متأكد أنك تريد حذف هذا الدور؟ لا يمكن التراجع عن هذا.",
+    "enterRoleName": "يرجى إدخال اسم الدور"
+  }
+}

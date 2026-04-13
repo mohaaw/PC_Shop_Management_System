@@ -1,0 +1,104 @@
+{
+  "title": "Inventory Management",
+  "subtitle": "Track and manage stock levels",
+  "tabs": {
+    "allInventory": "All Inventory",
+    "lowStock": "Low Stock",
+    "movementHistory": "Movement History"
+  },
+  "stats": {
+    "totalProducts": "Total Products",
+    "inStock": "In Stock",
+    "lowStock": "Low Stock",
+    "outOfStock": "Out of Stock"
+  },
+  "filters": {
+    "searchPlaceholder": "Search by SKU or name...",
+    "status": "Status",
+    "all": "All",
+    "inStock": "In Stock",
+    "lowStock": "Low Stock",
+    "outOfStock": "Out of Stock",
+    "apply": "Apply"
+  },
+  "table": {
+    "sku": "SKU",
+    "productName": "Product Name",
+    "quantity": "Quantity",
+    "reserved": "Reserved",
+    "available": "Available",
+    "minStock": "Min Stock",
+    "location": "Location",
+    "bin": "Bin",
+    "status": "Status",
+    "lastCounted": "Last Counted",
+    "actions": "Actions",
+    "shortage": "Shortage",
+    "restock": "Restock"
+  },
+  "stockStatus": {
+    "inStock": "In Stock",
+    "lowStock": "Low Stock",
+    "outOfStock": "Out of Stock",
+    "never": "Never"
+  },
+  "movement": {
+    "date": "Date/Time",
+    "product": "Product",
+    "type": "Type",
+    "change": "Change",
+    "previous": "Previous",
+    "new": "New",
+    "notes": "Notes",
+    "noMovements": "No recent movements",
+    "unknown": "Unknown",
+    "location": "Location",
+    "types": {
+      "purchase": "Purchase",
+      "sale": "Sale",
+      "return": "Return",
+      "transfer": "Transfer",
+      "adjustment": "Adjustment",
+      "damage": "Damage"
+    }
+  },
+  "adjustment": {
+    "title": "Adjust Stock - {{productName}}",
+    "currentStock": "Current Stock",
+    "available": "Available",
+    "adjustmentType": "Adjustment Type",
+    "increase": "Increase Stock",
+    "decrease": "Decrease Stock",
+    "quantity": "Quantity",
+    "reason": "Reason / Notes",
+    "reasonPlaceholder": "e.g., Stock count correction, damaged items, etc.",
+    "warning": "Warning: This adjustment will result in negative available stock",
+    "cancel": "Cancel",
+    "confirm": "Confirm Adjustment"
+  },
+  "movementHistory": {
+    "title": "Stock Movement History - {{productName}}",
+    "noHistory": "No movement history found",
+    "date": "Date",
+    "type": "Type",
+    "change": "Change",
+    "newQty": "New Qty",
+    "notes": "Notes",
+    "close": "Close"
+  },
+  "messages": {
+    "noItems": "No inventory items found",
+    "wellStocked": "No low stock items - all products are well stocked!",
+    "refresh": "Refresh",
+    "adjustStock": "Adjust Stock",
+    "movementHistory": "Movement History",
+    "failedToFetch": "Failed to fetch inventory data",
+    "failedToFetchMovement": "Failed to fetch movement history",
+    "failedToAdjust": "Failed to adjust stock"
+  },
+  "tooltips": {
+    "refresh": "Refresh",
+    "adjustStock": "Adjust Stock",
+    "movementHistory": "Movement History"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "title": "الخدمة والإصلاحات",
+  "subtitle": "تتبع وإدارة أعمال الإصلاح",
+  "stats": {
+    "total": "الإجمالي",
+    "open": "مفتوح",
+    "inProgress": "قيد التنفيذ",
+    "waitingParts": "بانتظار القطع",
+    "waitingApproval": "بانتظار الموافقة",
+    "completed": "مكتمل",
+    "ready": "جاهز",
+    "overdue": "متأخر"
+  },
+  "views": {
+    "list": "عرض القائمة",
+    "kanban": "عرض كانبان"
+  },
+  "filters": {
+    "searchPlaceholder": "بحث برقم الطلب، العميل، الجهاز، أو المشكلة...",
+    "status": "الحالة",
+    "allStatus": "كل الحالات",
+    "priority": "الأولوية",
+    "allPriority": "كل الأولويات"
+  },
+  "statuses": {
+    "open": "مفتوح",
+    "in_progress": "قيد التنفيذ",
+    "waiting_parts": "بانتظار القطع",
+    "waiting_approval": "بانتظار الموافقة",
+    "approved": "موافق عليه",
+    "completed": "مكتمل",
+    "ready_for_pickup": "جاهز للاستلام",
+    "closed": "مغلق",
+    "cancelled": "ملغى"
+  },
+  "priorities": {
+    "low": "منخفضة",
+    "medium": "متوسطة",
+    "high": "عالية",
+    "urgent": "عاجلة"
+  },
+  "table": {
+    "requestNumber": "رقم الطلب",
+    "customer": "العميل",
+    "device": "الجهاز",
+    "issue": "المشكلة",
+    "status": "الحالة",
+    "priority": "الأولوية",
+    "estimatedCost": "التكلفة المتوقعة",
+    "promisedDate": "تاريخ التسليم",
+    "created": "تاريخ الإنشاء",
+    "actions": "الإجراءات",
+    "assignedTo": "مسند إلى",
+    "unassigned": "غير مسند"
+  },
+  "actions": {
+    "newServiceRequest": "+ طلب خدمة جديد",
+    "view": "عرض",
+    "edit": "تعديل",
+    "updateStatus": "تحديث الحالة",
+    "addParts": "إضافة قطع",
+    "addLabor": "إضافة عمالة",
+    "sendApproval": "إرسال للموافقة",
+    "complete": "إكمال",
+    "close": "إغلاق",
+    "advance": "تقدم →"
+  },
+  "form": {
+    "newRequest": "طلب خدمة جديد",
+    "editRequest": "تعديل طلب الخدمة",
+    "customer": "العميل",
+    "selectCustomer": "تحديد عميل",
+    "walkInCustomer": "عميل عابر",
+    "deviceType": "نوع الجهاز",
+    "brand": "العلامة التجارية",
+    "model": "الموديل",
+    "serialNumber": "الرقم التسلسلي",
+    "issue": "وصف المشكلة",
+    "diagnosis": "التشخيص",
+    "priority": "الأولوية",
+    "estimatedCost": "التكلفة المتوقعة",
+    "promisedDate": "تاريخ التسليم",
+    "notes": "ملاحظات",
+    "warranty": "تحت الضمان",
+    "save": "حفظ الطلب",
+    "cancel": "إلغاء"
+  },
+  "messages": {
+    "requestCreated": "تم إنشاء طلب الخدمة بنجاح",
+    "requestUpdated": "تم تحديث طلب الخدمة بنجاح",
+    "statusUpdated": "تم تحديث الحالة بنجاح",
+    "failedToCreate": "فشل إنشاء طلب الخدمة",
+    "failedToUpdate": "فشل تحديث طلب الخدمة",
+    "failedToUpdateStatus": "فشل تحديث الحالة",
+    "noRequests": "لم يتم العثور على طلبات خدمة",
+    "overdue": "متأخر"
+  }
+}

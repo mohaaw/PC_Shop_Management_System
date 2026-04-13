@@ -1,0 +1,98 @@
+{
+  "title": "Service & Repairs",
+  "subtitle": "Track and manage repair jobs",
+  "stats": {
+    "total": "Total",
+    "open": "Open",
+    "inProgress": "In Progress",
+    "waitingParts": "Waiting Parts",
+    "waitingApproval": "Waiting Approval",
+    "completed": "Completed",
+    "ready": "Ready",
+    "overdue": "Overdue"
+  },
+  "views": {
+    "list": "List View",
+    "kanban": "Kanban View"
+  },
+  "filters": {
+    "searchPlaceholder": "Search by request #, customer, device, or issue...",
+    "status": "Status",
+    "allStatus": "All Status",
+    "priority": "Priority",
+    "allPriority": "All Priority"
+  },
+  "statuses": {
+    "open": "Open",
+    "in_progress": "In Progress",
+    "waiting_parts": "Waiting Parts",
+    "waiting_approval": "Waiting Approval",
+    "approved": "Approved",
+    "completed": "Completed",
+    "ready_for_pickup": "Ready for Pickup",
+    "closed": "Closed",
+    "cancelled": "Cancelled"
+  },
+  "priorities": {
+    "low": "Low",
+    "medium": "Medium",
+    "high": "High",
+    "urgent": "Urgent"
+  },
+  "table": {
+    "requestNumber": "Request #",
+    "customer": "Customer",
+    "device": "Device",
+    "issue": "Issue",
+    "status": "Status",
+    "priority": "Priority",
+    "estimatedCost": "Est. Cost",
+    "promisedDate": "Promised Date",
+    "created": "Created",
+    "actions": "Actions",
+    "assignedTo": "Assigned To",
+    "unassigned": "Unassigned"
+  },
+  "actions": {
+    "newServiceRequest": "+ New Service Request",
+    "view": "View",
+    "edit": "Edit",
+    "updateStatus": "Update Status",
+    "addParts": "Add Parts",
+    "addLabor": "Add Labor",
+    "sendApproval": "Send for Approval",
+    "complete": "Complete",
+    "close": "Close",
+    "advance": "Advance →"
+  },
+  "form": {
+    "newRequest": "New Service Request",
+    "editRequest": "Edit Service Request",
+    "customer": "Customer",
+    "selectCustomer": "Select Customer",
+    "walkInCustomer": "Walk-in Customer",
+    "deviceType": "Device Type",
+    "brand": "Brand",
+    "model": "Model",
+    "serialNumber": "Serial Number",
+    "issue": "Issue Description",
+    "diagnosis": "Diagnosis",
+    "priority": "Priority",
+    "estimatedCost": "Estimated Cost",
+    "promisedDate": "Promised Date",
+    "notes": "Notes",
+    "warranty": "Under Warranty",
+    "save": "Save Request",
+    "cancel": "Cancel"
+  },
+  "messages": {
+    "requestCreated": "Service request created successfully",
+    "requestUpdated": "Service request updated successfully",
+    "statusUpdated": "Status updated successfully",
+    "failedToCreate": "Failed to create service request",
+    "failedToUpdate": "Failed to update service request",
+    "failedToUpdateStatus": "Failed to update status",
+    "noRequests": "No service requests found",
+    "overdue": "Overdue"
+  }
+}

@@ -1,0 +1,2081 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+// ============================================
+// USER & AUTHENTICATION
+// ============================================
+
+model User {
+  id            String         @id @default(uuid())
+  email         String         @unique
+  password      String
+  role          String         @default("cashier")
+  isActive      Boolean        @default(true)
+  lastLoginAt   DateTime?
+  createdAt     DateTime       @default(now())
+  updatedAt     DateTime       @updatedAt
+  employee      Employee?
+  refreshTokens RefreshToken[]
+  Role          Role?          @relation(fields: [roleId], references: [id])
+  roleId        String?
+  auditLogs     AuditLog[]
+
+  @@index([email])
+}
+
+model RefreshToken {
+  id        String   @id @default(uuid())
+  userId    String
+  token     String   @unique
+  expiresAt DateTime
+  createdAt DateTime @default(now())
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@index([token])
+}
+
+// ============================================
+// EMPLOYEES
+// ============================================
+
+model Employee {
+  id                String              @id @default(uuid())
+  userId            String              @unique
+  employeeCode      String              @unique
+  firstName         String
+  lastName          String
+  email             String              @unique
+  phone             String?
+  position          String?
+  department        String?
+  hireDate          DateTime?
+  salary            Decimal?
+  commissionRate    Decimal             @default(0)
+  status            String              @default("active")
+  createdAt         DateTime            @default(now())
+  updatedAt         DateTime            @updatedAt
+  user              User                @relation(fields: [userId], references: [id], onDelete: Cascade)
+  sales             Sale[]
+  commissions       Commission[]
+  attendances       Attendance[]
+  tasks             Task[]
+  CommissionPayout  CommissionPayout[]
+  CommissionAdvance CommissionAdvance[]
+  ServiceDiagnostic ServiceDiagnostic[]
+  ServiceLabor      ServiceLabor[]
+
+  @@index([employeeCode])
+  @@index([email])
+}
+
+model Attendance {
+  id         String    @id @default(uuid())
+  employeeId String
+  date       DateTime
+  clockIn    DateTime
+  clockOut   DateTime?
+  status     String    @default("present") // present, absent, late, leave
+  notes      String?
+  createdAt  DateTime  @default(now())
+  employee   Employee  @relation(fields: [employeeId], references: [id], onDelete: Cascade)
+
+  @@unique([employeeId, date])
+  @@index([employeeId])
+  @@index([date])
+}
+
+model Task {
+  id          String    @id @default(uuid())
+  employeeId  String
+  title       String
+  description String?
+  status      String    @default("pending") // pending, in_progress, completed, cancelled
+  priority    String    @default("medium") // low, medium, high
+  dueDate     DateTime?
+  completedAt DateTime?
+  createdAt   DateTime  @default(now())
+  employee    Employee  @relation(fields: [employeeId], references: [id], onDelete: Cascade)
+
+  @@index([employeeId])
+  @@index([status])
+}
+
+model Commission {
+  id                 String            @id @default(uuid())
+  employeeId         String
+  saleId             String
+  amount             Decimal
+  isPaid             Boolean           @default(false)
+  paidAt             DateTime?
+  createdAt          DateTime          @default(now())
+  employee           Employee          @relation(fields: [employeeId], references: [id], onDelete: Cascade)
+  sale               Sale              @relation(fields: [saleId], references: [id], onDelete: Cascade)
+  CommissionPayout   CommissionPayout? @relation(fields: [commissionPayoutId], references: [id])
+  commissionPayoutId String?
+
+  @@index([employeeId])
+  @@index([saleId])
+  @@index([isPaid])
+}
+
+// ============================================
+// LOCATIONS & WAREHOUSES
+// ============================================
+
+model Location {
+  id             String          @id @default(uuid())
+  name           String
+  code           String          @unique
+  address        String?
+  city           String?
+  country        String?
+  phone          String?
+  isActive       Boolean         @default(true)
+  createdAt      DateTime        @default(now())
+  updatedAt      DateTime        @updatedAt
+  inventory      Inventory[]
+  sales          Sale[]
+  warehouses     Warehouse[]
+  transfersFrom  StockTransfer[] @relation("TransferFrom")
+  transfersTo    StockTransfer[] @relation("TransferTo")
+  purchaseOrders PurchaseOrder[]
+
+  @@index([code])
+}
+
+model Warehouse {
+  id            String          @id @default(uuid())
+  locationId    String
+  name          String
+  code          String          @unique
+  address       String?
+  isActive      Boolean         @default(true)
+  createdAt     DateTime        @default(now())
+  updatedAt     DateTime        @updatedAt
+  location      Location        @relation(fields: [locationId], references: [id], onDelete: Cascade)
+  zones         WarehouseZone[]
+  transfersFrom StockTransfer[] @relation("WarehouseTransferFrom")
+  transfersTo   StockTransfer[] @relation("WarehouseTransferTo")
+
+  @@index([locationId])
+  @@index([code])
+}
+
+model WarehouseZone {
+  id          String           @id @default(uuid())
+  warehouseId String
+  name        String // e.g., "Zone A", "Electronics"
+  code        String           @unique
+  aisles      WarehouseAisle[]
+  warehouse   Warehouse        @relation(fields: [warehouseId], references: [id], onDelete: Cascade)
+
+  @@index([warehouseId])
+}
+
+model WarehouseAisle {
+  id     String          @id @default(uuid())
+  zoneId String
+  name   String // e.g., "Aisle 1"
+  code   String          @unique
+  racks  WarehouseRack[]
+  zone   WarehouseZone   @relation(fields: [zoneId], references: [id], onDelete: Cascade)
+
+  @@index([zoneId])
+}
+
+model WarehouseRack {
+  id      String           @id @default(uuid())
+  aisleId String
+  name    String // e.g., "Rack A"
+  code    String           @unique
+  shelves WarehouseShelf[]
+  aisle   WarehouseAisle   @relation(fields: [aisleId], references: [id], onDelete: Cascade)
+
+  @@index([aisleId])
+}
+
+model WarehouseShelf {
+  id           String        @id @default(uuid())
+  rackId       String
+  name         String // e.g., "Shelf 1"
+  code         String        @unique
+  binLocations Bin[]
+  rack         WarehouseRack @relation(fields: [rackId], references: [id], onDelete: Cascade)
+
+  @@index([rackId])
+}
+
+model Bin {
+  id           String         @id @default(uuid())
+  shelfId      String
+  code         String         @unique // e.g., "A-1-A-1"
+  capacity     Int?
+  currentItems Int            @default(0)
+  inventory    Inventory[]
+  shelf        WarehouseShelf @relation(fields: [shelfId], references: [id], onDelete: Cascade)
+
+  @@index([shelfId])
+}
+
+// ============================================
+// PRODUCTS & CATEGORIES
+// ============================================
+
+model Category {
+  id          String     @id @default(uuid())
+  name        String
+  slug        String     @unique
+  description String?
+  parentId    String?
+  parent      Category?  @relation("CategoryHierarchy", fields: [parentId], references: [id])
+  children    Category[] @relation("CategoryHierarchy")
+  products    Product[]
+  imageUrl    String?
+  isActive    Boolean    @default(true)
+  createdAt   DateTime   @default(now())
+  updatedAt   DateTime   @updatedAt
+  discounts   Discount[]
+
+  @@index([slug])
+  @@index([parentId])
+}
+
+model Brand {
+  id          String    @id @default(uuid())
+  name        String    @unique
+  slug        String    @unique
+  description String?
+  logoUrl     String?
+  website     String?
+  isActive    Boolean   @default(true)
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+  products    Product[]
+
+  @@index([slug])
+}
+
+model Product {
+  id                 String                 @id @default(uuid())
+  sku                String                 @unique
+  barcode            String?                @unique
+  name               String
+  description        String?
+  categoryId         String?
+  brandId            String?
+  costPrice          Decimal
+  sellingPrice       Decimal
+  taxRate            Decimal                @default(0)
+  trackSerial        Boolean                @default(false)
+  trackWarranty      Boolean                @default(false)
+  warrantyMonths     Int                    @default(0)
+  minStockLevel      Int                    @default(0)
+  reorderQuantity    Int                    @default(0)
+  condition          String                 @default("new")
+  isActive           Boolean                @default(true)
+  createdAt          DateTime               @default(now())
+  updatedAt          DateTime               @updatedAt
+  category           Category?              @relation(fields: [categoryId], references: [id])
+  brand              Brand?                 @relation(fields: [brandId], references: [id])
+  specifications     ProductSpecification[]
+  ramSlots           ProductRamSlot[]
+  storageSlots       ProductStorageSlot[]
+  cpu                ProductCpu?
+  display            ProductDisplay?
+  gpu                ProductGpu?
+  connectivity       ProductConnectivity?
+  battery            ProductBattery?
+  serialNumbers      SerialNumber[]
+  inventory          Inventory[]
+  saleItems          SaleItem[]
+  purchaseOrderItems PurchaseOrderItem[]
+  discountProducts   DiscountProduct[]
+  images             ProductImage[]
+  stockTransferItems StockTransferItem[]
+  quoteItems         QuoteItem[]
+  discounts          Discount[]
+  SupplierProduct    SupplierProduct[]
+  ServicePartUsed    ServicePartUsed[]
+  ServiceRequest     ServiceRequest[]
+  WarrantyClaim      WarrantyClaim[]
+  WarrantyPartUsed   WarrantyPartUsed[]
+  ExtendedWarranty   ExtendedWarranty[]
+  PrintedLabel       PrintedLabel[]
+  RMAItem            RMAItem[]
+
+  @@index([sku])
+  @@index([barcode])
+  @@index([categoryId])
+  @@index([brandId])
+}
+
+model ProductSpecification {
+  id        String  @id @default(uuid())
+  productId String
+  key       String // e.g., "CPU", "RAM", "Storage"
+  value     String // e.g., "Intel i7-12700K", "16GB DDR4"
+  product   Product @relation(fields: [productId], references: [id], onDelete: Cascade)
+
+  @@unique([productId, key])
+  @@index([productId])
+}
+
+model ProductImage {
+  id        String  @id @default(uuid())
+  productId String
+  url       String
+  altText   String?
+  position  Int     @default(0)
+  product   Product @relation(fields: [productId], references: [id], onDelete: Cascade)
+
+  @@index([productId])
+}
+
+// ============================================
+// DETAILED PRODUCT SPECIFICATIONS
+// ============================================
+
+model ProductRamSlot {
+  id          String   @id @default(uuid())
+  productId   String
+  slotNumber  Int // Slot 1, 2, 3, etc.
+  capacity    Int // In GB (e.g., 8, 16, 32)
+  type        String // e.g., "DDR4", "DDR5"
+  speed       Int? // In MHz (e.g., 3200, 4800)
+  brand       String?
+  model       String?
+  isInstalled Boolean  @default(true)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+  product     Product  @relation(fields: [productId], references: [id], onDelete: Cascade)
+
+  @@unique([productId, slotNumber])
+  @@index([productId])
+}
+
+model ProductStorageSlot {
+  id          String   @id @default(uuid())
+  productId   String
+  slotNumber  Int // Slot 1, 2, 3, etc.
+  type        String // e.g., "M.2 NVMe", "SATA SSD", "HDD"
+  capacity    Int // In GB (e.g., 256, 512, 1000, 2000)
+  brand       String?
+  model       String?
+  speed       Int? // In MB/s for read speed
+  interface   String? // e.g., "PCIe 4.0", "SATA III"
+  isInstalled Boolean  @default(true)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+  product     Product  @relation(fields: [productId], references: [id], onDelete: Cascade)
+
+  @@unique([productId, slotNumber])
+  @@index([productId])
+}
+
+model ProductCpu {
+  id         String   @id @default(uuid())
+  productId  String   @unique
+  brand      String // e.g., "Intel", "AMD"
+  model      String // e.g., "Core i7-13700K", "Ryzen 7 7800X3D"
+  generation String? // e.g., "13th Gen", "7000 Series"
+  cores      Int? // Number of cores
+  threads    Int? // Number of threads
+  baseClock  Decimal? // Base clock speed in GHz
+  boostClock Decimal? // Boost clock speed in GHz
+  cache      Int? // Cache size in MB
+  tdp        Int? // Thermal Design Power in Watts
+  socket     String? // e.g., "LGA1700", "AM5"
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+  product    Product  @relation(fields: [productId], references: [id], onDelete: Cascade)
+
+  @@index([productId])
+}
+
+model ProductDisplay {
+  id          String   @id @default(uuid())
+  productId   String   @unique
+  size        Decimal // Screen size in inches (e.g., 15.6, 27.0)
+  resolution  String // e.g., "1920x1080", "3840x2160"
+  type        String? // e.g., "IPS", "OLED", "TN", "VA"
+  refreshRate Int? // In Hz (e.g., 60, 144, 240)
+  brightness  Int? // In nits
+  colorGamut  String? // e.g., "100% sRGB", "DCI-P3"
+  touchScreen Boolean  @default(false)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+  product     Product  @relation(fields: [productId], references: [id], onDelete: Cascade)
+
+  @@index([productId])
+}
+
+model ProductGpu {
+  id         String   @id @default(uuid())
+  productId  String   @unique
+  brand      String // e.g., "NVIDIA", "AMD", "Intel"
+  model      String // e.g., "RTX 4070", "RX 7800 XT"
+  vram       Int? // VRAM in GB
+  vramType   String? // e.g., "GDDR6", "GDDR6X"
+  busWidth   Int? // Memory bus width in bits
+  baseClock  Decimal? // Base clock in MHz
+  boostClock Decimal? // Boost clock in MHz
+  cudaCores  Int? // CUDA cores (NVIDIA)
+  streamProc Int? // Stream processors (AMD)
+  tdp        Int? // Thermal Design Power in Watts
+  outputs    String? // e.g., "HDMI 2.1, DisplayPort 1.4"
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+  product    Product  @relation(fields: [productId], references: [id], onDelete: Cascade)
+
+  @@index([productId])
+}
+
+model ProductConnectivity {
+  id           String   @id @default(uuid())
+  productId    String   @unique
+  wifi         String? // e.g., "Wi-Fi 6E", "Wi-Fi 7"
+  bluetooth    String? // e.g., "Bluetooth 5.3"
+  ethernet     String? // e.g., "Gigabit Ethernet", "2.5G Ethernet"
+  usbPorts     String? // e.g., "2x USB-A 3.2, 2x USB-C"
+  hdmiPorts    Int? // Number of HDMI ports
+  displayPorts Int? // Number of DisplayPort outputs
+  audioJack    Boolean  @default(true)
+  sdCardSlot   Boolean  @default(false)
+  thunderbolt  Int? // Number of Thunderbolt ports
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+  product      Product  @relation(fields: [productId], references: [id], onDelete: Cascade)
+
+  @@index([productId])
+}
+
+model ProductBattery {
+  id            String   @id @default(uuid())
+  productId     String   @unique
+  capacity      Int // Battery capacity in Wh or mAh
+  type          String? // e.g., "Li-Ion", "Li-Po"
+  cells         Int? // Number of cells (e.g., 4, 6, 8)
+  voltage       Decimal? // Voltage in V
+  removable     Boolean  @default(false)
+  fastCharging  Boolean  @default(false)
+  chargingWatts Int? // Max charging wattage
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+  product       Product  @relation(fields: [productId], references: [id], onDelete: Cascade)
+
+  @@index([productId])
+}
+
+model SerialNumber {
+  id               String             @id @default(uuid())
+  productId        String
+  serialNumber     String             @unique
+  inventoryId      String?
+  warrantyStart    DateTime?
+  warrantyEnd      DateTime?
+  status           String             @default("in_stock") // in_stock, sold, returned, damaged
+  soldAt           DateTime?
+  customerId       String?
+  product          Product            @relation(fields: [productId], references: [id], onDelete: Cascade)
+  inventory        Inventory?         @relation(fields: [inventoryId], references: [id])
+  customer         Customer?          @relation(fields: [customerId], references: [id])
+  serviceRecords   ServiceRecord[]
+  WarrantyClaim    WarrantyClaim[]
+  ExtendedWarranty ExtendedWarranty[]
+
+  @@index([productId])
+  @@index([serialNumber])
+  @@index([status])
+}
+
+// ============================================
+// INVENTORY
+// ============================================
+
+model Inventory {
+  id               String          @id @default(uuid())
+  productId        String
+  locationId       String
+  binId            String?
+  quantity         Int             @default(0)
+  reservedQuantity Int             @default(0)
+  lastCountedAt    DateTime?
+  createdAt        DateTime        @default(now())
+  updatedAt        DateTime        @updatedAt
+  product          Product         @relation(fields: [productId], references: [id], onDelete: Cascade)
+  location         Location        @relation(fields: [locationId], references: [id], onDelete: Cascade)
+  bin              Bin?            @relation(fields: [binId], references: [id])
+  stockMovements   StockMovement[]
+  serialNumbers    SerialNumber[]
+
+  @@unique([productId, locationId])
+  @@index([productId])
+  @@index([locationId])
+}
+
+model StockMovement {
+  id            String    @id @default(uuid())
+  inventoryId   String
+  type          String
+  quantity      Int
+  previousQty   Int
+  newQty        Int
+  referenceType String? // sale, purchase_order, transfer, adjustment
+  referenceId   String?
+  notes         String?
+  createdAt     DateTime  @default(now())
+  inventory     Inventory @relation(fields: [inventoryId], references: [id], onDelete: Cascade)
+
+  @@index([inventoryId])
+  @@index([type])
+  @@index([createdAt])
+  @@index([referenceType, referenceId])
+}
+
+model StockTransfer {
+  id              String              @id @default(uuid())
+  transferNumber  String              @unique
+  fromLocationId  String
+  toLocationId    String
+  fromWarehouseId String?
+  toWarehouseId   String?
+  status          String              @default("pending") // pending, in_transit, completed, cancelled
+  notes           String?
+  shippedAt       DateTime?
+  receivedAt      DateTime?
+  createdAt       DateTime            @default(now())
+  fromLocation    Location            @relation("TransferFrom", fields: [fromLocationId], references: [id])
+  toLocation      Location            @relation("TransferTo", fields: [toLocationId], references: [id])
+  fromWarehouse   Warehouse?          @relation("WarehouseTransferFrom", fields: [fromWarehouseId], references: [id])
+  toWarehouse     Warehouse?          @relation("WarehouseTransferTo", fields: [toWarehouseId], references: [id])
+  items           StockTransferItem[]
+
+  @@index([transferNumber])
+  @@index([fromLocationId])
+  @@index([toLocationId])
+  @@index([status])
+}
+
+model StockTransferItem {
+  id          String        @id @default(uuid())
+  transferId  String
+  productId   String
+  quantity    Int
+  receivedQty Int           @default(0)
+  transfer    StockTransfer @relation(fields: [transferId], references: [id], onDelete: Cascade)
+  product     Product       @relation(fields: [productId], references: [id], onDelete: Cascade)
+
+  @@index([transferId])
+  @@index([productId])
+}
+
+// ============================================
+// SUPPLIERS & PURCHASE ORDERS
+// ============================================
+
+model Supplier {
+  id                  String                @id @default(uuid())
+  name                String
+  code                String                @unique
+  contactName         String?
+  email               String?
+  phone               String?
+  address             String?
+  city                String?
+  country             String?
+  taxId               String?
+  paymentTerms        String?
+  isActive            Boolean               @default(true)
+  createdAt           DateTime              @default(now())
+  updatedAt           DateTime              @updatedAt
+  purchaseOrders      PurchaseOrder[]
+  SupplierContact     SupplierContact[]
+  SupplierDocument    SupplierDocument[]
+  SupplierPerformance SupplierPerformance[]
+  SupplierProduct     SupplierProduct[]
+
+  @@index([code])
+}
+
+model PurchaseOrder {
+  id           String              @id @default(uuid())
+  poNumber     String              @unique
+  supplierId   String
+  locationId   String
+  status       String              @default("draft") // draft, pending, approved, received, cancelled
+  orderDate    DateTime            @default(now())
+  expectedDate DateTime?
+  receivedDate DateTime?
+  subtotal     Decimal
+  taxAmount    Decimal
+  totalAmount  Decimal
+  notes        String?
+  createdAt    DateTime            @default(now())
+  updatedAt    DateTime            @updatedAt
+  supplier     Supplier            @relation(fields: [supplierId], references: [id], onDelete: Cascade)
+  location     Location            @relation(fields: [locationId], references: [id], onDelete: Cascade)
+  items        PurchaseOrderItem[]
+
+  @@index([poNumber])
+  @@index([supplierId])
+  @@index([status])
+}
+
+model PurchaseOrderItem {
+  id              String        @id @default(uuid())
+  purchaseOrderId String
+  productId       String
+  quantity        Int
+  receivedQty     Int           @default(0)
+  unitCost        Decimal
+  taxRate         Decimal       @default(0)
+  totalAmount     Decimal
+  purchaseOrder   PurchaseOrder @relation(fields: [purchaseOrderId], references: [id], onDelete: Cascade)
+  product         Product       @relation(fields: [productId], references: [id], onDelete: Cascade)
+
+  @@index([purchaseOrderId])
+  @@index([productId])
+}
+
+// ============================================
+// CUSTOMERS & CRM
+// ============================================
+
+model Customer {
+  id              String           @id @default(uuid())
+  firstName       String
+  lastName        String
+  email           String?
+  phone           String?
+  address         String?
+  city            String?
+  country         String?
+  postalCode      String?
+  loyaltyPoints   Int              @default(0)
+  loyaltyTier     String           @default("bronze")
+  totalPurchases  Decimal          @default(0)
+  lastPurchaseAt  DateTime?
+  notes           String?
+  isActive        Boolean          @default(true)
+  createdAt       DateTime         @default(now())
+  updatedAt       DateTime         @updatedAt
+  sales           Sale[]
+  quotes          Quote[]
+  serviceRequests ServiceRequest[]
+  serialNumbers   SerialNumber[]
+  discounts       Discount[]
+  WarrantyClaim   WarrantyClaim[]
+  RMARequest      RMARequest[]
+  TaxExemption    TaxExemption[]
+  TradeIn         TradeIn[]
+  PaymentPlan     PaymentPlan[]
+  SupportTicket   SupportTicket[]
+
+  @@index([email])
+  @@index([phone])
+}
+
+model Quote {
+  id             String      @id @default(uuid())
+  quoteNumber    String      @unique
+  customerId     String
+  status         String      @default("draft") // draft, sent, accepted, rejected, expired
+  validUntil     DateTime
+  subtotal       Decimal
+  discountAmount Decimal
+  taxAmount      Decimal
+  totalAmount    Decimal
+  notes          String?
+  createdAt      DateTime    @default(now())
+  customer       Customer    @relation(fields: [customerId], references: [id], onDelete: Cascade)
+  items          QuoteItem[]
+
+  @@index([quoteNumber])
+  @@index([customerId])
+  @@index([status])
+}
+
+model QuoteItem {
+  id        String  @id @default(uuid())
+  quoteId   String
+  productId String
+  quantity  Int
+  unitPrice Decimal
+  discount  Decimal @default(0)
+  total     Decimal
+  quote     Quote   @relation(fields: [quoteId], references: [id], onDelete: Cascade)
+  product   Product @relation(fields: [productId], references: [id], onDelete: Cascade)
+
+  @@index([quoteId])
+}
+
+model ServiceRequest {
+  id                   String                 @id @default(uuid())
+  requestNumber        String                 @unique
+  customerId           String
+  productId            String?
+  serialNumberId       String?
+  deviceId             String?                // Device identifier (laptop, phone, etc.)
+  deviceType           String?                // laptop, desktop, phone, tablet, other
+  manufacturer         String?
+  model                String?
+  serialNumber         String?                // Device serial number (text)
+  issue                String
+  diagnosis            String?                // Technician diagnosis
+  recommendedAction    String?                // Recommended repair action
+  status               String                 @default("open") // open, in_progress, waiting_parts, waiting_approval, approved, completed, ready_for_pickup, closed, cancelled
+  priority             String                 @default("medium") // low, medium, high, urgent
+  assignedTo           String?                // Technician user ID
+  assignedToName       String?                // Technician name (denormalized for quick access)
+  estimatedCost        Decimal?
+  actualCost           Decimal?
+  customerApproved     Boolean                @default(false)
+  approvedAt           DateTime?
+  approvedBy           String?
+  startedAt            DateTime?              // When work began
+  completedAt          DateTime?              // When work was completed
+  readyForPickupAt     DateTime?              // When item was ready for pickup
+  pickedUpAt           DateTime?              // When customer picked up
+  warrantyClaim        Boolean                @default(false)
+  warrantyMonths       Int                    @default(0)        // Warranty on repair
+  partsNeeded          String?                // JSON array of parts needed
+  customerNotified     Boolean                @default(false)
+  notificationSentAt   DateTime?
+  notificationMethod   String?                // email, sms, phone
+  source               String                 @default("walk_in") // walk_in, phone, email, web
+  checkInDate          DateTime               @default(now())
+  promisedDate         DateTime?              // Promised completion date
+  internalNotes        String?                // Internal technician notes
+  customerNotes        String?                // Notes visible to customer
+  createdAt            DateTime               @default(now())
+  updatedAt            DateTime               @updatedAt
+  customer             Customer               @relation(fields: [customerId], references: [id], onDelete: Cascade)
+  product              Product?               @relation(fields: [productId], references: [id])
+  serviceRecords       ServiceRecord[]
+  ServiceDiagnostic    ServiceDiagnostic[]
+  ServicePartUsed      ServicePartUsed[]
+  ServiceLabor         ServiceLabor[]
+  ServiceStatusHistory ServiceStatusHistory[]
+  ServiceCommunication ServiceCommunication[]
+  SupportTicket        SupportTicket?
+
+  @@index([requestNumber])
+  @@index([customerId])
+  @@index([status])
+  @@index([assignedTo])
+  @@index([priority])
+  @@index([checkInDate])
+}
+
+model ServiceRecord {
+  id               String         @id @default(uuid())
+  serviceRequestId String
+  serialNumberId   String?
+  technicianId     String?
+  action           String
+  description      String?
+  partsUsed        String?
+  timeSpent        Int? // in minutes
+  createdAt        DateTime       @default(now())
+  serviceRequest   ServiceRequest @relation(fields: [serviceRequestId], references: [id], onDelete: Cascade)
+  serialNumber     SerialNumber?  @relation(fields: [serialNumberId], references: [id])
+
+  @@index([serviceRequestId])
+  @@index([serialNumberId])
+}
+
+// ============================================
+// SALES & POS
+// ============================================
+
+model Sale {
+  id               String             @id @default(uuid())
+  invoiceNumber    String             @unique
+  locationId       String
+  customerId       String?
+  employeeId       String
+  subtotal         Decimal
+  discountAmount   Decimal            @default(0)
+  taxAmount        Decimal            @default(0)
+  totalAmount      Decimal
+  paidAmount       Decimal
+  changeAmount     Decimal            @default(0)
+  status           String             @default("completed")
+  paymentStatus    String             @default("paid")
+  paymentMethod    String             @default("cash")
+  notes            String?
+  createdAt        DateTime           @default(now())
+  location         Location           @relation(fields: [locationId], references: [id], onDelete: Cascade)
+  customer         Customer?          @relation(fields: [customerId], references: [id])
+  employee         Employee           @relation(fields: [employeeId], references: [id], onDelete: Cascade)
+  items            SaleItem[]
+  payments         Payment[]
+  returns          SaleReturn[]
+  commissions      Commission[]
+  ExtendedWarranty ExtendedWarranty[]
+  RMARequest       RMARequest[]
+  PaymentPlan      PaymentPlan[]
+  SupportTicket    SupportTicket[]
+
+  @@index([invoiceNumber])
+  @@index([locationId])
+  @@index([customerId])
+  @@index([employeeId])
+  @@index([createdAt])
+  @@index([status])
+}
+
+model SaleItem {
+  id              String  @id @default(uuid())
+  saleId          String
+  productId       String
+  quantity        Int
+  unitPrice       Decimal
+  discountAmount  Decimal @default(0)
+  taxAmount       Decimal @default(0)
+  totalAmount     Decimal
+  serialNumberIds String
+  sale            Sale    @relation(fields: [saleId], references: [id], onDelete: Cascade)
+  product         Product @relation(fields: [productId], references: [id], onDelete: Cascade)
+
+  @@index([saleId])
+  @@index([productId])
+}
+
+model Payment {
+  id        String   @id @default(uuid())
+  saleId    String
+  amount    Decimal
+  method    String
+  reference String? // Transaction ID, check number, etc.
+  notes     String?
+  createdAt DateTime @default(now())
+  sale      Sale     @relation(fields: [saleId], references: [id], onDelete: Cascade)
+
+  @@index([saleId])
+}
+
+model SaleReturn {
+  id           String           @id @default(uuid())
+  returnNumber String           @unique
+  saleId       String
+  reason       String
+  status       String           @default("pending") // pending, approved, completed, rejected
+  refundAmount Decimal
+  refundMethod String? // cash, store_credit, original_payment
+  notes        String?
+  createdAt    DateTime         @default(now())
+  sale         Sale             @relation(fields: [saleId], references: [id], onDelete: Cascade)
+  items        SaleReturnItem[]
+
+  @@index([returnNumber])
+  @@index([saleId])
+  @@index([status])
+}
+
+model SaleReturnItem {
+  id           String     @id @default(uuid())
+  returnId     String
+  saleItemId   String
+  quantity     Int
+  condition    String // good, damaged, opened
+  refundAmount Decimal
+  notes        String?
+  return       SaleReturn @relation(fields: [returnId], references: [id], onDelete: Cascade)
+
+  @@index([returnId])
+}
+
+// ============================================
+// DISCOUNTS & PROMOTIONS
+// ============================================
+
+model Discount {
+  id               String            @id @default(uuid())
+  name             String
+  code             String?           @unique // For coupon codes
+  type             String
+  value            Decimal
+  applicableTo     String            @default("all")
+  categoryId       String?
+  productId        String?
+  customerId       String?
+  minimumPurchase  Decimal           @default(0)
+  maximumUses      Int?
+  currentUses      Int               @default(0)
+  startDate        DateTime
+  endDate          DateTime
+  isActive         Boolean           @default(true)
+  createdAt        DateTime          @default(now())
+  category         Category?         @relation(fields: [categoryId], references: [id])
+  product          Product?          @relation(fields: [productId], references: [id])
+  customer         Customer?         @relation(fields: [customerId], references: [id])
+  discountProducts DiscountProduct[]
+
+  @@index([code])
+  @@index([isActive])
+  @@index([startDate, endDate])
+}
+
+model DiscountProduct {
+  id         String   @id @default(uuid())
+  discountId String
+  productId  String
+  discount   Discount @relation(fields: [discountId], references: [id], onDelete: Cascade)
+  product    Product  @relation(fields: [productId], references: [id], onDelete: Cascade)
+
+  @@unique([discountId, productId])
+}
+
+// ============================================
+// ACCOUNTING
+// ============================================
+
+model Account {
+  id             String         @id @default(uuid())
+  code           String         @unique
+  name           String
+  type           String // asset, liability, equity, revenue, expense
+  parentId       String?
+  parent         Account?       @relation("AccountHierarchy", fields: [parentId], references: [id])
+  children       Account[]      @relation("AccountHierarchy")
+  balance        Decimal        @default(0)
+  isActive       Boolean        @default(true)
+  createdAt      DateTime       @default(now())
+  updatedAt      DateTime       @updatedAt
+  journalEntries JournalEntry[]
+
+  @@index([code])
+}
+
+model JournalEntry {
+  id            String   @id @default(uuid())
+  entryNumber   String   @unique
+  accountId     String
+  debit         Decimal  @default(0)
+  credit        Decimal  @default(0)
+  description   String?
+  referenceType String?
+  referenceId   String?
+  createdAt     DateTime @default(now())
+  account       Account  @relation(fields: [accountId], references: [id], onDelete: Cascade)
+
+  @@index([entryNumber])
+  @@index([accountId])
+  @@index([createdAt])
+}
+
+// ============================================
+// SETTINGS & CONFIGURATION
+// ============================================
+
+model Setting {
+  id        String   @id @default(uuid())
+  key       String   @unique
+  value     String
+  type      String   @default("string") // string, number, boolean, json
+  category  String? // general, pos, inventory, accounting, etc.
+  updatedAt DateTime @updatedAt
+
+  @@index([category])
+}
+
+// ============================================
+// AUDIT LOG
+// ============================================
+
+model AuditLog {
+  id        String   @id @default(uuid())
+  userId    String?
+  action    String
+  entity    String
+  entityId  String?
+  oldValue  String? // JSON
+  newValue  String? // JSON
+  ipAddress String?
+  userAgent String?
+  createdAt DateTime @default(now())
+  user      User?    @relation(fields: [userId], references: [id])
+
+  @@index([userId])
+  @@index([action])
+  @@index([entity])
+  @@index([createdAt])
+}
+
+// ============================================
+// FEATURE 2: SUPPLIER ENHANCEMENTS
+// ============================================
+
+model SupplierContact {
+  id         String   @id @default(uuid())
+  supplierId String
+  name       String
+  position   String?
+  email      String?
+  phone      String?
+  isPrimary  Boolean  @default(false)
+  notes      String?
+  createdAt  DateTime @default(now())
+  supplier   Supplier @relation(fields: [supplierId], references: [id], onDelete: Cascade)
+
+  @@index([supplierId])
+}
+
+model SupplierDocument {
+  id         String    @id @default(uuid())
+  supplierId String
+  type       String // "contract", "certificate", "price_list", "other"
+  name       String
+  url        String
+  validFrom  DateTime?
+  validUntil DateTime?
+  uploadedBy String
+  createdAt  DateTime  @default(now())
+  supplier   Supplier  @relation(fields: [supplierId], references: [id], onDelete: Cascade)
+
+  @@index([supplierId])
+  @@index([type])
+}
+
+model SupplierPerformance {
+  id               String   @id @default(uuid())
+  supplierId       String
+  period           String // "monthly", "quarterly", "yearly"
+  periodStart      DateTime
+  periodEnd        DateTime
+  totalPOs         Int      @default(0)
+  onTimeDeliveries Int      @default(0)
+  lateDeliveries   Int      @default(0)
+  defectiveItems   Int      @default(0)
+  totalItems       Int      @default(0)
+  score            Decimal  @default(0)
+  notes            String?
+  createdAt        DateTime @default(now())
+  supplier         Supplier @relation(fields: [supplierId], references: [id], onDelete: Cascade)
+
+  @@index([supplierId])
+  @@index([period])
+}
+
+model SupplierProduct {
+  id           String   @id @default(uuid())
+  supplierId   String
+  productId    String
+  supplierSku  String
+  costPrice    Decimal  @default(0)
+  leadTimeDays Int      @default(7)
+  minOrderQty  Int      @default(1)
+  isPreferred  Boolean  @default(false)
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+  supplier     Supplier @relation(fields: [supplierId], references: [id], onDelete: Cascade)
+  product      Product  @relation(fields: [productId], references: [id], onDelete: Cascade)
+
+  @@unique([supplierId, productId])
+  @@index([supplierId])
+  @@index([productId])
+}
+
+// ============================================
+// FEATURE 3: SERVICE/REPAIR ENHANCEMENTS
+// ============================================
+
+model ServiceDiagnostic {
+  id                String         @id @default(uuid())
+  serviceRequestId  String
+  technicianId      String?
+  findings          String
+  recommendedAction String
+  estimatedTime     Int? // minutes
+  createdAt         DateTime       @default(now())
+  serviceRequest    ServiceRequest @relation(fields: [serviceRequestId], references: [id], onDelete: Cascade)
+  technician        Employee?      @relation(fields: [technicianId], references: [id])
+
+  @@index([serviceRequestId])
+  @@index([technicianId])
+}
+
+model ServicePartUsed {
+  id               String         @id @default(uuid())
+  serviceRequestId String
+  productId        String
+  quantity         Int            @default(1)
+  unitCost         Decimal
+  unitPrice        Decimal
+  totalPrice       Decimal        // Calculated: quantity * unitPrice
+  installed        Boolean        @default(false)
+  installedAt      DateTime?
+  technicianId     String?
+  inventoryId      String?        // Source inventory record
+  serialNumberId   String?        // If tracking serial
+  notes            String?
+  createdAt        DateTime       @default(now())
+  serviceRequest   ServiceRequest @relation(fields: [serviceRequestId], references: [id], onDelete: Cascade)
+  product          Product        @relation(fields: [productId], references: [id], onDelete: Cascade)
+
+  @@index([serviceRequestId])
+  @@index([productId])
+  @@index([technicianId])
+}
+
+model ServiceLabor {
+  id               String         @id @default(uuid())
+  serviceRequestId String
+  technicianId     String?
+  technicianName   String?        // Denormalized for quick access
+  activity         String
+  description      String?
+  timeSpent        Int            // minutes
+  rate             Decimal
+  totalCost        Decimal        // Calculated: (timeSpent/60) * rate
+  billable         Boolean        @default(true)
+  completedAt      DateTime?
+  createdAt        DateTime       @default(now())
+  serviceRequest   ServiceRequest @relation(fields: [serviceRequestId], references: [id], onDelete: Cascade)
+  technician       Employee?      @relation(fields: [technicianId], references: [id])
+
+  @@index([serviceRequestId])
+  @@index([technicianId])
+}
+
+model ServiceStatusHistory {
+  id               String         @id @default(uuid())
+  serviceRequestId String
+  fromStatus       String?
+  toStatus         String
+  changedBy        String
+  changedByRole    String?
+  notes            String?
+  customerNotified Boolean        @default(false)
+  createdAt        DateTime       @default(now())
+  serviceRequest   ServiceRequest @relation(fields: [serviceRequestId], references: [id], onDelete: Cascade)
+
+  @@index([serviceRequestId])
+  @@index([toStatus])
+}
+
+model ServiceCommunication {
+  id               String         @id @default(uuid())
+  serviceRequestId String
+  type             String // "sms", "email", "call", "whatsapp", "note"
+  direction        String // "inbound", "outbound"
+  content          String
+  sentBy           String?
+  sentAt           DateTime       @default(now())
+  delivered        Boolean        @default(false)
+  serviceRequest   ServiceRequest @relation(fields: [serviceRequestId], references: [id], onDelete: Cascade)
+
+  @@index([serviceRequestId])
+  @@index([type])
+}
+
+// ============================================
+// FEATURE 4: WARRANTY & RMA MANAGEMENT
+// ============================================
+
+model WarrantyClaim {
+  id                   String       @id @default(uuid())
+  claimNumber          String       @unique
+  serialNumberId       String
+  customerId           String
+  productId            String
+  saleId               String?
+  issue                String
+  claimType            String // "repair", "replacement", "refund", "store_credit"
+  status               String // "open", "under_review", "approved", "rejected", "in_progress", "resolved", "closed", "cancelled"
+  claimDate            DateTime     @default(now())
+  resolvedDate         DateTime?
+  resolution           String?
+  isManufacturer       Boolean      @default(false)
+  manufacturerRMA      String?
+  shippingLabel        String?
+  trackingNumber       String?
+  inspectionNotes      String?
+  inspectedBy          String?
+  inspectedAt          DateTime?
+  refundAmount         Decimal?
+  replacementProductId String?
+  replacementSaleId    String?
+  notes                String?
+  // Fraud Detection Fields
+  fraudScore           Int          @default(0) // 0-100, higher = more suspicious
+  fraudFlags           String?      // JSON array of fraud indicators
+  isFraudulent         Boolean      @default(false)
+  fraudReviewBy        String?
+  fraudReviewAt        DateTime?
+  // Approval Workflow
+  approvedBy           String?
+  approvedAt           DateTime?
+  approvalNotes        String?
+  // Customer Communication
+  customerNotified     Boolean      @default(false)
+  notificationSentAt   DateTime?
+  // Purchase Info
+  purchaseDate         DateTime?
+  warrantyStart        DateTime?
+  warrantyEnd          DateTime?
+  daysSincePurchase    Int?
+  isWithinWarranty     Boolean      @default(true)
+  warrantySource       String?      // manufacturer, store, extended
+  claimHistory         String?      // JSON of previous claims for this product/customer
+  priorClaims          Int          @default(0)
+  // Financial
+  laborCost            Decimal      @default(0)
+  partsCost            Decimal      @default(0)
+  shippingCost         Decimal      @default(0)
+  totalCost            Decimal      @default(0)
+  createdAt            DateTime     @default(now())
+  updatedAt            DateTime     @updatedAt
+  serialNumber         SerialNumber @relation(fields: [serialNumberId], references: [id])
+  customer             Customer     @relation(fields: [customerId], references: [id])
+  product              Product      @relation(fields: [productId], references: [id])
+  WarrantyPartUsed     WarrantyPartUsed[]
+  WarrantyLabor        WarrantyLabor[]
+  WarrantyStatusHistory WarrantyStatusHistory[]
+
+  @@index([claimNumber])
+  @@index([serialNumberId])
+  @@index([status])
+  @@index([customerId])
+  @@index([isFraudulent])
+  @@index([claimDate])
+}
+
+model WarrantyPartUsed {
+  id            String       @id @default(uuid())
+  warrantyId    String
+  productId     String
+  quantity      Int          @default(1)
+  unitCost      Decimal
+  unitPrice     Decimal
+  totalPrice    Decimal
+  notes         String?
+  createdAt     DateTime     @default(now())
+  warranty      WarrantyClaim @relation(fields: [warrantyId], references: [id], onDelete: Cascade)
+  product       Product      @relation(fields: [productId], references: [id], onDelete: Cascade)
+
+  @@index([warrantyId])
+  @@index([productId])
+}
+
+model WarrantyLabor {
+  id            String       @id @default(uuid())
+  warrantyId    String
+  technicianId  String?
+  technicianName String?
+  activity      String
+  description   String?
+  timeSpent     Int          // minutes
+  rate          Decimal
+  totalCost     Decimal
+  billable      Boolean      @default(false)
+  createdAt     DateTime     @default(now())
+  warranty      WarrantyClaim @relation(fields: [warrantyId], references: [id], onDelete: Cascade)
+
+  @@index([warrantyId])
+  @@index([technicianId])
+}
+
+model WarrantyStatusHistory {
+  id          String        @id @default(uuid())
+  warrantyId  String
+  fromStatus  String?
+  toStatus    String
+  changedBy   String
+  changedByRole String?
+  notes       String?
+  customerNotified Boolean @default(false)
+  createdAt   DateTime      @default(now())
+  warranty    WarrantyClaim @relation(fields: [warrantyId], references: [id], onDelete: Cascade)
+
+  @@index([warrantyId])
+  @@index([toStatus])
+}
+
+model ExtendedWarranty {
+  id             String       @id @default(uuid())
+  saleId         String
+  productId      String
+  serialNumberId String
+  originalMonths Int
+  extendedMonths Int
+  totalMonths    Int
+  cost           Decimal
+  startDate      DateTime
+  endDate        DateTime
+  terms          String
+  provider       String       @default("store")
+  providerName   String?
+  isActive       Boolean      @default(true)
+  claimed        Boolean      @default(false)
+  createdAt      DateTime     @default(now())
+  sale           Sale         @relation(fields: [saleId], references: [id])
+  product        Product      @relation(fields: [productId], references: [id])
+  serialNumber   SerialNumber @relation(fields: [serialNumberId], references: [id])
+
+  @@index([saleId])
+  @@index([serialNumberId])
+  @@index([endDate])
+}
+
+model RMARequest {
+  id                String    @id @default(uuid())
+  rmaNumber         String    @unique
+  saleId            String
+  customerId        String
+  type              String // "warranty", "non_warranty", "doa", "exchange"
+  status            String // "requested", "pending_review", "approved", "rejected", "received", "inspecting", "processed", "completed", "cancelled"
+  reason            String
+  requestedDate     DateTime  @default(now())
+  approvedDate      DateTime?
+  approvedBy        String?
+  approvalNotes     String?
+  rejectedDate      DateTime?
+  rejectedBy        String?
+  rejectionReason   String?
+  receivedDate      DateTime?
+  receivedBy        String?
+  processedDate     DateTime?
+  processedBy       String?
+  resolution        String? // "refund", "replacement", "repair", "store_credit"
+  refundAmount      Decimal?
+  refundMethod      String? // original, store_credit, exchange
+  replacementSaleId String?
+  shippingLabel     String?
+  trackingNumber    String?
+  carrier           String?
+  shippingCost      Decimal @default(0)
+  restockingFee     Decimal @default(0)
+  notes             String?
+  customerNotes     String? // Notes visible to customer
+  internalNotes     String? // Internal notes
+  // Fraud Detection
+  fraudScore        Int     @default(0)
+  fraudFlags        String?
+  isFraudulent      Boolean @default(false)
+  // Timeline
+  expectedBy        DateTime?
+  slaDeadline       DateTime?
+  createdAt         DateTime  @default(now())
+  updatedAt         DateTime  @updatedAt
+  sale              Sale      @relation(fields: [saleId], references: [id])
+  customer          Customer  @relation(fields: [customerId], references: [id])
+  items             RMAItem[]
+  RMAStatusHistory  RMAStatusHistory[]
+
+  @@index([rmaNumber])
+  @@index([status])
+  @@index([customerId])
+  @@index([type])
+  @@index([requestedDate])
+}
+
+model RMAItem {
+  id                String     @id @default(uuid())
+  rmaId             String
+  saleItemId        String
+  productId         String
+  quantity          Int
+  condition         String // new, opened, damaged, defective
+  defectDescription String?
+  refundAmount      Decimal
+  restocked         Boolean    @default(false)
+  restockedAt       DateTime?
+  restockedBy       String?
+  disposition       String? // returned_to_stock, scrapped, returned_to_vendor, refurbished
+  notes             String?
+  createdAt         DateTime   @default(now())
+  rma               RMARequest @relation(fields: [rmaId], references: [id], onDelete: Cascade)
+  product           Product    @relation(fields: [productId], references: [id], onDelete: Cascade)
+
+  @@index([rmaId])
+  @@index([productId])
+}
+
+model RMAStatusHistory {
+  id        String       @id @default(uuid())
+  rmaId     String
+  fromStatus String?
+  toStatus  String
+  changedBy String
+  changedByRole String?
+  notes     String?
+  customerNotified Boolean @default(false)
+  createdAt DateTime     @default(now())
+  rma       RMARequest   @relation(fields: [rmaId], references: [id], onDelete: Cascade)
+
+  @@index([rmaId])
+  @@index([toStatus])
+}
+
+// ============================================
+// FEATURE 5: BARCODE GENERATION & LABEL PRINTING
+// ============================================
+
+model BarcodeTemplate {
+  id              String         @id @default(uuid())
+  name            String
+  code            String         @unique
+  width           Decimal        @default(4)
+  height          Decimal        @default(3)
+  format          String         @default("Code-128")
+  layout          String
+  showProductName Boolean        @default(true)
+  showPrice       Boolean        @default(true)
+  showSku         Boolean        @default(true)
+  fontSize        Decimal        @default(12)
+  isActive        Boolean        @default(true)
+  isDefault       Boolean        @default(false)
+  createdAt       DateTime       @default(now())
+  updatedAt       DateTime       @updatedAt
+  printedLabels   PrintedLabel[]
+
+  @@index([code])
+  @@index([isActive])
+}
+
+model PrintedLabel {
+  id          String          @id @default(uuid())
+  productId   String
+  templateId  String
+  barcodeData String
+  printedAt   DateTime        @default(now())
+  printedBy   String
+  quantity    Int             @default(1)
+  printerName String?
+  product     Product         @relation(fields: [productId], references: [id])
+  template    BarcodeTemplate @relation(fields: [templateId], references: [id], onDelete: Cascade)
+
+  @@index([productId])
+  @@index([templateId])
+  @@index([printedAt])
+}
+
+// ============================================
+// FEATURE 6: EXPENSE TRACKING
+// ============================================
+
+model ExpenseCategory {
+  id               String            @id @default(uuid())
+  name             String
+  code             String            @unique
+  parentCategoryId String?
+  parent           ExpenseCategory?  @relation("ExpenseCategoryHierarchy", fields: [parentCategoryId], references: [id])
+  children         ExpenseCategory[] @relation("ExpenseCategoryHierarchy")
+  description      String?
+  isActive         Boolean           @default(true)
+  budgetAmount     Decimal?
+  budgetPeriod     String?
+  createdAt        DateTime          @default(now())
+  updatedAt        DateTime          @updatedAt
+  expenses         Expense[]
+
+  @@index([code])
+  @@index([parentCategoryId])
+}
+
+model Expense {
+  id               String              @id @default(uuid())
+  expenseNumber    String              @unique
+  categoryId       String
+  vendor           String?
+  amount           Decimal
+  taxAmount        Decimal             @default(0)
+  totalAmount      Decimal
+  paymentMethod    String?
+  expenseDate      DateTime
+  dueDate          DateTime?
+  paidDate         DateTime?
+  status           String              @default("draft")
+  description      String
+  receiptUrl       String?
+  receiptData      String?
+  approvedBy       String?
+  approvedAt       DateTime?
+  rejectedBy       String?
+  rejectedAt       DateTime?
+  rejectionReason  String?
+  recurring        Boolean             @default(false)
+  recurringPattern String?
+  nextOccurrence   DateTime?
+  tags             String?
+  createdAt        DateTime            @default(now())
+  updatedAt        DateTime            @updatedAt
+  category         ExpenseCategory     @relation(fields: [categoryId], references: [id])
+  attachments      ExpenseAttachment[]
+
+  @@index([expenseNumber])
+  @@index([categoryId])
+  @@index([status])
+  @@index([expenseDate])
+}
+
+model ExpenseAttachment {
+  id         String   @id @default(uuid())
+  expenseId  String
+  fileName   String
+  fileType   String
+  fileUrl    String
+  fileSize   Int
+  uploadedBy String
+  uploadedAt DateTime @default(now())
+  expense    Expense  @relation(fields: [expenseId], references: [id], onDelete: Cascade)
+
+  @@index([expenseId])
+}
+
+// ============================================
+// FEATURE 7: TAX MANAGEMENT
+// ============================================
+
+model TaxRate {
+  id             String    @id @default(uuid())
+  name           String
+  code           String    @unique
+  rate           Decimal
+  type           String    @default("percentage")
+  fixedAmount    Decimal?
+  applicableTo   String    @default("all")
+  categoryId     String?
+  productId      String?
+  region         String?
+  isActive       Boolean   @default(true)
+  effectiveFrom  DateTime  @default(now())
+  effectiveUntil DateTime?
+  createdAt      DateTime  @default(now())
+  updatedAt      DateTime  @updatedAt
+
+  @@index([code])
+  @@index([isActive])
+}
+
+model TaxExemption {
+  id                String   @id @default(uuid())
+  customerId        String
+  certificateNumber String
+  exemptionType     String
+  validFrom         DateTime
+  validUntil        DateTime
+  documentUrl       String?
+  isActive          Boolean  @default(true)
+  createdAt         DateTime @default(now())
+  updatedAt         DateTime @updatedAt
+  customer          Customer @relation(fields: [customerId], references: [id])
+
+  @@index([customerId])
+  @@index([certificateNumber])
+}
+
+model TaxReport {
+  id              String    @id @default(uuid())
+  reportNumber    String    @unique
+  period          String
+  periodStart     DateTime
+  periodEnd       DateTime
+  generatedAt     DateTime  @default(now())
+  generatedBy     String
+  totalSales      Decimal
+  taxableSales    Decimal
+  nonTaxableSales Decimal
+  taxCollected    Decimal
+  taxByRate       String
+  exemptSales     Decimal
+  status          String    @default("draft")
+  filedAt         DateTime?
+  notes           String?
+
+  @@index([reportNumber])
+  @@index([period])
+}
+
+// ============================================
+// FEATURE 8: PROFIT & LOSS STATEMENTS
+// ============================================
+
+model ProfitLossReport {
+  id                     String   @id @default(uuid())
+  reportNumber           String   @unique
+  period                 String
+  periodStart            DateTime
+  periodEnd              DateTime
+  generatedAt            DateTime @default(now())
+  generatedBy            String
+  productRevenue         Decimal  @default(0)
+  serviceRevenue         Decimal  @default(0)
+  otherRevenue           Decimal  @default(0)
+  totalRevenue           Decimal  @default(0)
+  openingInventory       Decimal  @default(0)
+  purchases              Decimal  @default(0)
+  closingInventory       Decimal  @default(0)
+  costOfGoodsSold        Decimal  @default(0)
+  grossProfit            Decimal  @default(0)
+  grossMargin            Decimal  @default(0)
+  operatingExpenses      String
+  totalOperatingExpenses Decimal  @default(0)
+  operatingProfit        Decimal  @default(0)
+  operatingMargin        Decimal  @default(0)
+  otherIncome            Decimal  @default(0)
+  otherExpenses          Decimal  @default(0)
+  netProfit              Decimal  @default(0)
+  netMargin              Decimal  @default(0)
+  priorPeriodRevenue     Decimal?
+  priorPeriodProfit      Decimal?
+  growthPercentage       Decimal?
+  status                 String   @default("draft")
+  notes                  String?
+
+  @@index([reportNumber])
+  @@index([period])
+}
+
+// ============================================
+// FEATURE 9: COMMISSION PAYOUTS
+// ============================================
+
+model CommissionPayout {
+  id               String       @id @default(uuid())
+  payoutNumber     String       @unique
+  employeeId       String
+  periodStart      DateTime
+  periodEnd        DateTime
+  totalCommission  Decimal
+  adjustments      Decimal      @default(0)
+  advanceDeduction Decimal      @default(0)
+  netPayout        Decimal
+  payoutMethod     String
+  payoutDate       DateTime     @default(now())
+  payoutReference  String?
+  status           String       @default("pending")
+  approvedBy       String?
+  approvedAt       DateTime?
+  processedBy      String?
+  notes            String?
+  createdAt        DateTime     @default(now())
+  employee         Employee     @relation(fields: [employeeId], references: [id])
+  commissions      Commission[]
+
+  @@index([payoutNumber])
+  @@index([employeeId])
+  @@index([status])
+}
+
+model CommissionAdvance {
+  id           String    @id @default(uuid())
+  employeeId   String
+  amount       Decimal
+  requestDate  DateTime  @default(now())
+  approvedDate DateTime?
+  deductedFrom String?
+  deductedAt   DateTime?
+  status       String    @default("requested")
+  reason       String?
+  approvedBy   String?
+  notes        String?
+  createdAt    DateTime  @default(now())
+  employee     Employee  @relation(fields: [employeeId], references: [id])
+
+  @@index([employeeId])
+  @@index([status])
+}
+
+// ============================================
+// FEATURE 10: ADVANCED USER PERMISSIONS
+// ============================================
+
+model Role {
+  id              String           @id @default(uuid())
+  name            String           @unique
+  description     String?
+  isSystem        Boolean          @default(false) // System roles cannot be deleted
+  isDefault       Boolean          @default(false) // Default role for new users
+  permissions     String           // JSON array of permission codes (legacy)
+  createdAt       DateTime         @default(now())
+  updatedAt       DateTime         @updatedAt
+  users           User[]
+  rolePermissions RolePermission[]
+  permissionSets  PermissionSet[]
+
+  @@index([name])
+}
+
+model Permission {
+  id              String           @id @default(uuid())
+  code            String           @unique // e.g., "products.create", "sales.approve"
+  module          String           // e.g., "products", "sales", "inventory"
+  action          String           // e.g., "create", "read", "update", "delete", "approve", "export"
+  resource        String?          // Specific resource type if applicable
+  conditions      String?          // JSON conditions for fine-grained access
+  description     String?
+  isSystem        Boolean          @default(false) // System permissions cannot be deleted
+  createdAt       DateTime         @default(now())
+  rolePermissions RolePermission[]
+
+  @@index([code])
+  @@index([module])
+  @@index([action])
+}
+
+// PermissionSet - Groups of permissions for easy assignment
+model PermissionSet {
+  id          String       @id @default(uuid())
+  name        String       @unique // e.g., "Cashier", "Manager", "Admin"
+  description String?
+  permissions String       // JSON array of permission codes
+  isSystem    Boolean      @default(false)
+  createdAt   DateTime     @default(now())
+  updatedAt   DateTime     @updatedAt
+  roles       Role?        @relation(fields: [roleId], references: [id])
+  roleId      String?
+
+  @@index([name])
+}
+
+model RolePermission {
+  id           String     @id @default(uuid())
+  roleId       String
+  permissionId String
+  role         Role       @relation(fields: [roleId], references: [id], onDelete: Cascade)
+  permission   Permission @relation(fields: [permissionId], references: [id], onDelete: Cascade)
+
+  @@unique([roleId, permissionId])
+  @@index([roleId])
+  @@index([permissionId])
+}
+
+// ============================================
+// FEATURE 12: DATA BACKUP & RESTORE
+// ============================================
+
+model DataBackup {
+  id            String    @id @default(uuid())
+  backupNumber  String    @unique
+  type          String
+  status        String    @default("pending")
+  filePath      String
+  fileSize      Int       @default(0)
+  checksum      String?
+  encrypted     Boolean   @default(true)
+  encryptionKey String?
+  startedAt     DateTime?
+  completedAt   DateTime?
+  expiresAt     DateTime?
+  restoredAt    DateTime?
+  restoredBy    String?
+  notes         String?
+  createdAt     DateTime  @default(now())
+  createdBy     String
+  metadata      String
+
+  @@index([backupNumber])
+  @@index([status])
+  @@index([type])
+}
+
+model BackupSchedule {
+  id            String    @id @default(uuid())
+  name          String
+  frequency     String
+  dayOfWeek     Int?
+  dayOfMonth    Int?
+  time          String
+  retentionDays Int       @default(30)
+  destination   String
+  cloudPath     String?
+  isActive      Boolean   @default(true)
+  lastRunAt     DateTime?
+  nextRunAt     DateTime?
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+
+  @@index([frequency])
+  @@index([isActive])
+}
+
+// ============================================
+// FEATURE 13: TRADE-IN MANAGEMENT
+// ============================================
+
+model TradeIn {
+  id                 String    @id @default(uuid())
+  tradeInNumber      String    @unique
+  customerId         String?
+  deviceId           String
+  deviceType         String
+  manufacturer       String?
+  model              String?
+  serialNumber       String?
+  specifications     String
+  purchaseDate       DateTime?
+  ageMonths          Int?
+  condition          String
+  conditionNotes     String?
+  cosmeticIssues     String?
+  functionalIssues   String?
+  accessories        String?
+  appraisalValue     Decimal
+  offeredValue       Decimal
+  acceptedValue      Decimal?
+  paymentMethod      String?
+  relatedSaleId      String?
+  status             String    @default("evaluated")
+  evaluatedBy        String
+  inventoryAdded     Boolean   @default(false)
+  inventoryProductId String?
+  createdAt          DateTime  @default(now())
+  completedAt        DateTime?
+  customer           Customer? @relation(fields: [customerId], references: [id])
+
+  @@index([tradeInNumber])
+  @@index([status])
+  @@index([customerId])
+}
+
+model TradeInValuationRule {
+  id                  String   @id @default(uuid())
+  deviceType          String
+  baseValue           Decimal
+  ageDepreciation     String
+  conditionMultiplier String
+  demandMultiplier    Decimal  @default(1)
+  minValue            Decimal
+  maxValue            Decimal
+  isActive            Boolean  @default(true)
+  createdAt           DateTime @default(now())
+  updatedAt           DateTime @updatedAt
+
+  @@index([deviceType])
+  @@index([isActive])
+}
+
+// ============================================
+// FEATURE 14: LAYAWAY/PAYMENT PLANS
+// ============================================
+
+model PaymentPlan {
+  id               String                @id @default(uuid())
+  planNumber       String                @unique
+  saleId           String
+  customerId       String
+  type             String
+  totalAmount      Decimal
+  downPayment      Decimal
+  downPaymentDate  DateTime?
+  balance          Decimal
+  termDays         Int
+  paymentFrequency String
+  startDate        DateTime              @default(now())
+  endDate          DateTime
+  status           String                @default("active")
+  itemReleased     Boolean               @default(false)
+  itemReleaseDate  DateTime?
+  lateFeeRate      Decimal               @default(0)
+  totalLateFees    Decimal               @default(0)
+  nextPaymentDue   DateTime?
+  createdAt        DateTime              @default(now())
+  updatedAt        DateTime              @updatedAt
+  sale             Sale                  @relation(fields: [saleId], references: [id])
+  customer         Customer              @relation(fields: [customerId], references: [id])
+  payments         PaymentPlanPayment[]
+  schedule         PaymentPlanSchedule[]
+  reminders        PaymentPlanReminder[]
+
+  @@index([planNumber])
+  @@index([status])
+  @@index([customerId])
+}
+
+model PaymentPlanPayment {
+  id          String      @id @default(uuid())
+  planId      String
+  amount      Decimal
+  paymentDate DateTime    @default(now())
+  method      String
+  reference   String?
+  notes       String?
+  receivedBy  String?
+  createdAt   DateTime    @default(now())
+  plan        PaymentPlan @relation(fields: [planId], references: [id], onDelete: Cascade)
+
+  @@index([planId])
+  @@index([paymentDate])
+}
+
+model PaymentPlanSchedule {
+  id         String      @id @default(uuid())
+  planId     String
+  dueNumber  Int
+  dueDate    DateTime
+  dueAmount  Decimal
+  paidAmount Decimal     @default(0)
+  paidAt     DateTime?
+  status     String      @default("pending")
+  lateFee    Decimal     @default(0)
+  notes      String?
+  createdAt  DateTime    @default(now())
+  plan       PaymentPlan @relation(fields: [planId], references: [id], onDelete: Cascade)
+
+  @@unique([planId, dueNumber])
+  @@index([planId])
+  @@index([dueDate])
+}
+
+model PaymentPlanReminder {
+  id         String      @id @default(uuid())
+  planId     String
+  scheduleId String?
+  type       String
+  content    String
+  sentAt     DateTime    @default(now())
+  delivered  Boolean     @default(false)
+  plan       PaymentPlan @relation(fields: [planId], references: [id], onDelete: Cascade)
+
+  @@index([planId])
+}
+
+// ============================================
+// FEATURE 16: EMAIL NOTIFICATIONS
+// ============================================
+
+model EmailTemplate {
+  id        String     @id @default(uuid())
+  name      String
+  code      String     @unique
+  subject   String
+  body      String
+  variables String
+  isActive  Boolean    @default(true)
+  createdAt DateTime   @default(now())
+  updatedAt DateTime   @updatedAt
+  emailLogs EmailLog[]
+
+  @@index([code])
+  @@index([isActive])
+}
+
+model EmailLog {
+  id           String         @id @default(uuid())
+  templateId   String?
+  recipient    String
+  cc           String?
+  bcc          String?
+  subject      String
+  body         String
+  status       String         @default("pending")
+  sentAt       DateTime?
+  deliveredAt  DateTime?
+  openedAt     DateTime?
+  clickedAt    DateTime?
+  errorMessage String?
+  retryCount   Int            @default(0)
+  metadata     String?
+  createdAt    DateTime       @default(now())
+  template     EmailTemplate? @relation(fields: [templateId], references: [id])
+
+  @@index([recipient])
+  @@index([status])
+  @@index([createdAt])
+}
+
+model EmailSetting {
+  id         String   @id @default(uuid())
+  smtpHost   String
+  smtpPort   Int
+  smtpSecure Boolean  @default(true)
+  smtpUser   String
+  smtpPass   String
+  fromEmail  String
+  fromName   String
+  replyTo    String?
+  bccAdmin   Boolean  @default(true)
+  adminEmail String?
+  isActive   Boolean  @default(true)
+  updatedAt  DateTime @updatedAt
+
+  @@index([isActive])
+}
+
+// ============================================
+// FEATURE 17: CUSTOMER SUPPORT TICKETS
+// ============================================
+
+model SupportTicket {
+  id                 String                       @id @default(uuid())
+  ticketNumber       String                       @unique
+  customerId         String?
+  saleId             String?
+  serviceRequestId   String?                      @unique
+  category           String
+  priority           String                       @default("medium")
+  subject            String
+  description        String
+  status             String                       @default("open")
+  assignedTo         String?
+  source             String                       @default("in_person")
+  slaDeadline        DateTime?
+  resolvedAt         DateTime?
+  resolvedBy         String?
+  resolution         String?
+  satisfactionRating Int?
+  satisfactionNotes  String?
+  createdAt          DateTime                     @default(now())
+  updatedAt          DateTime                     @updatedAt
+  customer           Customer?                    @relation(fields: [customerId], references: [id])
+  sale               Sale?                        @relation(fields: [saleId], references: [id])
+  serviceRequest     ServiceRequest?              @relation(fields: [serviceRequestId], references: [id])
+  messages           SupportTicketMessage[]
+  notes              SupportTicketNote[]
+  statusHistory      SupportTicketStatusHistory[]
+
+  @@index([ticketNumber])
+  @@index([status])
+  @@index([customerId])
+  @@index([assignedTo])
+  @@index([serviceRequestId])
+}
+
+model SupportTicketMessage {
+  id         String        @id @default(uuid())
+  ticketId   String
+  senderType String
+  senderId   String?
+  content    String
+  isInternal Boolean       @default(false)
+  createdAt  DateTime      @default(now())
+  ticket     SupportTicket @relation(fields: [ticketId], references: [id], onDelete: Cascade)
+
+  @@index([ticketId])
+  @@index([createdAt])
+}
+
+model SupportTicketNote {
+  id        String        @id @default(uuid())
+  ticketId  String
+  userId    String
+  content   String
+  createdAt DateTime      @default(now())
+  ticket    SupportTicket @relation(fields: [ticketId], references: [id], onDelete: Cascade)
+
+  @@index([ticketId])
+}
+
+model SupportTicketStatusHistory {
+  id         String        @id @default(uuid())
+  ticketId   String
+  fromStatus String?
+  toStatus   String
+  changedBy  String
+  notes      String?
+  createdAt  DateTime      @default(now())
+  ticket     SupportTicket @relation(fields: [ticketId], references: [id], onDelete: Cascade)
+
+  @@index([ticketId])
+  @@index([toStatus])
+}

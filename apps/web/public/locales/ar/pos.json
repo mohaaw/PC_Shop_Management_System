@@ -1,0 +1,118 @@
+{
+  "title": "نقطة البيع",
+  "subtitle": "معالجة معاملات المبيعات",
+  "cart": {
+    "title": "البيع الحالي",
+    "empty": "السلة فارغة",
+    "addItem": "أضف عناصر لبدء البيع",
+    "subtotal": "المجموع الجزئي",
+    "tax": "الضريبة",
+    "discount": "الخصم",
+    "total": "الإجمالي",
+    "items": "عناصر",
+    "holdCart": "تعليق السلة",
+    "checkout": "الدفع"
+  },
+  "products": {
+    "searchPlaceholder": "بحث عن المنتجات...",
+    "barcodePlaceholder": "مسح الباركود...",
+    "categories": "الفئات",
+    "allCategories": "كل المنتجات",
+    "noProducts": "لم يتم العثور على منتجات",
+    "outOfStock": "نفذ من المخزون",
+    "lowStock": "مخزون منخفض",
+    "addToCart": "إضافة للسلة",
+    "searchHint": "ابدأ بالكتابة للبحث عن المنتجات، أو امسح الباركود"
+  },
+  "categories": {
+    "electronics": "إلكترونيات",
+    "accessories": "إكسسوارات",
+    "components": "مكونات",
+    "all": "كل المنتجات"
+  },
+  "table": {
+    "item": "العنصر",
+    "qty": "الكمية",
+    "total": "الإجمالي",
+    "each": "لكل"
+  },
+  "payment": {
+    "title": "إتمام الدفع",
+    "method": "الطريقة",
+    "cash": "نقدي",
+    "card": "بطاقة",
+    "digitalWallet": "محفظة رقمية",
+    "split": "دفع مقسم",
+    "cashReceived": "النقد المستلم",
+    "change": "الباقي",
+    "cardReference": "المرجع/معرف المعاملة",
+    "reference": "مرجع",
+    "notes": "ملاحظات",
+    "addPayment": "إضافة دفع",
+    "addPayments": "إضافة مدفوعات",
+    "removePayment": "إزالة",
+    "totalPaid": "إجمالي المدفوع",
+    "remaining": "المتبقي",
+    "completePayment": "إتمام البيع",
+    "cancel": "إلغاء"
+  },
+  "heldCarts": {
+    "title": "السّلات المعلّقة",
+    "noHeldCarts": "لا توجد سّلات معلّقة",
+    "cartId": "السلة",
+    "items": "عناصر",
+    "total": "الإجمالي",
+    "heldAt": "علقت في",
+    "reason": "السبب",
+    "restore": "استعادة",
+    "delete": "حذف"
+  },
+  "receipt": {
+    "title": "تم إتمام البيع!",
+    "saleId": "معرف البيع",
+    "invoice": "الفاتورة",
+    "amount": "المبلغ",
+    "paymentSuccessful": "تم الدفع بنجاح",
+    "printReceipt": "طباعة الإيصال",
+    "emailReceipt": "إرسال الإيصال بالبريد",
+    "newSale": "بيع جديد",
+    "success": "تم إتمام البيع بنجاح!"
+  },
+  "actions": {
+    "addToCart": "إضافة للسلة",
+    "removeFromCart": "إزالة",
+    "increaseQty": "زيادة الكمية",
+    "decreaseQty": "إنقاص الكمية",
+    "holdCart": "تعليق السلة",
+    "checkout": "الدفع",
+    "printReceipt": "طباعة الإيصال",
+    "emailReceipt": "إرسال الإيصال بالبريد",
+    "newSale": "بيع جديد",
+    "viewHeldCarts": "السّلات المعلّقة",
+    "refresh": "تحديث",
+    "add": "إضافة",
+    "close": "إغلاق"
+  },
+  "messages": {
+    "productAdded": "تم إضافة المنتج للسلة",
+    "failedToAdd": "فشل الإضافة للسلة",
+    "checkoutFailed": "فشل الدفع",
+    "cartHeld": "تم تعليق السلة بنجاح",
+    "cartRestored": "تم استعادة السلة بنجاح",
+    "insufficientPayment": "دفع غير كافٍ. الإجمالي: ${{total}}، المدفوع: ${{paid}}",
+    "insufficientCash": "نقد غير كافٍ",
+    "productNotFound": "لم يتم العثور على المنتج",
+    "pleaseLogin": "يرجى تسجيل الدخول للوصول إلى نقطة البيع",
+    "sessionExpired": "انتهت الجلسة. جاري إعادة التوجيه لتسجيل الدخول..."
+  },
+  "errors": {
+    "noCart": "لا توجد سلة نشطة. يرجى تحديث الصفحة.",
+    "noProducts": "لا توجد منتجات متاحة",
+    "networkError": "خطأ في الشبكة. يرجى التحقق من اتصالك.",
+    "unauthorized": "غير مصرح. يرجى تسجيل الدخول مرة أخرى."
+  },
+  "common": {
+    "amount": "المبلغ",
+    "notAvailable": "غير متوفر"
+  }
+}
